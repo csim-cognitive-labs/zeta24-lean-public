@@ -5,7 +5,11 @@
 > **Dépôt public, export daté du 15/11/2026 à historique neuf du dépôt de recherche privé `zeta24-lean` ; sélection documentée dans `PUBLICATION_SCOPE.md`.** Les mentions de « HEAD », de commits et de journaux ci-dessous renvoient à l'historique du dépôt de recherche privé, qui n'est pas reproduit ici (les hachages cités ne se retrouvent donc pas dans `git log` de ce dépôt).
 
 > **État au 15 novembre 2026 (HEAD `4d4114c6`).**
-> **L'hypothèse de Riemann (RH) n'est PAS démontrée.** Ce dépôt est un programme de recherche ouvert, pas une preuve.
+> **Mise à jour du 30 novembre 2026.** La preuve Lean de Levent Alpöge, publiée le 20 novembre, a fait l’objet d’une [vérification indépendante par Lean FRO et Mathlib](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). Zeta24 explore une voie indépendante par les Tours et les écarts entre nombres premiers. Son théorème terminal reste conditionnel à `ExpectedFrequencyRises`.
+>
+> **Relecture ciblée.** [Q475 — contrainte arithmétique au premier partagé](https://github.com/csim-cognitive-labs/zeta24-lean-public/issues/3).
+>
+> **Statut de cet export.** Les résultats ci-dessous décrivent l’état de zeta24 au 15 novembre.
 > **Rien n'est admis** : aucune déclaration d'axiome et aucun `sorry` ou `admit` dans les sources Lean du projet (recherche par motif faite le 15/11/2026 dans `formalization/RHV6Fresh/RHV6Fresh` et `formalization/rhv3_lean`, hors `.lake`), et aucune prémisse équivalente à RH n'est utilisée dans un théorème présenté comme inconditionnel.
 > **Ce que compile le build.** Build reproduit dans CE dépôt public le 15/11/2026 (dépendance Mathlib épinglée à `51e6992efd06126df61a496bebf8f49482a4e129`, cache Mathlib téléchargé) : `lake update`, `lake exe cache get`, `lake build RHV6Fresh` se terminent par « Build completed successfully (9064 jobs). », `EXIT=0`, de 19:15:15 à 19:49:58 UTC. Journal complet : `formalization/RHV6Fresh/experiments/audit_semantique/build_public_20261115.txt`. **Ce build vert ne démontre pas RH** : le seul théorème qui a RH pour conclusion, `riemannHypothesis_terminal` (`formalization/RHV6Fresh/RHV6Fresh/Terminal/DemonstrationChain.lean`), prend en hypothèse la « montée de la fréquence attendue » (`ExpectedFrequencyRises`), que `expectedFrequencyRises_iff_riemannHypothesis` (même fichier) prouve équivalente à RH. Il est donc conditionnel, et il est déclaré tel. Axiomes relevés par `#print axioms` dans ce dépôt (sortie exacte) : `'RHV6Fresh.riemannHypothesis_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]` et `'RHV6Fresh.expectedFrequencyRises_iff_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]` : les trois axiomes standard de Lean (extensionnalité des propositions, choix classique, quotients), aucun `sorryAx`.
 > **Ce que le build ne compile pas.** Les certificats de rectangles de ζ aux hauteurs 22 et 28 et les contrôles qui en dépendent sont hors de la cible par défaut (cible optionnelle `RHV6FreshCertificates`, non reconstruite dans le journal ci-dessus). Les modules isolés écrits depuis le 29 octobre pour des expériences (par exemple `TentBreakObligation.lean`) ne sont pas importés par la racine `RHV6Fresh.lean` ; ils ont été compilés individuellement, chacun avec ses journaux dans `attempts/` du dossier d'expérience.
@@ -31,7 +35,7 @@ Qui que vous soyez, d'où que vous veniez, venez rompre le pain avec nous. Vous 
 
 À chacune et à chacun de celles et ceux qui liront ces lignes : paix, fraternité et bénédiction. Que la connaissance vous rende plus libres, plus proches les uns des autres, et plus humains.
 
-*Honnêteté avant tout : l'hypothèse de Riemann n'est pas démontrée, et ce dépôt ne le prétend nulle part. Nous partageons un travail en cours, avec ses limites, pour que d'autres puissent le poursuivre.*
+*Honnêteté avant tout : le résultat terminal de zeta24 reste conditionnel. Nous partageons un travail en cours, avec ses limites, pour que d'autres puissent le poursuivre.*
 
 ## 2. Équipe de recherche
 
