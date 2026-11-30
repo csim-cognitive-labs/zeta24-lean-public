@@ -5,7 +5,11 @@
 > **Public repository: a dated export (15 November 2026) with a fresh history of the private research repository `zeta24-lean`; the selection is documented in `PUBLICATION_SCOPE.md`.** The mentions of "HEAD", commits and logs below refer to the history of the private research repository, which is not reproduced here (the cited hashes therefore cannot be found in the `git log` of this repository).
 
 > **State as of 15 November 2026 (HEAD `4d4114c6`).**
-> **The Riemann Hypothesis (RH) is NOT proved.** This repository is an open research programme, not a proof.
+> **Update, 30 November 2026.** Levent Alpöge’s Lean proof, released on 20 November, was [independently verified by Lean FRO and Mathlib](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). Zeta24 explores an independent route through Towers and gaps between consecutive primes. Its terminal theorem remains conditional on `ExpectedFrequencyRises`.
+>
+> **Focused review.** [Q475 — an arithmetic constraint at the first shared prime](https://github.com/csim-cognitive-labs/zeta24-lean-public/issues/3).
+>
+> **Status of this export.** The results below describe zeta24 as of 15 November.
 > **Nothing is assumed**: no axiom declaration and no `sorry` or `admit` in the project's Lean sources (pattern search run on 15 November 2026 in `formalization/RHV6Fresh/RHV6Fresh` and `formalization/rhv3_lean`, excluding `.lake`), and no premise equivalent to RH is used in a theorem presented as unconditional.
 > **What the build compiles.** Build reproduced in THIS public repository on 15 November 2026 (Mathlib dependency pinned to `51e6992efd06126df61a496bebf8f49482a4e129`, Mathlib cache downloaded): `lake update`, `lake exe cache get`, `lake build RHV6Fresh` end with "Build completed successfully (9064 jobs).", `EXIT=0`, from 19:15:15 to 19:49:58 UTC. Full log: `formalization/RHV6Fresh/experiments/audit_semantique/build_public_20261115.txt`. **This green build does not prove RH**: the only theorem whose conclusion is RH, `riemannHypothesis_terminal` (`formalization/RHV6Fresh/RHV6Fresh/Terminal/DemonstrationChain.lean`), takes as a hypothesis the "rise of the expected frequency" (`ExpectedFrequencyRises`), which `expectedFrequencyRises_iff_riemannHypothesis` (same file) proves equivalent to RH. It is therefore conditional, and it is declared as such. Axioms reported by `#print axioms` in this repository (exact output): `'RHV6Fresh.riemannHypothesis_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]` and `'RHV6Fresh.expectedFrequencyRises_iff_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]`: the three standard Lean axioms (propositional extensionality, classical choice, quotients), no `sorryAx`.
 > **What the build does not compile.** The rectangle certificates for ζ at heights 22 and 28 and the checks that depend on them are outside the default target (optional target `RHV6FreshCertificates`, not rebuilt in the log above). The isolated modules written since 29 October for experiments (for example `TentBreakObligation.lean`) are not imported by the root `RHV6Fresh.lean`; they were compiled individually, each with its logs in `attempts/` of the experiment folder.
@@ -31,7 +35,7 @@ Whoever you are, wherever you come from, come and break bread with us. You are a
 
 To each and every one of you who reads these lines: peace, fellowship and blessing. May knowledge make you freer, closer to one another, and more human.
 
-*Honesty above all: the Riemann Hypothesis is not proved, and this repository does not claim otherwise anywhere. We are sharing work in progress, with its limits, so that others can carry it further.*
+*Honesty above all: zeta24’s terminal result remains conditional. We are sharing work in progress, with its limits, so that others can carry it further.*
 
 ## 2. Research team
 
