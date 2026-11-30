@@ -1,0 +1,74 @@
+{
+  "experiment": "E60 direct C1-C2 interval count and OFF central-prime collision control",
+  "date": "2026-09-02",
+  "proof_premise": false,
+  "source": {
+    "heights_branches_pivots": "E45 first 15 measured rows",
+    "beta_grid": [0.10, 0.25, 0.40, 0.45, 0.49],
+    "off_status": "counterfactual radial controls only; not asserted zeta zeros"
+  },
+  "direct_interval_rule": {
+    "interval": "I=(C_-,C_+]",
+    "count": "N_P(I)=pi(C_+)-pi(C_-)",
+    "von_mangoldt_interval_form": "N_P(I)=sum_r mu(r)/r * (J(C_+^(1/r))-J(C_-^(1/r)))",
+    "singleton_rule": "N_P(I)=1 => there exists a unique prime p in I; C3=p"
+  },
+  "on_reference": {
+    "case_count": 15,
+    "unit_cell_singleton_count": 15,
+    "unit_cell_unique_prime_equals_reference_pivot": 15,
+    "centers": [3,5,7,11,13,17,19,23,29,31,37,41,43,47,53]
+  },
+  "off_mirror_control": {
+    "pair_count": 75,
+    "member_cell_count": 150,
+    "unit_stage_both_member_and_mirror_singleton_same_reference_prime": 73,
+    "unit_stage_individual_cells_singleton_same_reference_prime": 148,
+    "unit_stage_exceptions": [
+      {
+        "zero_index": 3,
+        "T": "25.01085758014568876321379099256282181866",
+        "beta": "0.10",
+        "mirror_beta": "0.90",
+        "reference_prime": 7,
+        "mirror_stage1_cell": ["6.17120796372117319870312507957", "6.99715580294197543942478446691"],
+        "mirror_stage1_primes": [],
+        "distance_right_boundary_to_prime": "-0.00284419705802456057521553309405",
+        "first_common_capture_stage": 2,
+        "member_stage2_primes": [7],
+        "mirror_stage2_primes": [7]
+      },
+      {
+        "zero_index": 3,
+        "T": "25.01085758014568876321379099256282181866",
+        "beta": "0.25",
+        "mirror_beta": "0.75",
+        "reference_prime": 7,
+        "mirror_stage1_cell": ["6.17268633227119523292098117945", "6.99883203474934367498550291509"],
+        "mirror_stage1_primes": [],
+        "distance_right_boundary_to_prime": "-0.00116796525065632501449708491347",
+        "first_common_capture_stage": 2,
+        "member_stage2_primes": [7],
+        "mirror_stage2_primes": [7]
+      }
+    ],
+    "first_common_capture_stage_distribution": {
+      "1": 73,
+      "2": 2
+    },
+    "first_common_capture_both_cells_singleton_same_reference_prime": 75,
+    "first_common_capture_distinct_contact_cells": 75
+  },
+  "cross_checks": {
+    "E48": "all 75 OFF mirror controls eventually contain the same frozen canonical axis before later prime-content divergence",
+    "E56": "all 70 OFF quartet controls on the first 14 heights share the same local prime triple as the ON reference under its historical multi-prime readout",
+    "E54_K20": "a height-only image cannot admit a member-sensitive left inverse in the presence of an OFF mirror collision"
+  },
+  "logical_consequences": {
+    "unique_image": "if a true contact cell has N_P=1, then that zero has exactly one central prime image",
+    "not_yet_injectivity": "one zero -> one prime does not by itself imply one prime -> one zero",
+    "collision_observed": "in the finite OFF controls, distinct beta-complementary contact cells at equal T can share the same unique central prime",
+    "second_contradiction_route": "if the canonical prime-event map has a member-sensitive left inverse Inv with Inv(P(rho))=rho, then P(rho)=P(rho*) forces rho=rho*, hence beta=1/2",
+    "theorem_to_isolate": "prove prime-event antecedent uniqueness / left-invertibility from the semantic same-event provenance, not from the prime value alone"
+  }
+}

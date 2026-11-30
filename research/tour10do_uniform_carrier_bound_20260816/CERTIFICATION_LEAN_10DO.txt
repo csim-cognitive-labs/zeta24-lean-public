@@ -1,0 +1,28 @@
+# Tour 10DO / Round 26-EH — certification
+
+GLOBAL_EXIT=0
+
+## Erreurs / warnings imputés
+warning: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:59:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+warning: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:129:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+
+## #check
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:193:0: RhGap.UniformCarrierBoundAt : { ρ // RhGap.IsNontrivialZetaZero ρ } → Prop
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:194:0: RhGap.norm_trueZeroCarrier : ∀ (ρ : { ρ // RhGap.IsNontrivialZetaZero ρ }) (n : ℕ),
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:195:0: RhGap.uniformCarrierBoundAt_iff_half_le_re : ∀ (ρ : { ρ // RhGap.IsNontrivialZetaZero ρ }),
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:196:0: RhGap.uniformCarrierBound_iff_trueZeroRightHalfPlane : RhGap.UniformCarrierBound ↔ RhGap.TrueZeroRightHalfPlane
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:197:0: RhGap.uniformCarrierBound_iff_rh : RhGap.UniformCarrierBound ↔ RiemannHypothesis
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:198:0: RhGap.uniformCarrierBound_forces_rh : RhGap.UniformCarrierBound → RiemannHypothesis
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:199:0: RhGap.uniformTowerBoundAt_iff_half_le_re : ∀ (z : ℂ), RhGap.UniformTowerBoundAt z ↔ 1 / 2 ≤ z.re
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:200:0: RhGap.carrierBound_eq_towerBound : ∀ (ρ : { ρ // RhGap.IsNontrivialZetaZero ρ }),
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:201:0: RhGap.exists_unbounded_tower : ∃ z, ¬RhGap.UniformTowerBoundAt z
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:208:0: @RhGap.rest_decomposition_permits_two_radii : ∀ {ρ : { ρ // RhGap.IsNontrivialZetaZero ρ }},
+
+## #print axioms
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:203:0: 'RhGap.uniformCarrierBoundAt_iff_half_le_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:204:0: 'RhGap.uniformCarrierBound_iff_trueZeroRightHalfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:205:0: 'RhGap.uniformCarrierBound_iff_rh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:206:0: 'RhGap.uniformCarrierBound_forces_rh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:207:0: 'RhGap.uniformTowerBoundAt_iff_half_le_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:209:0: 'RhGap.exists_unbounded_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26EHUniformCarrierBoundTest.lean:210:0: 'RhGap.rest_decomposition_permits_two_radii' depends on axioms: [propext, Classical.choice, Quot.sound]

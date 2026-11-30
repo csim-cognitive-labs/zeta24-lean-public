@@ -1,0 +1,403 @@
+{
+  "canonical_block": {
+    "edge_indices_preserved": [
+      2,
+      3
+    ],
+    "primes": [
+      5,
+      7,
+      11
+    ],
+    "shared_central_prime": 7,
+    "sigma": [
+      -1,
+      1,
+      -1
+    ],
+    "transitions": [
+      "tau51",
+      "tau15"
+    ]
+  },
+  "countermodel_summary": {
+    "classification": {
+      "p3_to_carrier": "MISSING_THEOREM",
+      "path_covariance": "GENERIC_IDENTITY",
+      "residual_zero_blindness": "TARGET_STRENGTH_CONDITION",
+      "terminal_oriented_equality": "TARGET_STRENGTH_CONDITION"
+    },
+    "count": 4,
+    "oriented_fidelity_holds_count": 0,
+    "residual_zero_blind_holds_count": 0,
+    "terminal_path_covariance_max_error": 0.0,
+    "terminal_product_max_error": 1.1102230246251565e-16
+  },
+  "dynamic_plan_b_used": false,
+  "head_input_policy": "repository-only",
+  "known_height_control": {
+    "count": 100,
+    "critical_terminal_oriented_gap_max": 0.0,
+    "critical_terminal_path_covariance_max_error": 0.0,
+    "first": 14.134725141734695,
+    "last": 236.5242296658162,
+    "source": "research/tour10q_li_coefficient_audit_20260806/zeta_zeros_100_dps40.json"
+  },
+  "pivot_relation": {
+    "affine_claimed": false,
+    "full_pivot_provenance_cell": "UNKNOWN_MISSING_LEFT_RIGHT_TO_CARRIER_BRIDGE",
+    "linear_claimed": false,
+    "multiplicative_claimed": false,
+    "terminal_radial_projection": "INVOLUTIVE_AND_COVARIANT_GENERIC_IDENTITY"
+  },
+  "synthetic_offline_states": [
+    {
+      "central_factor_normalized_by_source": {
+        "norm": 0.8231712539930442,
+        "source_norm_included": false,
+        "value": [
+          -0.42266020148219846,
+          -0.7063775672283968
+        ]
+      },
+      "labelled_theta_contributions": {
+        "deltaLEFT": null,
+        "deltaREST": null,
+        "deltaRIGHT": null,
+        "reason": "No theorem identifies the Abel-Mobius real outputs with local carrier edge terms."
+      },
+      "local_edge": {
+        "defect_index_2": [
+          0.5866181894382446,
+          -0.972530608275074
+        ],
+        "defect_index_3": [
+          -0.5511621754579291,
+          1.0219784676003885
+        ],
+        "incoming_residual_index_2": [
+          -1.6205224579089317,
+          -0.9735540312614294
+        ],
+        "outgoing_residual_index_3": [
+          -1.0725120709989895,
+          1.9886782722195926
+        ],
+        "reflected_defect_index_2": [
+          0.4547651032939968,
+          -0.7539367010632853
+        ],
+        "residual_zero_blind_error": 0.2552812813268504
+      },
+      "paths": {
+        "max_abs_difference": 0.0,
+        "path_a_grammar_reversal": [
+          1.0820373898183429,
+          0.924182481501757
+        ],
+        "path_b_zero_reflection": [
+          1.0820373898183429,
+          0.924182481501757
+        ],
+        "scope": "generic terminal radial matrix only; not a P3-to-carrier provenance cell"
+      },
+      "pivot": {
+        "incoming_edge_index": 2,
+        "outgoing_edge_index": 3,
+        "pivot_prime": 7,
+        "pivot_prime_index": 3,
+        "primes": [
+          5,
+          7,
+          11
+        ],
+        "sigma": [
+          -1,
+          1,
+          -1
+        ],
+        "transitions": [
+          "tau51",
+          "tau15"
+        ]
+      },
+      "reflection": {
+        "beta": 0.4,
+        "defect": -0.09999999999999998,
+        "gamma": 14.0
+      },
+      "rho": {
+        "beta": 0.6,
+        "defect": 0.09999999999999998,
+        "gamma": 14.0
+      },
+      "terminal_operator": {
+        "incoming_01": 0.924182481501757,
+        "oriented_gap": 0.15785490831658588,
+        "outgoing_10": 1.0820373898183429,
+        "product": 1.0
+      }
+    },
+    {
+      "central_factor_normalized_by_source": {
+        "norm": 1.214814044039067,
+        "source_norm_included": false,
+        "value": [
+          -0.6237505818215744,
+          -1.0424530556681195
+        ]
+      },
+      "labelled_theta_contributions": {
+        "deltaLEFT": null,
+        "deltaREST": null,
+        "deltaRIGHT": null,
+        "reason": "No theorem identifies the Abel-Mobius real outputs with local carrier edge terms."
+      },
+      "local_edge": {
+        "defect_index_2": [
+          0.4547651032939968,
+          -0.7539367010632853
+        ],
+        "defect_index_3": [
+          -0.4088073794050638,
+          0.7580207019848522
+        ],
+        "incoming_residual_index_2": [
+          -1.174521722025388,
+          -0.7056121633497235
+        ],
+        "outgoing_residual_index_3": [
+          -0.7955024285930197,
+          1.4750401771863568
+        ],
+        "reflected_defect_index_2": [
+          0.5866181894382446,
+          -0.972530608275074
+        ],
+        "residual_zero_blind_error": 0.2552812813268504
+      },
+      "paths": {
+        "max_abs_difference": 0.0,
+        "path_a_grammar_reversal": [
+          0.924182481501757,
+          1.0820373898183429
+        ],
+        "path_b_zero_reflection": [
+          0.924182481501757,
+          1.0820373898183429
+        ],
+        "scope": "generic terminal radial matrix only; not a P3-to-carrier provenance cell"
+      },
+      "pivot": {
+        "incoming_edge_index": 2,
+        "outgoing_edge_index": 3,
+        "pivot_prime": 7,
+        "pivot_prime_index": 3,
+        "primes": [
+          5,
+          7,
+          11
+        ],
+        "sigma": [
+          -1,
+          1,
+          -1
+        ],
+        "transitions": [
+          "tau51",
+          "tau15"
+        ]
+      },
+      "reflection": {
+        "beta": 0.6,
+        "defect": 0.09999999999999998,
+        "gamma": 14.0
+      },
+      "rho": {
+        "beta": 0.4,
+        "defect": -0.09999999999999998,
+        "gamma": 14.0
+      },
+      "terminal_operator": {
+        "incoming_01": 1.0820373898183429,
+        "oriented_gap": 0.15785490831658588,
+        "outgoing_10": 0.924182481501757,
+        "product": 1.0
+      }
+    },
+    {
+      "central_factor_normalized_by_source": {
+        "norm": 0.6776109134004811,
+        "source_norm_included": false,
+        "value": [
+          -0.6774252686433027,
+          0.015860496933686553
+        ]
+      },
+      "labelled_theta_contributions": {
+        "deltaLEFT": null,
+        "deltaREST": null,
+        "deltaRIGHT": null,
+        "reason": "No theorem identifies the Abel-Mobius real outputs with local carrier edge terms."
+      },
+      "local_edge": {
+        "defect_index_2": [
+          -0.03706978708911828,
+          1.2894039243620345
+        ],
+        "defect_index_3": [
+          1.3469442897473183,
+          -0.05863041690437267
+        ],
+        "incoming_residual_index_2": [
+          -1.6105983062211089,
+          1.5287215596425898
+        ],
+        "outgoing_residual_index_3": [
+          2.621032563631407,
+          -0.11408952329756299
+        ],
+        "reflected_defect_index_2": [
+          -0.0222783644469091,
+          0.7749116680156113
+        ],
+        "residual_zero_blind_error": 0.5147048358275004
+      },
+      "paths": {
+        "max_abs_difference": 0.0,
+        "path_a_grammar_reversal": [
+          1.1708049129648923,
+          0.8541132591147454
+        ],
+        "path_b_zero_reflection": [
+          1.1708049129648923,
+          0.8541132591147454
+        ],
+        "scope": "generic terminal radial matrix only; not a P3-to-carrier provenance cell"
+      },
+      "pivot": {
+        "incoming_edge_index": 2,
+        "outgoing_edge_index": 3,
+        "pivot_prime": 7,
+        "pivot_prime_index": 3,
+        "primes": [
+          5,
+          7,
+          11
+        ],
+        "sigma": [
+          -1,
+          1,
+          -1
+        ],
+        "transitions": [
+          "tau51",
+          "tau15"
+        ]
+      },
+      "reflection": {
+        "beta": 0.30000000000000004,
+        "defect": -0.19999999999999996,
+        "gamma": 21.0
+      },
+      "rho": {
+        "beta": 0.7,
+        "defect": 0.19999999999999996,
+        "gamma": 21.0
+      },
+      "terminal_operator": {
+        "incoming_01": 0.8541132591147454,
+        "oriented_gap": 0.31669165385014686,
+        "outgoing_10": 1.1708049129648923,
+        "product": 1.0
+      }
+    },
+    {
+      "central_factor_normalized_by_source": {
+        "norm": 1.475773161594552,
+        "source_norm_included": false,
+        "value": [
+          -1.4753688446852216,
+          0.03454267816736537
+        ]
+      },
+      "labelled_theta_contributions": {
+        "deltaLEFT": null,
+        "deltaREST": null,
+        "deltaRIGHT": null,
+        "reason": "No theorem identifies the Abel-Mobius real outputs with local carrier edge terms."
+      },
+      "local_edge": {
+        "defect_index_2": [
+          -0.0222783644469091,
+          0.7749116680156113
+        ],
+        "defect_index_3": [
+          0.7410171775956614,
+          -0.03225534002143885
+        ],
+        "incoming_residual_index_2": [
+          -0.8460562466030712,
+          0.8030459363185509
+        ],
+        "outgoing_residual_index_3": [
+          1.4419528465077212,
+          -0.06276599350894789
+        ],
+        "reflected_defect_index_2": [
+          -0.03706978708911828,
+          1.2894039243620345
+        ],
+        "residual_zero_blind_error": 0.5147048358275004
+      },
+      "paths": {
+        "max_abs_difference": 0.0,
+        "path_a_grammar_reversal": [
+          0.8541132591147453,
+          1.1708049129648923
+        ],
+        "path_b_zero_reflection": [
+          0.8541132591147453,
+          1.1708049129648923
+        ],
+        "scope": "generic terminal radial matrix only; not a P3-to-carrier provenance cell"
+      },
+      "pivot": {
+        "incoming_edge_index": 2,
+        "outgoing_edge_index": 3,
+        "pivot_prime": 7,
+        "pivot_prime_index": 3,
+        "primes": [
+          5,
+          7,
+          11
+        ],
+        "sigma": [
+          -1,
+          1,
+          -1
+        ],
+        "transitions": [
+          "tau51",
+          "tau15"
+        ]
+      },
+      "reflection": {
+        "beta": 0.7,
+        "defect": 0.2,
+        "gamma": 21.0
+      },
+      "rho": {
+        "beta": 0.3,
+        "defect": -0.2,
+        "gamma": 21.0
+      },
+      "terminal_operator": {
+        "incoming_01": 1.1708049129648923,
+        "oriented_gap": 0.31669165385014697,
+        "outgoing_10": 0.8541132591147453,
+        "product": 0.9999999999999999
+      }
+    }
+  ]
+}

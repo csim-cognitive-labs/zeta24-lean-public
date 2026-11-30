@@ -1,0 +1,11 @@
+name,source,status,depends,revision
+∂d_ij/∂β = −2 Re Δ(x^ρ/ρ) ; ∂log C_k/∂β = −1/(β²+T²) ; |Q|; T invariants,A,IDENTITÉ,exact/contacts/mode,conservée ; trois objets séparés
+signe de d_ij = −signe cos(T_i log √(p_j p_{j+1})),E345/A,MESURE (623/640),exact,conservée ; phase de la DENSITÉ; pas de la Tour (327/640 avec φ_Q)
+dérive de phase linéaire entre Tours stables; battement 2π/ΔT,B,IDENTITÉ,mode,nouvelle : seule relation exacte du système stable
+d_center ≈ a d_prev + b d_next (régression),B,MESURE; portée limitée,exact,conclusion 'aucune loi bilatérale' SUSPENDUE
+transport : signes des modes (phase densité) → signes des apports exacts,B,MESURE,exact,nouvelle ; identité de transport par quadrature
+marges bilatérales ≫ déplacement radial réalisable,C,THÉORÈME COMPILÉ; portée limitée,contacts,conclusion 'les contacts ne discriminent pas' SUSPENDUE au-delà des marges testées
+borne indépendante du complément de comptage,D,CONJECTURE OUVERTE,exact,conservée
+hauteur + côté + emboîtement réduisent l'ensemble admissible,E,MESURE (non sur cet horizon),exact,reclassée mesure ; pas une réfutation générale
+gel de la paire miroir exclu par une contrainte arithmétique,F,NON TESTÉE comme loi,mode/exact,les objets sont comparés séparément ; 'stabilité ON non transmissible' NON ÉTABLI
+loi de raccordement bilatéral dans le système stable; transportée aux contributions exactes,G,CONJECTURE OUVERTE,mode→exact,cible du protocole corrigé ; non trouvée; non réfutée

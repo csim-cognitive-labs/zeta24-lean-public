@@ -1,0 +1,66 @@
+{
+  "claim_boundary": {
+    "discovery_claimed": false,
+    "proof_status": false,
+    "rh_claimed": false
+  },
+  "objects": [
+    {
+      "active_or_historical": "ACTIVE_DATA",
+      "exact_definition": "Certified list of first 100 positive zeta-zero ordinates; labels are expanded numerically into plus/conjugate rows.",
+      "file": "validation/riemann_zeta_alignment_p4/ZETA_ZERO_MANIFEST.json",
+      "known_bound": "Certified monotonic/distinct/source checks in manifest.",
+      "linear_or_nonlinear": "DATA",
+      "name": "ZETA_ZERO_MANIFEST",
+      "open_bound": "No claim about off-line zeros or multiplicities beyond manifest constants.",
+      "preserves_conjugate_rows": true,
+      "preserves_cross_terms": true,
+      "preserves_zero_labels": true
+    },
+    {
+      "active_or_historical": "ACTIVE_DATA",
+      "exact_definition": "Canonical consecutive gaps p[i+1]-p[i], length prime_count-1.",
+      "file": "validation/p4_autoresearch_prime/p4_structured_family_scale_campaign_009/prime_gap_census_N1000000.json",
+      "known_bound": "Manifest flags rh_claimed=false, proof_status=false.",
+      "linear_or_nonlinear": "DATA",
+      "name": "prime_gap_census_N1000000.successive_gaps",
+      "open_bound": "No independent upper bound on spectral Gram/defect observable.",
+      "preserves_conjugate_rows": "N/A",
+      "preserves_cross_terms": "N/A",
+      "preserves_zero_labels": "N/A"
+    },
+    {
+      "active_or_historical": "NUMERICAL_REUSE_OF_ACTIVE_LEAN_NORMALIZATION",
+      "exact_definition": "a^* G a with G_{rho,sigma}=∫w phi_rho conjugate(phi_sigma)",
+      "file": "research/tour10i_pre_positive_frame_20260803/run_terminal_positive_frame_experiment.py",
+      "known_bound": "Finite Gram is PSD by construction.",
+      "linear_or_nonlinear": "QUADRATIC",
+      "name": "finiteHeightWindowEnergy",
+      "open_bound": "Stable explicit lower frame constant under growing truncation/clusters.",
+      "preserves_conjugate_rows": true,
+      "preserves_cross_terms": true,
+      "preserves_zero_labels": true
+    }
+  ],
+  "prime_census_N": 1000000,
+  "prime_census_sha256": "798e6bf391c3baf28dfa61014c6ecceb31d45487ca98d9a3e7451c577e8777d0",
+  "prime_count": 1000000,
+  "successive_gaps_len": 999999,
+  "successive_gaps_prefix": [
+    1,
+    2,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    6,
+    2,
+    6,
+    4
+  ],
+  "zero_manifest_k": 100,
+  "zero_manifest_sha256": "f93f44fffcaf53efb0489836e814221e1731cf55d46878fc679ad8e33d6f4703",
+  "zero_provenance_sha256": "0725b9357cb27e6130d5e697dbe3267bc3d18e6849ae8b4b9087b004f9c41503"
+}

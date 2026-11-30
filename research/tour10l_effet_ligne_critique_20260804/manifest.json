@@ -1,0 +1,35 @@
+{
+  "artefacts": [
+    "PREREGISTRATION.md",
+    "FOCUSED_REPORT.md",
+    "HUNDRED_ZERO_EXTENSION_REPORT.md",
+    "REPORT.md",
+    "constellations_comparees.csv",
+    "ecarts_transitions_patterns_familles.json",
+    "focused_analysis.py",
+    "focused_comparisons.csv",
+    "focused_summary.json",
+    "hundred_zero_extension.py",
+    "hundred_zero_extension_comparisons.csv",
+    "hundred_zero_extension_results.json",
+    "hundred_zero_extension_summary.json",
+    "manifest.json",
+    "ordre_et_densite.json",
+    "precision.csv",
+    "premieres_differences.csv",
+    "run_experiment.py",
+    "runtime.json",
+    "summary.json",
+    "tour10k_consumed_chain.csv"
+  ],
+  "decisions": [
+    "EFFET PROPRE NON CONFIRME",
+    "EFFET PROPRE OBSERVE DANS LE DOMAINE ETUDIE",
+    "PREMIER VERROU TOUJOURS OUVERT",
+    "RESULTAT INSTABLE"
+  ],
+  "planned_comparisons": 1024,
+  "planned_critical_line_constellations": 64,
+  "planned_height_count": 64,
+  "planned_off_critical_constellations": 1024
+}

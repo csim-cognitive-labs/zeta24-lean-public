@@ -1,0 +1,40 @@
+experiments/e231_e238_lean_closure_probes/ProbeE233_SixBeats.lean:26:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hMirrorBeat :
+  ∀ {x : ℝ},
+    0 < x → ‖↑x ^ zeroPoint ⟨p.zLaterMember, hL⟩‖ * ‖↑x ^ (1 - (starRingEnd ℂ) (zeroPoint ⟨p.zLaterMember, hL⟩))‖ = x
+hPairModulus :
+  ∀ {x : ℝ},
+    0 < x →
+      ∀ (d T : ℝ),
+        ‖↑x ^ (↑(1 / 2 + d) + ↑T * Complex.I)‖ + ‖↑x ^ (↑(1 / 2 - d) + ↑T * Complex.I)‖ =
+          2 * x ^ (1 / 2) * Real.cosh (d * Real.log x)
+hPairEven : ∀ (q T d : ℝ), mirrorPairTerm q T (-d) = mirrorPairTerm q T d
+hFirstOrderBlind : ∀ (q T : ℝ) {f' : ℂ}, HasDerivAt (fun d => mirrorPairTerm q T d) f' 0 → f' = 0
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hMirrorBeat :
+  ∀ {x : ℝ},
+    0 < x → ‖↑x ^ zeroPoint ⟨p.zLaterMember, hL⟩‖ * ‖↑x ^ (1 - (starRingEnd ℂ) (zeroPoint ⟨p.zLaterMember, hL⟩))‖ = x
+hPairModulus :
+  ∀ {x : ℝ},
+    0 < x →
+      ∀ (d T : ℝ),
+        ‖↑x ^ (↑(1 / 2 + d) + ↑T * Complex.I)‖ + ‖↑x ^ (↑(1 / 2 - d) + ↑T * Complex.I)‖ =
+          2 * x ^ (1 / 2) * Real.cosh (d * Real.log x)
+hPairEven : ∀ (q T d : ℝ), mirrorPairTerm q T (-d) = mirrorPairTerm q T d
+hFirstOrderBlind : ∀ (q T : ℝ) {f' : ℂ}, HasDerivAt (fun d => mirrorPairTerm q T d) f' 0 → f' = 0
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+EXIT=1

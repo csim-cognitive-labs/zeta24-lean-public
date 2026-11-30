@@ -1,0 +1,6 @@
+configuration_kind,configuration,positive_zero_indices,positive_zero_count,conjugate_pairs_included,total_zero_terms_including_conjugates,exact_initial_prime_event_prefix,rmse_on_count_bounds,mean_absolute_error_on_count_bounds,first_inexact_predicted_event,corresponding_actual_prime,first_inexact_event_grammar_admissible
+isolated_conjugate_pair,conjugate_pair_1_isolated,1,1,1,2,8,0.645129115,0.50645,24,23,False
+isolated_conjugate_pair,conjugate_pair_2_isolated,2,1,1,2,4,0.635158612,0.5137815,10,11,False
+isolated_conjugate_pair,conjugate_pair_3_isolated,3,1,1,2,7,0.723785053,0.5849085,20,19,False
+isolated_conjugate_pair,conjugate_pair_4_isolated,4,1,1,2,7,0.644321095,0.502996333,20,19,False
+isolated_conjugate_pair,conjugate_pair_5_isolated,5,1,1,2,4,0.624617151,0.5030975,10,11,False

@@ -1,0 +1,23 @@
+{
+  "experiment": "ROUND5_METHOD_PAIR_FIRST_TABLE",
+  "proof_premise": false,
+  "table_rows_built": 480000,
+  "discovery_rows": 240000,
+  "holdout_rows": 240000,
+  "candidate_rule_A": {
+    "statement": "sign(pair_energy_pivot) = sign(beta-1/2), independent of gamma, grammar family, sigma, and prime value (closed-form prediction from Round26DR)",
+    "discovery_ok": 240000,
+    "discovery_violations": 0,
+    "holdout_ok": 240000,
+    "holdout_violations": 0,
+    "adversarial_family_shuffle_unaffected": true,
+    "classification": "CONFIRMED_DETERMINISTIC_GENERIC_IDENTITY"
+  },
+  "candidate_rule_B": {
+    "statement": "pair_difference_pivot_abs is monotone non-decreasing in |beta-1/2| at fixed (pivot,gamma)",
+    "monotone_ok": 400000,
+    "monotone_violations": 0,
+    "classification": "CONFIRMED_ON_TESTED_GRID"
+  },
+  "method_note": "the only candidate promoted here (rule A) is exactly the algebraic content already compiled in Round26DR; no new grammar-coupled rule was found or searched for beyond these two closed-form-motivated candidates -- consistent with the mandate that grammar/family/pattern act only as descriptive strata, never as an assumed producer"
+}

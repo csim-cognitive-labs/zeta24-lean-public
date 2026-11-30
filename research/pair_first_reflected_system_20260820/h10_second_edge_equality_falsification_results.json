@@ -1,0 +1,130 @@
+{
+  "experiment": "H10_SECOND_EDGE_EQUALITY_PRIME_ONLY_FALSIFICATION",
+  "proof_premise": false,
+  "head_input": "b5037c2bb13a4ce4add9e832c5e2565e89983022",
+  "kernel": "residue(x,rho) = -x^rho/(rho*(rho+1)), multiplicity control m=1",
+  "prime_condition": "sigma(p_n)=-1, sigma(p_{n+1})=+1, sigma(p_{n+2})=-1; the alternating tau51 then tau15 condition used in H10_TYPE_AUDIT.md §5",
+  "prime_limit": 300000,
+  "n_primes": 25997,
+  "n_alternating_blocks": 4400,
+  "n_true_zero_heights": 20,
+  "betas": [0.5, 0.49, 0.4, 0.25, 0.6, 0.75],
+  "cases_per_beta": 88000,
+  "quantity": "abs(zeroPrimeStepContribution(rho,n,1)-zeroPrimeStepContribution(mirror,n,1))",
+  "tolerance": 1e-12,
+  "results": {
+    "0.5": {
+      "n": 88000,
+      "zero_count_1e_12": 88000,
+      "min_abs": 0.0,
+      "median_abs": 0.0,
+      "max_abs": 0.0,
+      "min_rel": 0.0,
+      "median_rel": 0.0,
+      "max_rel": 0.0,
+      "first_nonzero": null
+    },
+    "0.49": {
+      "n": 88000,
+      "zero_count_1e_12": 0,
+      "min_abs": 1.1601545085805497e-05,
+      "median_abs": 0.00014075304434786072,
+      "max_abs": 0.005766584966614544,
+      "min_rel": 0.04295709809343207,
+      "median_rel": 0.21076870434993536,
+      "max_rel": 0.22292799811820366,
+      "first_nonzero": {
+        "gamma": 14.134725141734695,
+        "prime_index": 2,
+        "triple": [5, 7, 11],
+        "abs_difference": 0.00028444365668897197,
+        "abs_rho_edge": 0.0035429827655374412,
+        "abs_mirror_edge": 0.003823714562881492,
+        "relative_difference": 0.07438935412444062
+      }
+    },
+    "0.4": {
+      "n": 88000,
+      "zero_count_1e_12": 0,
+      "min_abs": 0.0001178107232130095,
+      "median_abs": 0.0017397779027539888,
+      "max_abs": 0.06393667818463256,
+      "min_rel": 0.3554313000960397,
+      "median_rel": 0.9062357218929626,
+      "max_rel": 0.9197192015150252,
+      "first_nonzero": {
+        "gamma": 14.134725141734695,
+        "prime_index": 2,
+        "triple": [5, 7, 11],
+        "abs_difference": 0.0028873235764673615,
+        "abs_rho_edge": 0.002486795791817118,
+        "abs_mirror_edge": 0.005336094097331421,
+        "relative_difference": 0.541093077408682
+      }
+    },
+    "0.25": {
+      "n": 88000,
+      "zero_count_1e_12": 0,
+      "min_abs": 0.0003188666949660587,
+      "median_abs": 0.010829404026410963,
+      "max_abs": 0.28710353139060096,
+      "min_rel": 0.6666045282598149,
+      "median_rel": 0.9973079889550667,
+      "max_rel": 0.998173902168977,
+      "first_nonzero": {
+        "gamma": 14.134725141734695,
+        "prime_index": 2,
+        "triple": [5, 7, 11],
+        "abs_difference": 0.007799498425257407,
+        "abs_rho_edge": 0.001326452271830337,
+        "abs_mirror_edge": 0.00901743988533477,
+        "relative_difference": 0.8649348955396837
+      }
+    },
+    "0.6": {
+      "n": 88000,
+      "zero_count_1e_12": 0,
+      "min_abs": 0.0001178107232130095,
+      "median_abs": 0.0017397779027539888,
+      "max_abs": 0.06393667818463256,
+      "min_rel": 0.3554313000960397,
+      "median_rel": 0.9062357218929626,
+      "max_rel": 0.9197192015150252,
+      "first_nonzero": {
+        "gamma": 14.134725141734695,
+        "prime_index": 2,
+        "triple": [5, 7, 11],
+        "abs_difference": 0.0028873235764673615,
+        "abs_rho_edge": 0.005336094097331421,
+        "abs_mirror_edge": 0.002486795791817118,
+        "relative_difference": 0.541093077408682
+      }
+    },
+    "0.75": {
+      "n": 88000,
+      "zero_count_1e_12": 0,
+      "min_abs": 0.0003188666949660587,
+      "median_abs": 0.010829404026410963,
+      "max_abs": 0.28710353139060096,
+      "min_rel": 0.6666045282598149,
+      "median_rel": 0.9973079889550667,
+      "max_rel": 0.998173902168977,
+      "first_nonzero": {
+        "gamma": 14.134725141734695,
+        "prime_index": 2,
+        "triple": [5, 7, 11],
+        "abs_difference": 0.007799498425257407,
+        "abs_rho_edge": 0.00901743988533477,
+        "abs_mirror_edge": 0.001326452271830337,
+        "relative_difference": 0.8649348955396837
+      }
+    }
+  },
+  "scientific_verdict": {
+    "beta_0_5": "equality holds identically because rho=mirror",
+    "offline_controls": "equality failed in every tested off-line synthetic reflected-pair control",
+    "exact_true_zero_theorem": "NOT numerically refuted, because no genuine off-line zeta zero is available to instantiate LocalizedMirrorPairPrimeWeldCase",
+    "prime_only_interpretation": "REFUTED: the alternating prime/grammar condition alone does not force second-edge row equality for generic reflected pairs",
+    "consequence": "Do not target MISSING_alternatingAssembly_forces_second_edge_row_equality as a prime-only producer. Any proof of the restricted true-zero theorem must use IsNontrivialZetaZero load-bearing or another zero-specific/global constraint."
+  }
+}

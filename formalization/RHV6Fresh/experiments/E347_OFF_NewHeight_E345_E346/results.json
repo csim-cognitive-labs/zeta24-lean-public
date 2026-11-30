@@ -1,0 +1,14 @@
+{
+  "scenario": "synthetic OFF mirror pair at new height; no ON substitution",
+  "beta": 0.3,
+  "mirror_beta": 0.7,
+  "T": 35.5,
+  "prime_gaps": 128,
+  "rms_off_gap": 0.3105,
+  "max_abs_off_gap": 0.8632,
+  "rms_residual_5on": 0.4457,
+  "rms_required_residual": 0.5538,
+  "figures_generated": 13,
+  "full_binary_assets_published": false,
+  "status": "diagnostic only, no RH proof"
+}

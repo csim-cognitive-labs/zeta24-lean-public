@@ -1,0 +1,112 @@
+{
+  "stage": 5,
+  "csv_file": "recovered_zeros_unvalidated_ctrlA.csv",
+  "sha256": "8c8ae56f702a44e0d9a05fad23a584ecd09e9b827130f37a2cf0d8b1f81b1e4b",
+  "params": {
+    "sigma": 0.03,
+    "u_lo": 1.0,
+    "u_hi_full": 16.555438101189427,
+    "u_hi_eff": 16.255438101189426,
+    "du": 0.00375,
+    "n_target": 5,
+    "esprit_order": 160,
+    "band": [
+      0.0,
+      80.0
+    ],
+    "x_max": 15485863,
+    "bin_refine": 64,
+    "max_nfev": 60,
+    "corruption_log": {
+      "control": "A_prime_to_composite_substitution",
+      "n_corrupted": 15,
+      "entries": [
+        {
+          "index": 1,
+          "orig_prime": 3,
+          "replaced_with": 9
+        },
+        {
+          "index": 2,
+          "orig_prime": 5,
+          "replaced_with": 25
+        },
+        {
+          "index": 3,
+          "orig_prime": 7,
+          "replaced_with": 49
+        },
+        {
+          "index": 4,
+          "orig_prime": 11,
+          "replaced_with": 121
+        },
+        {
+          "index": 5,
+          "orig_prime": 13,
+          "replaced_with": 169
+        },
+        {
+          "index": 6,
+          "orig_prime": 17,
+          "replaced_with": 289
+        },
+        {
+          "index": 7,
+          "orig_prime": 19,
+          "replaced_with": 361
+        },
+        {
+          "index": 8,
+          "orig_prime": 23,
+          "replaced_with": 529
+        },
+        {
+          "index": 9,
+          "orig_prime": 29,
+          "replaced_with": 841
+        },
+        {
+          "index": 10,
+          "orig_prime": 31,
+          "replaced_with": 961
+        },
+        {
+          "index": 11,
+          "orig_prime": 37,
+          "replaced_with": 1369
+        },
+        {
+          "index": 12,
+          "orig_prime": 41,
+          "replaced_with": 1681
+        },
+        {
+          "index": 13,
+          "orig_prime": 43,
+          "replaced_with": 1849
+        },
+        {
+          "index": 14,
+          "orig_prime": 47,
+          "replaced_with": 2209
+        },
+        {
+          "index": 15,
+          "orig_prime": 53,
+          "replaced_with": 2809
+        }
+      ]
+    },
+    "drop_prime_powers": false
+  },
+  "diagnostics": {
+    "O_bounded_self_check": true,
+    "O_min": -16.717658808302446,
+    "O_max": 14.814215914569104,
+    "internal_residual": 4.754312094366913,
+    "n_genuine_esprit_candidates_found": 14,
+    "n_von_mangoldt_entries": 1000618,
+    "elapsed_seconds": 1.7491803169250488
+  }
+}

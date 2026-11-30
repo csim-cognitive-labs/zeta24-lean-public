@@ -1,0 +1,47 @@
+{
+  "experiment": "E038_TOUR_10BK_COEFFICIENT_STRIPPING_HEIGHT_FIBER_RANK",
+  "claim_boundary": {"rh_claim": false, "lean_premise": false, "experiment_only": true},
+  "prime_power_comb": {
+    "N": 200000,
+    "prime_power_atoms": 18120,
+    "max_abs_derivative_jump_residual_first_2000": 8.881784197001252e-13
+  },
+  "radial_summary": {
+    "max_abs_H2_variance_identity_error": 1.7763568394002505e-14,
+    "critical_max_abs_inflation": 0.0,
+    "offline_min_inflation_test_grid": 4.804549375503342e-05,
+    "offline_min_H2_test_grid": 0.00019218428338785287
+  },
+  "hankel_examples": [
+    {"case":"critical_simple","distinct_beta":1,"rank":1,"H2":0.0},
+    {"case":"critical_multiplicity_4","distinct_beta":1,"rank":1,"H2":0.0},
+    {"case":"reflected_0.49_0.51","distinct_beta":2,"rank":2,"H2":0.00019218428338741683},
+    {"case":"reflected_0.4_0.6","distinct_beta":2,"rank":2,"H2":0.07699567317263793},
+    {"case":"reflected_0.25_0.75","distinct_beta":2,"rank":2,"H2":0.12132034355964211},
+    {"case":"two_reflected_pairs","distinct_beta":4,"rank":4,"H2":1.2258275623598944}
+  ],
+  "exact_fiber_laws": {
+    "radial_mass": "A_gamma(p)=sum_j m_j p^(beta_j-1/2)",
+    "reflection_inflation": "A_gamma(p)>=M_gamma with equality iff all beta_j=1/2",
+    "H2_variance": "M0*M2-M1^2=sum_{i<j}m_i*m_j(a_i-a_j)^2>=0",
+    "axis_moments": "odd derivatives at u=0 vanish by reflection; second derivative=sum_j m_j(beta_j-1/2)^2>=0",
+    "hankel_rank": "rank of the scale-moment Hankel matrix equals number of distinct real parts",
+    "recurrence": "fiber scale sequence is a positive exponential sum; its minimal recurrence roots are lambda^(beta_j-1/2) and occur in reciprocal pairs"
+  },
+  "coefficient_stripping": {
+    "smoothed_operator": "D(D+1) sends -m*exp(rho u)/(rho(rho+1)) to -m*exp(rho u)",
+    "prime_side_distribution": "D(D+1) smoothedVonMangoldtSum(exp u)=sum_n Lambda(n) delta(u-log n) distributionally",
+    "compiled_unsmoothed_projection": "exact_modal_projection_from_explicit_formula gives -m/rho*exp((rho-1/2)u); (D+1/2) strips rho"
+  },
+  "transformed_prime_power_grammar": {
+    "p_mod6_1": "powers stay 1 mod 6; edge 1->1",
+    "p_mod6_5": "powers alternate 5,1,5,1,...; edges 5->1 and 1->5"
+  },
+  "no_go": {
+    "T_only_implies_rank_one": false,
+    "finite_grammar_dimension_implies_rank_one": false,
+    "direct_local_prime_transition_coupling": false,
+    "Weil_or_Li_global_positivity_as_new_progress": false
+  },
+  "next_lock": "derive an independent prime-side law forcing the height-fiber radial moment sequence to have rank one / zero second radial moment"
+}

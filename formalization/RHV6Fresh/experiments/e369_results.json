@@ -1,0 +1,32 @@
+{
+  "experiment": "E369",
+  "rows": [
+    {
+      "N": 12,
+      "on_rms": 0.16801268824607404,
+      "off_beta_0_6_rms": 0.5536488353342969,
+      "same_beta_on_rms": 0.16801268824607402,
+      "off_minus_on_rms": 0.409986369574477,
+      "detectable_in_finite_range": true
+    },
+    {
+      "N": 24,
+      "on_rms": 0.1810357287107072,
+      "off_beta_0_6_rms": 0.5989109356343529,
+      "same_beta_on_rms": 0.1810357287107072,
+      "off_minus_on_rms": 0.44392875431619305,
+      "detectable_in_finite_range": true
+    },
+    {
+      "N": 36,
+      "on_rms": 0.18716072820434,
+      "off_beta_0_6_rms": 0.6201457546305107,
+      "same_beta_on_rms": 0.18716072820433996,
+      "off_minus_on_rms": 0.45982451486435194,
+      "detectable_in_finite_range": true
+    }
+  ],
+  "controls": "synthetic OFF constellation uses same heights and beta=.6; it is not asserted to be zeta zeros",
+  "conclusion": "beta changes the exact envelope, but finite ON/OFF separation does not prove absence of an authentic OFF constellation or control the infinite complement",
+  "status": "identifiability probe only"
+}

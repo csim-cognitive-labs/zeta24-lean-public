@@ -1,0 +1,43 @@
+{
+  "database_family": "E44_EXPERIMENT_DATABASE",
+  "active_schema": "3.2.0-methodology-reset",
+  "date": "2026-08-27",
+  "base": "research/e44_database_20260826/E44_EXPERIMENT_DATABASE.json",
+  "extensions_in_order": [
+    "research/e44_database_20260826/E44_CONTACT_ZERO_REGIME_V2.json",
+    "research/e44_database_20260826/E44_ZERO_REGIME_EXTENSION.json",
+    "research/e44_database_20260826/E44_BUDGET_RVM_DENSITY_EXTENSION.json",
+    "research/e44_database_20260826/E44_UNIFIED_HYPOTHESIS_CAMPAIGN_EXTENSION.json",
+    "research/e44_database_20260826/E44_TRUE_OFF_REVOCATION_20260827.json"
+  ],
+  "resolution_rule": "Later extensions override earlier scientific interpretations. Raw data remain immutable provenance. E44_TRUE_OFF_REVOCATION_20260827 is authoritative for every synthetic/arbitrary OFF interpretation.",
+  "true_off_rule": "A true OFF object must first be rho : {z : Complex // IsNontrivialZetaZero z}; beta=Re(rho), gamma=Im(rho), and OFF means beta != 1/2. Choosing beta/delta never creates zerohood.",
+  "raw_active_rounds": [
+    "research/zeta_zero_regime_e44_20260826/NINTH_ZERO_CONSTRAINT.json",
+    "research/zeta_zero_regime_e44_20260826/XI_E44_ODD_FACTOR_SCAN.json",
+    "research/zeta_zero_regime_e44_20260826/XI_2D_ROOT_BASIN_SCAN.json",
+    "research/xi_e44_constraint_round_20260826/RESULTS.json",
+    "research/xi_e44_constraint_round_20260826/SECOND_SERIES_RESULTS.json",
+    "research/xi_e44_constraint_round_20260826/INTERLACING_AND_CONTACT_DEGREE.json",
+    "research/xi_e44_budget_rvm_prime_density_20260826/RESULTS.json",
+    "research/xi_e44_constraint_round_20260826/unified_hypothesis_campaign/RESULTS.json",
+    "research/xi_e44_constraint_round_20260826/unified_hypothesis_campaign/TDD_RESULTS.json"
+  ],
+  "raw_round_policy": "Raw rounds containing synthetic OFF points are retained for formula/control provenance only and may not override the 2026-08-27 revocation extension.",
+  "lean_status": {
+    "formalization/rh_gap_criterion/RhGapCriterion/XiAGBudgetAndDensityBridge.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/XiAGAggregateBudgetNoGo.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/XiAGRiemannVonMangoldtBudget.lean": "LEAN_PROVED_CONDITIONAL_RVM_PLUS_UNCONDITIONAL_CRUDE",
+    "formalization/rh_gap_criterion/RhGapCriterion/XiAGPrimeDensityDecay.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/XiAGUnifiedExactInvariants.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/UnifiedTrueZeroConstraintClosure.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/TrueZeroE44MirrorContactRigidity.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/TrueZeroCommonContactProducerAudit.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/PrimeGrammarMemberContactDecoderNoGo.lean": "LEAN_PROVED",
+    "formalization/rh_gap_criterion/RhGapCriterion/SemanticTransportClosure20260821/PreR12MemberSensitiveAssemblyBoundary.lean": "LEAN_PROVED"
+  },
+  "codex_compile_mission": "research/true_zero_unified_closure_20260827/RUN_CODEX.md",
+  "active_last_socket": "derive an independent member-sensitive prime/grammar/assembly theorem on the same genuine rho that contradicts the certified OFF side before R12; collective CompleteGrammarBlock and bare common-contact/R12 producers are target-strength or information-insufficient",
+  "arbitrary_off_conclusions": "REVOKED",
+  "riemann_hypothesis_proved": false
+}

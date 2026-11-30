@@ -1,0 +1,20 @@
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:191:0: RhGap.chi3_completedLFunction_one_sub : ∀ (s : ℂ),
+  DirichletCharacter.completedLFunction RhGap.chi3 (1 - s) =
+    3 ^ (s - 1 / 2) * RhGap.chi3.rootNumber * DirichletCharacter.completedLFunction RhGap.chi3⁻¹ s
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:192:0: RhGap.chi3_differentiable_LFunction : Differentiable ℂ (DirichletCharacter.LFunction RhGap.chi3)
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:193:0: @RhGap.towerCharacter_sq_base : ∀ {A : ℝ},
+  0 < A → ∀ (ρ : ℂ), RhGap.towerCharacter (A ^ 2) ρ = RhGap.towerCharacter A ρ ^ 2
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:194:0: @RhGap.combined_floor_weight_ne_zero_iff : ∀ {n : ℕ} (m : ℕ), 1 + ↑(RhGap.sigma n) ^ m ≠ 0 ↔ RhGap.sigma n = 1 ∨ Even m
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:195:0: RhGap.inert_surviving_floor_eq_tower_over_p_sq : ∀ (n : ℕ) (ρ : ℂ) (k : ℕ),
+  RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ (2 * k) = RhGap.towerCharacter (↑(RhGap.p n) ^ 2) ρ ^ k
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:196:0: @RhGap.inert_radial_grid_ne_split_radial_grid : ∀ {n : ℕ},
+  1 < RhGap.p n →
+    ∀ {ρ : ℂ},
+      ρ.re ≠ 1 / 2 → ‖RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ 1‖ ≠ ‖RhGap.towerCharacter (↑(RhGap.p n) ^ 2) ρ ^ 1‖
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:198:0: 'RhGap.chi3_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:199:0: 'RhGap.chi3_completedLFunction_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:200:0: 'RhGap.chi3_differentiable_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:201:0: 'RhGap.combined_floor_weight_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:202:0: 'RhGap.inert_surviving_floor_eq_tower_over_p_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DOSplitInertTowerStep.lean:203:0: 'RhGap.inert_radial_grid_ne_split_radial_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8899 jobs).

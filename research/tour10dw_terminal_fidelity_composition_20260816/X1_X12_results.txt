@@ -1,0 +1,76 @@
+PROOF_PREMISE = false  (mesures numeriques, aucune conclusion de preuve)
+
+rho_1 = (0.5+14.134725141734695j)
+
+[X1] rawZeroPrimeSignature independante de l'etage m (via u=m log P)
+  m=1: -0.004309647506+0.002483838286j
+  m=2: -0.004309647506+0.002483838286j
+  m=3: -0.004309647506+0.002483838286j
+  m=5: -0.004309647506+0.002483838286j
+  m=9: -0.004309647506+0.002483838286j
+
+[X2] crossScaleSignature(P,Q)=(P/Q)^(rho-1/2) : beta et gamma conserves
+  P=11 Q=5: |s|=1.000000000 arg=-1.421742540  ecart_forme_fermee=1.87e-15
+  P=7 Q=3: |s|=1.000000000 arg=-0.590048245  ecart_forme_fermee=3.45e-15
+  P=23 Q=2: |s|=1.000000000 arg=+3.105977510  ecart_forme_fermee=1.76e-15
+
+[X3] rho vs reflect(rho) : defaut exact de crossScaleSignature
+  beta=0.5: |ratio-1|=0.000000e+00   (P/Q)^(2beta-1)=1.000000
+  beta=0.55: |ratio-1|=8.203739e-02   (P/Q)^(2beta-1)=1.082037
+  beta=0.7: |ratio-1|=3.707841e-01   (P/Q)^(2beta-1)=1.370784
+
+[X4] ancienne energie scalaire vs Gram hermitien, rho et conj(rho)
+  z=(0.5+14.134725141734695j): energie=4.948502851e-05  Gram=3.674324675e-06-2.446817014e-05j
+  z=(0.5-14.134725141734695j): energie=4.948502851e-05  Gram=3.674324675e-06+2.446817014e-05j
+  z=(0.7+14.134725141734695j): energie=1.111807442e-04  Gram=8.153720097e-06-5.429749090e-05j
+
+[X5] tau15/tau51 avant et apres carre (vrais premiers, n=2 et n=3)
+  n=2 p=5->7 etat 5->1: I15=0 I51=1 dphi=-1 cross=1 dphi^2=1
+  n=3 p=7->11 etat 1->5: I15=1 I51=0 dphi=+1 cross=1 dphi^2=1
+  n=4 p=11->13 etat 5->1: I15=0 I51=1 dphi=-1 cross=1 dphi^2=1
+  n=5 p=13->17 etat 1->5: I15=1 I51=0 dphi=+1 cross=1 dphi^2=1
+
+[X6] temoin (c+t,-t,0,0) : niveau ou t cesse d'etre libre
+  t=+0.00: L0 somme=1.000  L1 energie=1.0000  L2 orientation(v15-v51)=-0.000
+  t=+0.30: L0 somme=1.000  L1 energie=1.7800  L2 orientation(v15-v51)=-0.300
+  t=-1.30: L0 somme=1.000  L1 energie=1.7800  L2 orientation(v15-v51)=+1.300
+  -> L0 constant pour tout t ; L1 confond t=0.3 et t=-1.3 ; L2 les separe  => PREMIERE COUCHE TUEUSE = L2
+
+[X8] deux vrais premiers independants : reducteur inter-echelles
+  beta=0.5: |cross(rho)-cross(reflect)|=0.000000e+00
+  beta=0.52: |cross(rho)-cross(reflect)|=2.476220e-02
+  beta=0.6: |cross(rho)-cross(reflect)|=1.238869e-01
+
+[X9] CONTROLE NEGATIF : deux echelles DEPENDANTes (Q=P^2, log Q = 2 log P)
+  P=5.0 Q=P^2=25.0: |a-r|=4.215136e-01   (echelles dependantes: la fidelite n'est PAS testee)
+
+[X10] deformation beta=1/2+d : quelles relations eliminent d ?
+  d=0.00: |H|/|Hrefl| (P,Q)=1.000000  (P',Q')=1.000000  ecart=0.000e+00
+  d=0.05: |H|/|Hrefl| (P,Q)=1.489959  (P',Q')=1.524133  ecart=3.417e-02
+  d=0.15: |H|/|Hrefl| (P,Q)=3.307678  (P',Q')=3.540537  ecart=2.329e-01
+  -> les deux rapports coincident SEULEMENT en d=0 : c'est exactement le nouveau reducteur a deux produits
+
+[X11] vrai zero vs z generique : memes mesures
+  z=(0.5+14.134725141734695j): crossScale=0.148502478-0.988912036j  |Gram|=2.474251e-05
+  z=(0.5+14j): crossScale=0.042815665-0.999082989j  |Gram|=2.570260e-05
+  -> crossScale identique en forme (GENERIC_Z_VALID) ; le Gram porte l'amplitude (TRUE_ZERO_ONLY)
+
+[X12] plusieurs blocs grammaticaux reels
+  bloc [2,4) p=5..11: |cross(rho)-cross(refl)|=1.262368e-01
+  bloc [3,6) p=7..17: |cross(rho)-cross(refl)|=1.420878e-01
+  bloc [4,8) p=11..23: |cross(rho)-cross(refl)|=1.180843e-01
+
+[X7] windowedPairing complexe J1-J4 (fenetres reelles, positions premieres 2..18)
+  beta=0.5
+    J1_tau15       |V|=1.560683 arg=-3.104299  |V2-chi(logP)V|=5.28e-15
+    J2_tau51       |V|=3.745976 arg=+2.620159  |V2-chi(logP)V|=8.64e-15
+    J3_signedCob   |V|=2.559998 arg=-0.850517  |V2-chi(logP)V|=1.13e-14
+    J4_cross       |V|=5.136394 arg=+2.781936  |V2-chi(logP)V|=7.76e-15
+  beta=0.62
+    J1_tau15       |V|=2.170614 arg=-3.135316  |V2-chi(logP)V|=1.18e-14
+    J2_tau51       |V|=5.354106 arg=+2.548732  |V2-chi(logP)V|=1.51e-14
+    J3_signedCob   |V|=3.766046 arg=-0.923904  |V2-chi(logP)V|=1.97e-14
+    J4_cross       |V|=7.250720 arg=+2.718365  |V2-chi(logP)V|=1.55e-14
+  J5_CELL / J6_innovationJ : NON TESTES numeriquement (definitions internes au depot).
+  FAIT LEAN DECISIF : windowed_mode_scale_intertwining vaut pour TOUTE fenetre,
+  donc la valeur propre d'echelle est INDEPENDANTE de la fenetre : aucune fenetre ne discrimine.

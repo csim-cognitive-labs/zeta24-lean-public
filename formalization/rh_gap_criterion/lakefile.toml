@@ -1,0 +1,32 @@
+name = "rh_gap_criterion"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["RhGapCriterion"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "RhGapCriterion"
+# Total-coverage globs.  Without them `lake build` only compiles the transitive
+# import closure of the single root module, so any module absent from that closure
+# silently escapes the build while `lake build` still reports success.  The RH audit
+# discipline (sorry/admit/axiom counts over the WHOLE corpus) requires every file
+# under this library to be compiled, so the library is declared by glob.
+globs = ["RhGapCriterion.+", "RhGapCriterionTerminal"]
+
+[[lean_lib]]
+name = "RiemannHypothesisProof"
+# New RH formalization, rebuilt from zero from docs/RH_STRATEGIE_MATHEMATIQUE.md.
+# Imports Mathlib only: no legacy RH closure module, no Fiber/Raccord/Carrier/Surface/
+# Socket/Witness/DefectColumn object.  Declared by glob so that every module is really
+# compiled by the library target (see the build-graph trap).
+globs = ["RiemannHypothesisProof", "RiemannHypothesisProof.+"]

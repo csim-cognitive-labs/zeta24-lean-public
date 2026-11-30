@@ -1,0 +1,168 @@
+{
+ "rms_D": 0.506018103538768,
+ "rms_partial": [
+  0.4824197655982858,
+  0.47389748493557626,
+  0.4587629675427033,
+  0.4551344561683074,
+  0.4456812776634049
+ ],
+ "complement": {
+  "5": 0.4456812776634049,
+  "10": 0.41011558634401907,
+  "50": 0.27075431208447187,
+  "300": 0.10495766588524699,
+  "1000": 0.03750183699723137,
+  "5000": 0.011115531818547072
+ },
+ "found": [
+  {
+   "T": 14.129560038909608,
+   "beta": 0.5075284777631005,
+   "rank": 1
+  },
+  {
+   "T": 21.011845628194337,
+   "beta": 0.519888604321714,
+   "rank": 2
+  },
+  {
+   "T": 25.019273848443095,
+   "beta": 0.5264067627804013,
+   "rank": 3
+  },
+  {
+   "T": 30.421680670653863,
+   "beta": 0.536028953310278,
+   "rank": 4
+  },
+  {
+   "T": 32.9293966836769,
+   "beta": 0.5448931626457706,
+   "rank": 5
+  }
+ ],
+ "triplets": {
+  "Z1Z2Z3": {
+   "sum3_sign_eq_D": 80,
+   "rms_complement": 0.4587629675427033
+  },
+  "Z2Z3Z4": {
+   "sum3_sign_eq_D": 75,
+   "rms_complement": 0.4741276668683701
+  },
+  "Z3Z4Z5": {
+   "sum3_sign_eq_D": 75,
+   "rms_complement": 0.47655314701916296
+  }
+ },
+ "scenarios": {
+  "ON-ON-ON": 0.0,
+  "ON-OFF-ON": 0.1470738876318575,
+  "ON-OFF-mirrorOFF": 0.4198703946923031
+ },
+ "log": [
+  {
+   "test": "D_eq_one_plus_internal_minus_dF",
+   "status": "IDENTIT\u00c9",
+   "detail": "D_j = 1 + sauts internes \u2212 \u0394F sur 128/128 \u00e9carts",
+   "depends": "exact"
+  },
+  {
+   "test": "640_contributions_nonregression",
+   "status": "PASS",
+   "detail": "640 d_ij recalcul\u00e9s = archive E345 (max |\u0394| = 5.0e-10) ; objet = contribution exacte, pas le mode",
+   "depends": "exact"
+  },
+  {
+   "test": "sign_from_density_phase_at_midpoint",
+   "status": "MESURE",
+   "detail": "signe de d_ij = \u2212signe cos(T_i log \u221a(p_j p_(j+1))) sur 623/640 (phase de la densit\u00e9 exacte dS/du, phase nulle) ; avec la phase de la Tour normalis\u00e9e Q (\u2212arg \u03c1) : 327/640 \u2014 les deux objets n'ont PAS la m\u00eame phase (d\u00e9calage arctan(\u03b2/T)/T, contact_vs_densitySignChange)",
+   "depends": "exact"
+  },
+  {
+   "test": "S_eq_F_diff",
+   "status": "IDENTIT\u00c9",
+   "detail": "S_i = F_i \u2212 F_{i\u22121}",
+   "depends": "exact"
+  },
+  {
+   "test": "signs_vs_gap_class_mod6",
+   "status": "MESURE",
+   "detail": "association signe / classe mod 6 : p min = 0.070 (test \u03c7\u00b2 sur les signes des contributions exactes ; port\u00e9e = ce test seul)",
+   "depends": "exact"
+  },
+  {
+   "test": "mode_amplitudes_constant_order",
+   "status": "IDENTIT\u00c9",
+   "detail": "amplitudes des modes A_i = 2/|\u03c1_i| : 0.14141, 0.09511, 0.07995, 0.06573, 0.06072 (d\u00e9croissantes, constantes en u) ; l'ordre des |d_ij| par \u00e9cart d\u00e9pend des phases et des bornes, pas seulement de A_i",
+   "depends": "mode"
+  },
+  {
+   "test": "rms_decreases_with_k",
+   "status": "MESURE",
+   "detail": "RMS(D \u2212 \u03a3_{i\u2264k} d) : 0.5060, 0.4824, 0.4739, 0.4588, 0.4551, 0.4457",
+   "depends": "exact"
+  },
+  {
+   "test": "triplets_identity",
+   "status": "IDENTIT\u00c9",
+   "detail": "somme de trois contributions exactes = somme de trois fonctions de (\u03b2_i, T_i, bornes) ; Z1Z2Z3: signe = signe D sur 80/128, RMS compl\u00e9ment 0.459; Z2Z3Z4: signe = signe D sur 75/128, RMS compl\u00e9ment 0.474; Z3Z4Z5: signe = signe D sur 75/128, RMS compl\u00e9ment 0.477",
+   "depends": "exact"
+  },
+  {
+   "test": "contact_pitch_pi_over_T",
+   "status": "IDENTIT\u00c9",
+   "detail": "log C_{k+1} \u2212 log C_k = \u03c0/T sur tous les \u00e9tages des cinq Tours (contactAt_consecutive_logWidth)",
+   "depends": "contacts"
+  },
+  {
+   "test": "contact_vs_density_zero_offset",
+   "status": "IDENTIT\u00c9",
+   "detail": "log C_k \u2212 log Z_k = \u2212arctan(\u03b2/T)/T sur 231/231 (contact_vs_densitySignChange) : contact de la Tour Q \u2260 extremum de S",
+   "depends": "contacts"
+  },
+  {
+   "test": "contact_is_not_sign_change",
+   "status": "MESURE",
+   "detail": "changement de signe de d_ij \u00e0 l'\u00e9cart de Z_k : 142/231 ; \u00e0 l'\u00e9cart de C_k : 139/231 ; m\u00eame \u00e9cart : 228/231 \u2014 un contact (objet B) n'est pas un changement de signe d'apport (objet C)",
+   "depends": "contacts"
+  },
+  {
+   "test": "contacts_nested_k_ge_1",
+   "status": "TH\u00c9OR\u00c8ME COMPIL\u00c9",
+   "detail": "C_k(i+1) < C_k(i), k \u2265 1, Tours ON cons\u00e9cutives (windingNested_of_onLine)",
+   "depends": "contacts"
+  },
+  {
+   "test": "complement_decreases_never_zero",
+   "status": "MESURE",
+   "detail": "RMS du compl\u00e9ment D \u2212 \u03a3_{i\u2264N} d : N=5: 0.4457, N=10: 0.4101, N=50: 0.2708, N=300: 0.1050, N=1000: 0.0375, N=5000: 0.0111 (mesur\u00e9 par soustraction des vrais z\u00e9ros, jamais un certificat)",
+   "depends": "exact"
+  },
+  {
+   "test": "inverse_T_identification",
+   "status": "MESURE",
+   "detail": "5/5 fr\u00e9quences identifi\u00e9es (|T\u0302 \u2212 T| < 0,05) depuis 128 \u00e9carts, x \u2264 727 : T\u0302=14.1296 (rang 1) ; T\u0302=21.0118 (rang 2) ; T\u0302=25.0193 (rang 3) ; T\u0302=30.4217 (rang 4) ; T\u0302=32.9294 (rang 5)",
+   "depends": "exact"
+  },
+  {
+   "test": "inverse_beta_identification",
+   "status": "MESURE",
+   "detail": "|\u03b2\u0302 \u2212 1/2| max = 4.489e-02 ; \u03b2\u0302 = 0.5075, 0.5199, 0.5264, 0.5360, 0.5449 \u2014 identification de \u03b2 s\u00e9par\u00e9e de celle de T ; horizon 727, profil plat (E345 \u00a78)",
+   "depends": "exact"
+  },
+  {
+   "test": "contacts_from_reconstruction",
+   "status": "MESURE",
+   "detail": "contacts de la Tour (objet B) obtenus des extrema de S reconstruite (objet C) par la conversion compil\u00e9e : max |\u0394log C_k| = 3.10e-03",
+   "depends": "contacts"
+  },
+  {
+   "test": "hypothetical_replacement_defect",
+   "status": "MESURE",
+   "detail": "d\u00e9faut de REMPLACEMENT par \u00e9cart (hors compl\u00e9ment authentique) : ON-ON-ON: 0.0000, ON-OFF-ON: 0.1471, ON-OFF-mirrorOFF: 0.4199 \u2014 contr\u00f4le de non-correction (replacement_not_reconstruct) ; jamais une exclusion d'un OFF authentique, jamais un \u00e9nonc\u00e9 sur z\u00eata",
+   "depends": "exact"
+  }
+ ]
+}

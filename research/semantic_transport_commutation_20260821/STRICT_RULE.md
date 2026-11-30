@@ -1,0 +1,1 @@
+The future naturality theorem must be proved from a structural symmetry of the transported partnered object. A theorem equivalent to `d=0` is admissible only as a terminal readout, never as the producer.

@@ -1,0 +1,12 @@
+{
+  "experiment_id": "E044_TOUR_10BQ_T_CHANNEL_CURVATURE_NO_GO",
+  "claim_boundary": {"formal_scope_audit": true, "lean_premise": false, "rh_claim": false},
+  "hypothesis": "T grammar conservation implies continuous spectral radial flatness A_gamma''(0)=0",
+  "verdicts": {
+    "T_GRAMMAR_CONSERVATION_EXACT": true,
+    "T_SPECTRAL_CONTINUOUS_SCALE_FLATNESS": "NOT_PROVED",
+    "T_CONSERVATION_IMPLIES_RADIAL_CURVATURE_ZERO": "FALSE_INFERENCE",
+    "H_TCURV": "REJECTED"
+  },
+  "remaining_lock": "independent arithmetic identity connecting the Perron-unsmoothed atomic prime channel to each height fiber strongly enough to force radial saturation"
+}

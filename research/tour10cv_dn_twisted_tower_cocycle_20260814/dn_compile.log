@@ -1,0 +1,63 @@
+@RhGap.twistedTowerCharacter_eq_chi3_mul : ∀ {n : ℕ},
+  2 ≤ n → ∀ (ρ : ℂ), RhGap.twistedTowerCharacter n ρ = RhGap.chi3 ↑(RhGap.p n) * RhGap.towerCharacter (↑(RhGap.p n)) ρ
+RhGap.norm_twistedTowerCharacter : ∀ (n : ℕ) (ρ : ℂ),
+  ‖RhGap.twistedTowerCharacter n ρ‖ = ↑(RhGap.p n) ^ (-(ρ.re - 1 / 2))
+@RhGap.twistedTowerCharacter_succ : ∀ {n : ℕ},
+  2 ≤ n →
+    ∀ (ρ : ℂ),
+      RhGap.twistedTowerCharacter (n + 1) ρ =
+        ↑(1 - 2 * RhGap.cross n) * RhGap.towerCharacter (↑(RhGap.p (n + 1)) / ↑(RhGap.p n)) ρ *
+          RhGap.twistedTowerCharacter n ρ
+@RhGap.twistedTowerCharacter_block : ∀ {M N : ℕ} (ρ : ℂ),
+  RhGap.twistedTowerCharacter N ρ =
+    ↑(RhGap.sigma M * RhGap.sigma N) * RhGap.towerCharacter (↑(RhGap.p N) / ↑(RhGap.p M)) ρ *
+      RhGap.twistedTowerCharacter M ρ
+@RhGap.twistedTowerCharacter_block_prod : ∀ {M N : ℕ},
+  2 ≤ M →
+    M ≤ N →
+      ∀ (ρ : ℂ),
+        RhGap.twistedTowerCharacter N ρ =
+          ↑(∏ n ∈ Finset.Ico M N, (1 - 2 * RhGap.cross n)) * RhGap.towerCharacter (↑(RhGap.p N) / ↑(RhGap.p M)) ρ *
+            RhGap.twistedTowerCharacter M ρ
+@RhGap.twistedTower_ratio : ∀ {M N : ℕ} (ρ : ℂ),
+  RhGap.twistedTowerCharacter N ρ / RhGap.twistedTowerCharacter M ρ =
+    ↑(RhGap.sigma M * RhGap.sigma N) * RhGap.towerCharacter (↑(RhGap.p N) / ↑(RhGap.p M)) ρ
+@RhGap.norm_twistedTower_ratio : ∀ {M N : ℕ} (ρ : ℂ),
+  ‖RhGap.twistedTowerCharacter N ρ / RhGap.twistedTowerCharacter M ρ‖ =
+    (↑(RhGap.p N) / ↑(RhGap.p M)) ^ (-(ρ.re - 1 / 2))
+@RhGap.norm_twistedTower_ratio_eq_one_iff : ∀ {M N : ℕ},
+  M < N → ∀ (ρ : ℂ), ‖RhGap.twistedTowerCharacter N ρ / RhGap.twistedTowerCharacter M ρ‖ = 1 ↔ ρ.re = 1 / 2
+RhGap.twistedTowerCharacter_reflect : ∀ (n : ℕ) (ρ : ℂ),
+  RhGap.twistedTowerCharacter n (1 - (starRingEnd ℂ) ρ) = ((starRingEnd ℂ) (RhGap.twistedTowerCharacter n ρ))⁻¹
+RhGap.norm_twistedTowerCharacter_mul_reflect : ∀ (n : ℕ) (ρ : ℂ),
+  ‖RhGap.twistedTowerCharacter n ρ‖ * ‖RhGap.twistedTowerCharacter n (1 - (starRingEnd ℂ) ρ)‖ = 1
+RhGap.towerCharacter_pow_add_twisted_pow : ∀ (n : ℕ) (ρ : ℂ) (m : ℕ),
+  RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ m + RhGap.twistedTowerCharacter n ρ ^ m =
+    (1 + ↑(RhGap.sigma n) ^ m) * RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ m
+RhGap.twistedTowerCharacter_radialDeform : ∀ (n : ℕ) (ρ : ℂ) (d : ℝ),
+  RhGap.twistedTowerCharacter n (RhGap.radialDeform d ρ) = ↑(↑(RhGap.p n) ^ (-d)) * RhGap.twistedTowerCharacter n ρ
+@RhGap.twistedTower_ratio_radialDeform : ∀ {M N : ℕ} (ρ : ℂ) (d : ℝ),
+  RhGap.twistedTowerCharacter N (RhGap.radialDeform d ρ) / RhGap.twistedTowerCharacter M (RhGap.radialDeform d ρ) =
+    ↑((↑(RhGap.p N) / ↑(RhGap.p M)) ^ (-d)) * (RhGap.twistedTowerCharacter N ρ / RhGap.twistedTowerCharacter M ρ)
+@RhGap.radial_scalar_eq_one_iff : ∀ {M N : ℕ}, M < N → ∀ (d : ℝ), (↑(RhGap.p N) / ↑(RhGap.p M)) ^ (-d) = 1 ↔ d = 0
+@RhGap.radiallyBlindObservable_cannot_separate_radial : ∀ {F : (ℕ → ℂ) → Prop},
+  RhGap.RadiallyBlindObservable F →
+    ∀ (ρ : ℂ) (d : ℝ),
+      (F fun n => RhGap.twistedTowerCharacter n (RhGap.radialDeform d ρ)) ↔ F fun n => RhGap.twistedTowerCharacter n ρ
+@RhGap.arg_twistedTower_ratio_radialDeform_invariant : ∀ {M N : ℕ} (ρ : ℂ) (d : ℝ),
+  (RhGap.twistedTowerCharacter N (RhGap.radialDeform d ρ) /
+        RhGap.twistedTowerCharacter M (RhGap.radialDeform d ρ)).arg =
+    (RhGap.twistedTowerCharacter N ρ / RhGap.twistedTowerCharacter M ρ).arg
+@RhGap.grammarSpectralTransportCompatibility_re : ∀ {ρ : ℂ},
+  RhGap.GrammarSpectralTransportCompatibility ρ → ρ.re = 1 / 2
+'RhGap.twistedTowerCharacter_eq_chi3_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.norm_twistedTowerCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.twistedTowerCharacter_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.twistedTowerCharacter_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.norm_twistedTower_ratio_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.twistedTowerCharacter_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.twistedTowerCharacter_radialDeform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.radial_scalar_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.radiallyBlindObservable_cannot_separate_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.arg_twistedTower_ratio_radialDeform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.grammarSpectralTransportCompatibility_re' depends on axioms: [propext, Classical.choice, Quot.sound]

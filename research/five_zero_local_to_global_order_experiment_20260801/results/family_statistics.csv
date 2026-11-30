@@ -1,0 +1,5 @@
+prime_limit,transition_count,family_0_count,family_2_count,family_4_count,family_0_share,family_2_share,family_4_share,nonzero_families_alternate,maximum_prefix_abs_count2_minus_count4,final_count2_minus_count4
+1000,165,52,57,56,0.315151515,0.345454545,0.339393939,True,1,1
+10000,1226,471,378,377,0.384176183,0.308319739,0.307504078,True,1,1
+100000,9589,3852,2869,2868,0.401710293,0.299196997,0.29909271,True,1,1
+1000000,78495,32821,22837,22837,0.418128543,0.290935728,0.290935728,True,1,0

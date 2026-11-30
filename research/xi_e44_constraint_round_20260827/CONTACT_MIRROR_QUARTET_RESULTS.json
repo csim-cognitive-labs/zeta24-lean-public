@@ -1,0 +1,99 @@
+{
+  "experiment_id": "X30_SAME_OFF_QUARTET_CONTACT_LOGIC",
+  "date": "2026-08-27",
+  "object": {
+    "status": "SYNTHETIC_OFF_QUARTET_CONTROL_NOT_ZETA_ZEROS",
+    "gamma": "14.134725141734693790457251983562470270784257115699",
+    "upper_members": [
+      {"beta": "0.4"},
+      {"beta": "0.6"}
+    ],
+    "lower_members": [
+      {"beta": "0.4", "gamma_sign": "negative"},
+      {"beta": "0.6", "gamma_sign": "negative"}
+    ],
+    "center_control": {"beta": "0.5", "same_abs_gamma": true},
+    "note": "The OFF members are the existing same-height radial controls from the E44 database; they are not zeta zeros."
+  },
+  "exact_identities_tested": {
+    "q_m": "gamma/(m*pi)",
+    "delta_m": "m*pi/gamma",
+    "contact_phase": "theta_m=pi*q_m*log(L_m)",
+    "beta_decoder": "beta=gamma*cot(theta_m)",
+    "contact_center_decoder": "gamma*(cot(theta_left)+cot(theta_right))/2=1/2",
+    "contact_offset_decoder": "gamma*(cot(theta_right)-cot(theta_left))/2=beta-1/2",
+    "contact_y_decoder": "y=(gamma*(cot(theta_right)-cot(theta_left))/2)^2",
+    "stage_power_law_branch0": "L_m=L_1^m and R_m=R_1^m"
+  },
+  "stage_summary": {
+    "m_range": [1,10],
+    "decoded_center_all_stages": "0.5",
+    "decoded_x_all_stages": "0.1",
+    "decoded_y_all_stages": "0.01",
+    "quartet_radial_second_moment_all_stages": "0.04",
+    "contact_phase_invariant_all_stages": true,
+    "stage_power_law_verified_to_working_precision": true
+  },
+  "m1": {
+    "q": "4.4992227511047348484865414231801573901199855058177",
+    "delta": "0.22226061151439122613214092695083204789370388448241",
+    "beta_0_4": {
+      "L": "1.1153059281535733928957614810147082611032073997567",
+      "R": "1.39290201846163803270992560018697390331519862898",
+      "theta": "1.5425047775269110353522762639341283323292694172159"
+    },
+    "beta_0_5": {
+      "L": "1.1147483972579721718452566730024246771766175544194",
+      "R": "1.3922057199033372355691200354951151843985755941745",
+      "theta": "1.5354371953234305271214600550975809545616223394667"
+    },
+    "beta_0_6": {
+      "L": "1.1141914234880836084927185032651545358043309858304",
+      "R": "1.391510117137563052642490748996262345457336330103",
+      "theta": "1.5283731451959974635323531365260833228700369905816"
+    },
+    "center_reconstruction_error_L": "0.0",
+    "center_reconstruction_error_R": "0.0",
+    "raw_geometric_mean_L_error": "1.3928025905614457334e-7",
+    "raw_geometric_mean_R_error": "1.7394667155794946672e-7"
+  },
+  "m10": {
+    "q": "0.44992227511047348484865414231801573901199855058177",
+    "delta": "2.2226061151439122613214092695083204789370388448241",
+    "beta_0_4": {"L": "2.9781056874497725342290129672985620903871125498755", "R": "27.491958347512721358205406408531896479814478925639"},
+    "beta_0_5": {"L": "2.9632518629219080748277293748612089206921630062867", "R": "27.354837382685243330572248612381540699103920695964"},
+    "beta_0_6": {"L": "2.9484794922905224882921708491165980035347525862771", "R": "27.218468347897950471311430995372476684664048909255"},
+    "center_reconstruction_error_L": "0.0",
+    "center_reconstruction_error_R": "0.0",
+    "raw_geometric_mean_L_error": "3.7023845038270529305e-6",
+    "raw_geometric_mean_R_error": "0.000034178035049136102546"
+  },
+  "analytic_control_at_gamma": {
+    "0.4": {
+      "abs_zeta": "0.0826209343691009767215555604789568391391506490387223290398964",
+      "A": "-0.00000801268424711158497163457865557020588641566420834732026218044",
+      "G": "0.00138086429021519410697340933352248920148244983054417070607457"
+    },
+    "0.5": {
+      "abs_zeta": "1.92877332146452162425910945686752101236392590508518342049793e-49",
+      "A": "3.36243662467376704121650022931597248586668199503974050050805e-52",
+      "G": null
+    },
+    "0.6": {
+      "abs_zeta": "0.0761882599150840594390945515164654302580544096308668061698634",
+      "A": "-0.00000801268424711158497163457865557020588641566420834732026218044",
+      "G": "0.00138086429021519410697340933352248920148244983054417070607457"
+    }
+  },
+  "verdicts": {
+    "width_encodes_height_not_beta_at_fixed_stage": "EXACT_ALGEBRA",
+    "contact_phase_encodes_beta": "EXACT_ALGEBRA",
+    "mirror_contacts_recover_center": "EXACT_ALGEBRA",
+    "mirror_contacts_retain_radial_distance": "EXACT_ALGEBRA",
+    "radial_residue_y_stage_invariant": "EXACT_ALGEBRA",
+    "raw_LR_averaging_is_canonical": "NUMERIC_COUNTEREVIDENCE_DO_NOT_USE",
+    "contact_geometry_implies_zerohood": "NOT_ESTABLISHED",
+    "same_gamma_center_is_zero_in_this_control": "NUMERIC_CONTROL_ONLY; gamma was selected as a known central zero ordinate",
+    "riemann_hypothesis_proved": false
+  }
+}

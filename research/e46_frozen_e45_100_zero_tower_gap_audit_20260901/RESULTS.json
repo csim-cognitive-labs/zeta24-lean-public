@@ -1,0 +1,68 @@
+{
+  "experiment": "E46 frozen E45 extension to 100-zero manifest",
+  "summary": {
+    "zero_count": 100,
+    "pivot_rule": "E41 ordinal localization extended unchanged: Z_i -> standard prime p_{i+1} (p_1=2)",
+    "exact_three_prime_stage_count": 79,
+    "overshoot_count": 21,
+    "overshoot_rows": [26, 30, 32, 33, 40, 43, 46, 48, 54, 62, 67, 72, 75, 80, 81, 83, 85, 87, 90, 92, 93],
+    "first_ge3_count_distribution": {"3": 79, "4": 20, "5": 1},
+    "exact3_starts_at_pivot_count": 64,
+    "exact3_starts_at_predecessor_count": 15,
+    "exact3_starts_elsewhere_count": 0,
+    "strict_direction_comparison_count": 73,
+    "opposite_direction_count": 39,
+    "same_direction_count": 34,
+    "contact_gap_tie_rows": [14, 35, 38, 53],
+    "opposite_fraction": 0.5342465753424658,
+    "pearson_contact_vs_zero_gap_difference": -0.05891308365816552,
+    "two_sided_binomial_p_vs_half": 0.6399729317539424,
+    "first_new_counterexample_to_15_zero_orientation_claim": 15,
+    "rounding_robustness": "No discrete signature changes for 20-significant-digit rounding or global +/-1e-20, +/-1e-18, +/-1e-16, +/-1e-15, +/-1e-14, +/-1e-12 gamma perturbations."
+  },
+  "selected_rows": [
+    {
+      "zero_index": 15,
+      "pivot": 53,
+      "first_stage_with_at_least_three_primes": 4,
+      "first_prime_count": 3,
+      "primes_at_first_ge3": [53, 59, 61],
+      "contact_prime_gaps": [6, 2],
+      "zero_height_gap_previous": "4.2807655234717968166",
+      "zero_height_gap_next": "1.9672664814125670536",
+      "zero_gap_direction": -1,
+      "contact_gap_direction": -1,
+      "direction_opposite": false
+    },
+    {
+      "zero_index": 26,
+      "pivot": 103,
+      "first_stage_with_at_least_three_primes": 3,
+      "first_prime_count": 4,
+      "primes_at_first_ge3": [101, 103, 107, 109],
+      "three_prime_state": false
+    },
+    {
+      "zero_index": 85,
+      "pivot": 443,
+      "first_prime_count": 5,
+      "primes_at_first_ge3": [443, 449, 457, 461, 463],
+      "three_prime_state": false
+    }
+  ],
+  "exact_mathematical_law": {
+    "tower_right": "R_m = L * exp(m*pi/gamma)",
+    "tower_coordinate": "tau_rho(x) = (gamma/pi) * log(x/L)",
+    "prime_entry_stage": "s_rho(p) = ceil((gamma/pi) * log(p/L))",
+    "prime_gap_span": "D_rho(n) = (gamma/pi) * log(p_(n+1)/p_n) = (gamma/pi) * log(1 + g_n/p_n)",
+    "adjacent_zero_gap_link": "D_(i+1)(n)-D_i(n) = (DeltaGamma_i/pi) * log(1 + g_n/p_n)",
+    "prime_gap_inverse": "g_n = p_n * (exp(pi*D_rho(n)/gamma)-1)"
+  },
+  "scientific_status": {
+    "old_12_of_12_orientation_rule": "FALSIFIED_AS_UNIVERSAL",
+    "exact_three_prime_stage_for_every_zero": "FALSIFIED_AS_UNIVERSAL",
+    "tower_prime_log_gap_identity": "EXACT_ALGEBRAIC_CONSEQUENCE_OF_CORRECTED_TOWER_GEOMETRY",
+    "raw_zero_gap_equals_prime_gap": "FALSE_NOT_CLAIMED",
+    "zero_nullity_implies_numerical_prime_gap_nullity": "NOT_DERIVED"
+  }
+}

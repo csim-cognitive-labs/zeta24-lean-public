@@ -1,5 +1,7 @@
 # RHV6Fresh: Lean master document
 
+> **Update, 30 November 2026.** This document describes zeta24's own route as of 15 November. An external Lean proof of RH (Alpöge, with Claude, 20 November) now exists; it is not part of this project. See section 0 of the root `README.md`.
+
 > Condensed English master document (current state and latest module only). The complete French master with the full history is `RHV6final_STRATEGIE_LEAN.md`.
 
 State: 15 November 2026. Author: Charles S. All paths are relative to `formalization/RHV6Fresh/` unless stated otherwise.

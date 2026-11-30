@@ -1,0 +1,143 @@
+{
+  "status": "finite diagnostics; universal algebra in companion Lean TDD",
+  "indexing": "supplementary corpus starts at 5; not a replacement for E355",
+  "windows": [
+    {
+      "start_rank_from_5": 0,
+      "end_rank_from_5": 5000,
+      "first_prime": 5,
+      "last_prime": 48647,
+      "counts": {
+        "11": 994,
+        "15": 1490,
+        "51": 1490,
+        "55": 1026
+      },
+      "weighted": {
+        "11": 231853925.96356738,
+        "15": 352195907.5118605,
+        "51": 352242110.52866304,
+        "55": 238260271.294483
+      },
+      "exact_unweighted_endpoint": 0,
+      "weighted_coboundary": 92406.03360582207,
+      "boundary": 78286.2789366195,
+      "interior": -14119.754669202557,
+      "floating_identity_error": 0.0
+    },
+    {
+      "start_rank_from_5": 5000,
+      "end_rank_from_5": 10000,
+      "first_prime": 48647,
+      "last_prime": 104761,
+      "counts": {
+        "11": 1005,
+        "15": 1500,
+        "51": 1501,
+        "55": 994
+      },
+      "weighted": {
+        "11": 315778198.4736795,
+        "15": 472719980.4969157,
+        "51": 473005994.762004,
+        "55": 313805368.69048905
+      },
+      "exact_unweighted_endpoint": 1,
+      "weighted_coboundary": 572028.5301768769,
+      "boundary": 605601.6709404727,
+      "interior": 33573.14076359584,
+      "floating_identity_error": 0.0
+    },
+    {
+      "start_rank_from_5": 10000,
+      "end_rank_from_5": 15000,
+      "first_prime": 104761,
+      "last_prime": 163859,
+      "counts": {
+        "11": 1013,
+        "15": 1475,
+        "51": 1474,
+        "55": 1038
+      },
+      "weighted": {
+        "11": 351406402.36179245,
+        "15": 514060021.43351436,
+        "51": 513701639.69934475,
+        "55": 363481397.2109789
+      },
+      "exact_unweighted_endpoint": -1,
+      "weighted_coboundary": -716763.4683360873,
+      "boundary": -683139.5986187792,
+      "interior": 33623.869717308124,
+      "floating_identity_error": 0.0
+    },
+    {
+      "start_rank_from_5": 15000,
+      "end_rank_from_5": 20000,
+      "first_prime": 163859,
+      "last_prime": 224771,
+      "counts": {
+        "11": 1045,
+        "15": 1461,
+        "51": 1461,
+        "55": 1033
+      },
+      "weighted": {
+        "11": 388308843.0967431,
+        "15": 540725211.8085495,
+        "51": 541076291.9362111,
+        "55": 380632898.58803165
+      },
+      "exact_unweighted_endpoint": 0,
+      "weighted_coboundary": 702160.2553204205,
+      "boundary": 731355.8614161783,
+      "interior": 29195.606095757797,
+      "floating_identity_error": 0.0
+    }
+  ],
+  "artificial_closed_cycles": [
+    {
+      "scale": 1,
+      "common": 4,
+      "source_difference": 0,
+      "target_difference": 0,
+      "correlation": 0,
+      "closed_path": [
+        1,
+        1,
+        5,
+        5,
+        1
+      ]
+    },
+    {
+      "scale": 10,
+      "common": 40,
+      "source_difference": 0,
+      "target_difference": 0,
+      "correlation": 0,
+      "closed_path": [
+        1,
+        1,
+        5,
+        5,
+        1
+      ]
+    },
+    {
+      "scale": 1000,
+      "common": 4000,
+      "source_difference": 0,
+      "target_difference": 0,
+      "correlation": 0,
+      "closed_path": [
+        1,
+        1,
+        5,
+        5,
+        1
+      ]
+    }
+  ],
+  "conclusion": "Endpoint balance leaves a weighted interior term; no RH bound obtained"
+}

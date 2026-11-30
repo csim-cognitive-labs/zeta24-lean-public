@@ -1,0 +1,7 @@
+ℹ [8899/8901] Replayed RhGapCriterion.Round26DQSymmetricRadialWitness
+info: RhGapCriterion/Round26DQSymmetricRadialWitness.lean:182:0: RhGap.exists_symmetric_witness_at_every_radius : ∀ (γ d : ℝ),
+info: RhGapCriterion/Round26DQSymmetricRadialWitness.lean:183:0: RhGap.no_symmetry_package_law_forces_critical_line : ∀ (Law : (ℂ → ℂ) → ℂ → Prop),
+info: RhGapCriterion/Round26DQSymmetricRadialWitness.lean:185:0: 'RhGap.exists_symmetric_witness_at_every_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RhGapCriterion/Round26DQSymmetricRadialWitness.lean:186:0: 'RhGap.no_symmetry_package_law_forces_critical_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8901 jobs).
+Build completed successfully (8901 jobs).

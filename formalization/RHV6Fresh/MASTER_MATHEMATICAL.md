@@ -1,5 +1,7 @@
 # RHV6Fresh: Mathematical master document
 
+> **Update, 30 November 2026.** This document describes zeta24's own route as of 15 November. An external Lean proof of RH (Alpöge, with Claude, 20 November) now exists; it is not part of this project. See section 0 of the root `README.md`.
+
 > Condensed English master document (current state and latest attempt only). The complete French master with the full research history is `RHV6final_STRATEGIE_MATHEMATIQUE.md`.
 
 Conventions. Statement tags: `[C]` compiled in Lean (no `sorry`, no added axiom); `[N]` measured on a deterministic twin only (numerical observation, never a proof); `[def]` definition; `[<=>RH]` proved equivalent to RH (a characterisation, never a proof of RH); `[ND]` not derived. Lean files are under `formalization/RHV6Fresh/RHV6Fresh/Terminal/` unless stated otherwise. Twins use the Odlyzko zeros (up to 2,001,052) and the primes up to 3·10^7. Where a text and a compiled theorem disagree, the theorem prevails.

@@ -1,0 +1,29 @@
+/tmp/RHV4F19Goal.lean:15:2: error: unsolved goals
+z : TUpperNonTrivialZetaZero
+hOff : rZeroRadialPosition ↑z ≠ 1 / 2
+hHeight : rZeroHeight ↑(zUpperMirrorZero z) - rZeroHeight ↑z = 0
+hNonzero : 0 < |mirrorPhaseDisplacement z|
+hHalf : |mirrorPhaseDisplacement z| < Real.pi / (2 * rZeroHeight ↑z)
+hTangent :
+  Real.log ((trueTowerOf (zUpperMirrorZero z)).incidence (0 + 1)) -
+        Real.log ((trueTowerOf (zUpperMirrorZero z)).incidence 0) =
+      Real.pi / rZeroHeight ↑z ∧
+    |mirrorPhaseDisplacement z| < Real.pi / (2 * rZeroHeight ↑z)
+hOverlap :
+  max ((trueTowerOf z).logIncidence 0) ((trueTowerOf (zUpperMirrorZero z)).logIncidence 0) <
+    min ((trueTowerOf z).logIncidence (0 + 1)) ((trueTowerOf (zUpperMirrorZero z)).logIncidence (0 + 1))
+⊢ False
+z : TUpperNonTrivialZetaZero
+hOff : rZeroRadialPosition ↑z ≠ 1 / 2
+hHeight : rZeroHeight ↑(zUpperMirrorZero z) - rZeroHeight ↑z = 0
+hNonzero : 0 < |mirrorPhaseDisplacement z|
+hHalf : |mirrorPhaseDisplacement z| < Real.pi / (2 * rZeroHeight ↑z)
+hTangent :
+  Real.log ((trueTowerOf (zUpperMirrorZero z)).incidence (0 + 1)) -
+        Real.log ((trueTowerOf (zUpperMirrorZero z)).incidence 0) =
+      Real.pi / rZeroHeight ↑z ∧
+    |mirrorPhaseDisplacement z| < Real.pi / (2 * rZeroHeight ↑z)
+hOverlap :
+  max ((trueTowerOf z).logIncidence 0) ((trueTowerOf (zUpperMirrorZero z)).logIncidence 0) <
+    min ((trueTowerOf z).logIncidence (0 + 1)) ((trueTowerOf (zUpperMirrorZero z)).logIncidence (0 + 1))
+⊢ False

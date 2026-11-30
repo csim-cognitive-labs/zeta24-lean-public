@@ -1,0 +1,64 @@
+{
+  "experiment": "E44 x reconstructed primes/gaps x Transform6 x Chebyshev/VonMangoldt multistage mirror audit",
+  "zero_count": 15,
+  "stage1_beta_grid": ".01..99",
+  "off_mirror_beta_grid": ".01..49",
+  "mirror_rule": "1-beta",
+  "max_stage": 35,
+  "stage1_signature_change_rows": 0,
+  "mirror_indistinguishable_beta_by_stage_bound": {
+    "5": ".19..49",
+    "10": ".43..49",
+    "15": [0.48, 0.49],
+    "25": [0.49],
+    "35": []
+  },
+  "first_grammar_separation_distribution": {
+    "m5_row9_p23": 18,
+    "m7_row9_p23": 24,
+    "m11_row4_p7": 4,
+    "m14_row15_p47": 1,
+    "m21_row10_p29": 1,
+    "m31_row1_p2": 1
+  },
+  "representative_p23_m7": {
+    "beta_0_4": {
+      "L": 19.61772542174632,
+      "R": 31.016933142360454,
+      "primes": [23, 29, 31],
+      "prime_powers": [23, 25, 27, 29, 31],
+      "delta_psi": 12.64482745150298,
+      "D": "7*pi/2"
+    },
+    "beta_0_5": {
+      "L": 19.61176788480216,
+      "R": 31.007513878856773,
+      "primes": [23, 29, 31],
+      "prime_powers": [23, 25, 27, 29, 31],
+      "delta_psi": 12.64482745150298,
+      "D": "0"
+    },
+    "beta_0_6": {
+      "L": 19.60581241541677,
+      "R": 30.9980978843015,
+      "primes": [23, 29],
+      "prime_powers": [23, 25, 27, 29],
+      "delta_psi": 9.210840247017833,
+      "D": "-7*pi/3"
+    },
+    "delta_psi_difference": "log(31)",
+    "grammar": ["23->29 gap 6 tau55", "29->31 gap 2 tau51"]
+  },
+  "psi_before_prime_grammar_example": {
+    "beta_pair": [0.47, 0.53],
+    "first_psi_stage": 13,
+    "psi_event": "27=3^3",
+    "first_prime_grammar_stage": 14
+  },
+  "scientific_status": {
+    "stage1_local_signature_determines_D": "REFUTED_ON_GRID",
+    "multistage_mirror_separation": "OBSERVED_49_OF_49_BY_M35",
+    "universal_finite_stage_separation": "PAPER_DERIVATION_CANDIDATE",
+    "riemann_hypothesis_proved": false
+  }
+}

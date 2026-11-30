@@ -1,0 +1,10 @@
+{
+  "raw_tensor_rows": 560,
+  "pair_rows": 280,
+  "hostile_rows": 21,
+  "max_closed_form_relative_error": "2.23219530682232689413162586217163849423061094467e-101",
+  "vm_pair_excess_exact_numeric_replay": true,
+  "off_excess_survives_arbitrary_z_and_pseudo_primes": true,
+  "independent_prime_budget_found_by_experiment": false,
+  "experiment_is_proof_premise": false
+}

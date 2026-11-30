@@ -1,0 +1,4 @@
+placement,distance,actually_comparable,line_first_difference,off_line_first_difference,off_line_advances,reinforces_tour10k_chain,stable_80_160
+"(0.25, 0.75)",0.25,True,23,23,False,False,True
+"(0.10, 0.90)",0.4,True,23,13,True,False,True
+"(0.01, 0.99)",0.49,True,23,10,True,False,True

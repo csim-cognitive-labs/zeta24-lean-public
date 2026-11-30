@@ -1,0 +1,9 @@
+{
+  "sealed_utc": "2026-08-07T15:24:21Z",
+  "unvalidated_complex_poles_csv_sha256": "e94d7f0428f4194f8ce634fb952699c02c62b9c33d878657cfc5cf3d43ced501",
+  "unvalidated_summary_json_sha256": "ac287d5ae9a6d1154ddd3f72bd9dc4669ddcd1410dca4d57d1468f5624200205",
+  "runtime_json_sha256": "4a144a8579ab68e740c0e2b3c62e5a8a2486a91d322258da2aa8d3e713f34849",
+  "preregistration_md_sha256": "2dab8e04754227d6ecb863ded64981d51cecfd207f2b096e4ed29f1ee35df360",
+  "complex_pole_recovery_py_sha256": "b99af4df2534c81f89efa57b4a3acafbb58744d59c358fdad5969dcd83142f33",
+  "synthetic_calibration_json_sha256": "242ac6e6cade6160ec26971036008852ce81c863b77151dbb2b40dc3a5b3a1c0"
+}

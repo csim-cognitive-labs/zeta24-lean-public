@@ -1,0 +1,10 @@
+{
+  "RHV6Fresh.windowProjection": [
+    "RHV6Fresh.Terminal.GapTranslationInvariance",
+    "RHV6Fresh.Terminal.SpectralWindowProjection"
+  ],
+  "RHV6Fresh.windowProjection_finset_sum": [
+    "RHV6Fresh.Terminal.GapTranslationInvariance",
+    "RHV6Fresh.Terminal.SpectralWindowProjection"
+  ]
+}

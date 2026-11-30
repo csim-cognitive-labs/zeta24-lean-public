@@ -1,0 +1,44 @@
+{
+  "experiment": "XI_E44_INTERLACING_AND_CONTACT_DEGREE",
+  "date": "2026-08-26",
+  "interlacing_scan": {
+    "domain": {"x":[0.005,0.495],"t":[10,70]},
+    "radial_sections": 30,
+    "A_zero_count_per_section": 17,
+    "G_zero_count_per_section": 16,
+    "strict_alternation_sections": "30/30",
+    "A_G_common_zero_on_grid": false,
+    "minimum_vertical_separation_by_x": [0.5609957256964293,0.5615162850435595,0.5626932627161239,0.5645322008529661,0.5670418043824839,0.5702340431883783,0.5741242940636511,0.5787315255488608,0.5840785297583011,0.5901922064549012,0.5971038965905855,0.6048496545658819,0.6134705722592417,0.6230130583894671,0.6335290689475012,0.6450762942314131,0.6577183053943992,0.6715246515963469,0.6865709277470223,0.7029388178815992,0.7207161140019531,0.7272099727264045,0.7064673645843636,0.6988972833110175,0.7040740672299125,0.7127207938500035,0.7219962035280432,0.7318153379666654,0.7422070818191244,0.7532032517326499],
+    "global_min_gap": 0.5609957256964293,
+    "end_gap": 0.7532032517326499,
+    "note": "the tail is increasing; a coarse-grid middle fluctuation exists, so global monotonicity over every sampled x is not claimed without refined tracking of matched contour pairs",
+    "scientific_status": "STRICT_INTERLACING_SUPPORTED; GLOBAL_MONOTONE_GAP_HYPOTHESIS_REQUIRES_REFINED_PAIR_TRACKING"
+  },
+  "contact_coordinate_orientation": {
+    "finite_chart": "Gamma=m*pi*q; B=m*pi*q/tan(pi*q*log L)",
+    "jacobian_sign": "det d(B,Gamma)/d(L,q) = m*pi*dB/dL < 0 wherever the finite chart is regular",
+    "boundary_extension": "at q=0, dB/dL=-m/(L*log(L)^2)<0",
+    "paper_status": "PAPER_PROVED_ALGEBRA",
+    "meaning": "E44 reverses orientation but preserves absolute local degree on the regular contact chart"
+  },
+  "local_contact_winding": {
+    "trivial_rows_1_to_8": [
+      {"n":1,"L":0.6065306597126334,"winding":-1.0},
+      {"n":2,"L":0.7788007830714049,"winding":-1.0},
+      {"n":3,"L":0.8464817248906141,"winding":-1.0},
+      {"n":4,"L":0.8824969025845955,"winding":-1.0},
+      {"n":5,"L":0.9048374180359596,"winding":-1.0},
+      {"n":6,"L":0.9200444146293233,"winding":-1.0},
+      {"n":7,"L":0.9310627797040227,"winding":-1.0},
+      {"n":8,"L":0.9394130628134758,"winding":-1.0}
+    ],
+    "first_nontrivial_contact": {"beta":0.5,"gamma":14.134725141734695,"winding":-1.0},
+    "verdict": "NAIVE_LOCAL_DEGREE_MODE_SWITCH_AT_NINTH_VISIBLE_POINT_REFUTED",
+    "retained_fact": "the regime change remains boundary q=0/R=Infinity versus interior q>0/finite R, but local simple-zero degree is the same"
+  },
+  "status": {
+    "strict_interlacing_on_scanned_domain": true,
+    "local_degree_distinguishes_trivial_nontrivial": false,
+    "rh_proved": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "premiers": 9592,
+ "ecarts": 9591,
+ "zeros": 5000,
+ "rms_C5000": 0.35695728525908127,
+ "rms_RJ": 4.155420641920937,
+ "duree_s": 484.1,
+ "pass_": 10,
+ "fail": 0,
+ "stats": [
+  {
+   "contribution": "b1",
+   "rms_par_ecart": 0.019572862258727095,
+   "fraction_meme_signe_que_DeltaR": 0.5082890209571473,
+   "correlation_DeltaR": 0.01809443559085229,
+   "rms_DeltaC_m": 0.7524874658720967
+  },
+  {
+   "contribution": "b2",
+   "rms_par_ecart": 0.01893563387374038,
+   "fraction_meme_signe_que_DeltaR": 0.5073506412261495,
+   "correlation_DeltaR": 0.02775165387784271
+  },
+  {
+   "contribution": "b3",
+   "rms_par_ecart": 0.018698832239741475,
+   "fraction_meme_signe_que_DeltaR": 0.5099572515900324,
+   "correlation_DeltaR": 0.010634944240610402
+  },
+  {
+   "contribution": "S3",
+   "rms_par_ecart": 0.0334513504628762,
+   "fraction_meme_signe_que_DeltaR": 0.5099572515900324,
+   "correlation_DeltaR": 0.03224335955077182,
+   "rms_DeltaC_m": 0.7522518005099693
+  },
+  {
+   "contribution": "S300",
+   "rms_par_ecart": 0.22791993011167497,
+   "fraction_meme_signe_que_DeltaR": 0.5763736836617662,
+   "correlation_DeltaR": 0.31551257920611947,
+   "rms_DeltaC_m": 0.7142095859289918
+  },
+  {
+   "contribution": "S5000",
+   "rms_par_ecart": 0.574239886231559,
+   "fraction_meme_signe_que_DeltaR": 0.7681159420289855,
+   "correlation_DeltaR": 0.7392913706551995,
+   "rms_DeltaC_m": 0.5070959141382724
+  }
+ ]
+}

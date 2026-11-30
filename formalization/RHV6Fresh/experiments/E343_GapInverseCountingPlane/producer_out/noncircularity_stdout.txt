@@ -1,0 +1,4 @@
+PASS static_scan_producer — aucun motif interdit
+PASS guarded_rerun_exit — codes 0, 0
+PASS guarded_rerun_deterministic — 399af256b41c942d
+PASS guarded_rerun_matches_published_K3 — couples K=3 identiques aux sorties publiées

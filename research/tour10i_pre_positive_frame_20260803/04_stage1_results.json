@@ -1,0 +1,27 @@
+{
+  "decision": "D. POSITIVE_DEFECT_MATRIX_FAILS",
+  "mechanism_search": true,
+  "prime_limit": 1000000,
+  "riemann_hypothesis_proved": false,
+  "stage": "stage1",
+  "summary": {
+    "cluster_margin": 0.07395108256870814,
+    "cross_term_share": 0.6544812093064611,
+    "gram_independent_check": {
+      "max_abs_difference": 1.951987381003027e-18,
+      "method_a": "closed_form_window_integral",
+      "method_b": "mpmath_quadrature",
+      "sample_size": 10
+    },
+    "min_gram_eigenvalue": -1.6057667059706664e-15,
+    "min_normalized_orbit_margin": 0.0,
+    "min_scale_four_defect_eigenvalue": -1.2182788319267606,
+    "negative_direction_found": true,
+    "worst_adversarial_cancellation": 0.0
+  },
+  "zero_counts": [
+    25,
+    50,
+    100
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "claim_boundary": {
+    "experiment_only": true,
+    "lean_premise": false,
+    "rh_claim": false
+  },
+  "density_signal_rule": {
+    "all_2000": {
+      "e_minus1_count": 54,
+      "e_minus1_signal_nonnegative": 0,
+      "e_plus1_count": 63,
+      "e_plus1_signal_nonpositive": 0,
+      "signal_threshold_max": 0.4997468997197768,
+      "signal_threshold_min": 0.4550912327421947
+    },
+    "discovery_1_1000": {
+      "e_minus1_signal_nonnegative": 0,
+      "e_plus1_r_above_signal_threshold": 0,
+      "e_plus1_signal_nonpositive": 0
+    },
+    "holdout_1001_2000": {
+      "e_minus1_signal_nonnegative": 0,
+      "e_plus1_r_above_signal_threshold": 0,
+      "e_plus1_signal_nonpositive": 0
+    }
+  },
+  "exact_candidate_laws": {
+    "critical_equivalence": "under reflected symmetry, H2(p)=0 iff all Re rho=1/2",
+    "density_mass": "A_gamma(0)=M_gamma",
+    "h2": "H2(p)=M*A(2log p)-A(log p)^2",
+    "h2_pairwise": "H2(p)=sum_{i<j} m_i m_j (p^delta_i-p^delta_j)^2 >= 0",
+    "hankel_rank": "rank of [A((i+j)log p)] equals number of distinct Re rho in the fiber",
+    "radial_moment": "A_gamma(a)=sum_{rho in fiber} m_rho exp((Re rho-1/2)a)",
+    "reflection_evenness": "A_gamma(a)=A_gamma(-a)"
+  },
+  "experiment_id": "E038_TOUR_10BK_FIBER_RADIAL_MOMENT_RIGIDITY",
+  "numeric_stress": {
+    "actual_signal_cases": 84,
+    "actual_signal_rank_mismatches": 0,
+    "critical_fibers_max_abs_H2": 0.0,
+    "max_H2_minus_pairwise_square_abs": 3.795191259562988e-80,
+    "offline_fibers_min_abs_H2": 0.019248918293159147,
+    "radial_cases": 35
+  },
+  "verdicts": {
+    "ACTUAL_PERRON_ENVELOPE_RANK_EQUALS_DISTINCT_BETA_ON_STRESS": "PASS",
+    "DENSITY_SIGNAL_SIGN_RULE_2000": "FINITE_EXACT_HOLDOUT_PASS",
+    "MULTIPLICITY_DOES_NOT_INCREASE_RANK": "PASS",
+    "OFFLINE_HORIZONTAL_DISPERSION_GIVES_POSITIVE_H2": "PASS",
+    "PRIME_SIDE_H2_ZERO_LAW": "NOT_PROVED",
+    "RADIAL_HANKEL_POSITIVITY_STRESS": "PASS"
+  }
+}

@@ -1,0 +1,18 @@
+crible fait 1999954 premiers 2.2 s
+echantillon Q1 [107, 200, 200, 200, 200, 200, 200, 200] dont 40/bloc 320 ; Q2/Q3 [107, 400, 1508, 5821, 22934, 91511, 20000, 20000]
+ON cumules faits (1600 points x 2 001 052 zeros) 145.8 s
+M0 Q1a max 1.6094224031494591e-15 | Q1b {'err_bilan_rel_max': 1.0582409496683042e-16, 'err_somme_ordre_inverse_abs_max': 9.194034422677078e-17, 'niveau_ON2M_max_20pts': 0.01790735013356022, 'ok': True}
+M0 Q1c [(1, 0.05, [1355594.1, 2719802.7, 5723972.2, 8981220.7], True), (1, 0.1, [2095994.2, 4583343.4, 10594109.2, 18091496.8], True), (10, 0.05, [162572.2, 324337.8, 677765.2, 1063947.9], True), (10, 0.1, [251599.9, 547083.7, 1252999.8, 2142862.5], True)]
+M0 Q2a [([1, 10], 0.05, 4.4999222921228426e-39, 9.001530500448497e-13), ([1, 10], 0.1, 4.38846910976492e-39, 1.2159056768374785e-12), ([10, 100], 0.05, 2.593920116853445e-38, 1.2141318119883894e-12), ([10, 100], 0.1, 2.5069142020996664e-38, 1.1722568650208573e-12)]
+M0 Q2b [([1, 10], 0.05, 2.78e-05), ([1, 10], 0.1, 2.76e-05), ([10, 100], 0.05, 1.6e-06), ([10, 100], 0.1, 1.6e-06)]
+M0 Q3a {'premiers_testes': 1999998, 'dernier': 32452843, 'classes_dans_0_2_4': True, 'violations_alternance_classes_non_nulles': 0, 'paires_1_5_sans_5_1_entre': 0, 'paires_5_1_sans_1_5_entre': 0, 'nb_1_5': 564808, 'nb_5_1': 564809, 'ok': True}
+M0 OK
+M1 k 1 delta 0.05 pentes (i) 0.0267 (ii) 0.0254 (iii) 0.0267 (iv) 0.0311
+M1 k 1 delta 0.1 pentes (i) 0.085 (ii) 0.0872 (iii) 0.085 (iv) 0.0886
+M1 k 10 delta 0.05 pentes (i) 0.0238 (ii) 0.0452 (iii) 0.0238 (iv) 0.0274
+M1 k 10 delta 0.1 pentes (i) 0.0818 (ii) 0.089 (iii) 0.0818 (iv) 0.0859
+M2 paire (1, 10) delta 0.05 max|P| 0.003601 min theorique/max 0.79 fractions 4-7 [1.0, 1.0, 1.0, 1.0] cumulee bloc7 1.0 pente famille 0.0196 couple bas 0.0303 | M3 NON EVALUABLE : ensemble (b) vide dans tous les blocs
+M2 paire (1, 10) delta 0.1 max|P| 0.0036 min theorique/max 0.79 fractions 4-7 [1.0, 1.0, 1.0, 1.0] cumulee bloc7 1.0 pente famille 0.0778 couple bas 0.0882 | M3 NON EVALUABLE : ensemble (b) vide dans tous les blocs
+M2 paire (10, 100) delta 0.05 max|P| 0.000397 min theorique/max 0.91 fractions 4-7 [1.0, 1.0, 1.0, 1.0] cumulee bloc7 1.0 pente famille 0.0303 couple bas 0.0307 | M3 NON EVALUABLE : ensemble (b) vide dans tous les blocs
+M2 paire (10, 100) delta 0.1 max|P| 0.000396 min theorique/max 0.91 fractions 4-7 [1.0, 1.0, 1.0, 1.0] cumulee bloc7 1.0 pente famille 0.0892 couple bas 0.0891 | M3 NON EVALUABLE : ensemble (b) vide dans tous les blocs
+duree 154.7 s

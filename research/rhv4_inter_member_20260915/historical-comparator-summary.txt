@@ -1,0 +1,7 @@
+Build completed successfully (3863 jobs).
+Build completed successfully (3862 jobs).
+Nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LEAN_KERNEL_REPLAY=PASS
+RHV3_COMPARATOR=PASS

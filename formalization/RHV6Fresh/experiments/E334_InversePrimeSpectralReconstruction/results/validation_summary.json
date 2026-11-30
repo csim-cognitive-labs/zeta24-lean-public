@@ -1,0 +1,103 @@
+{
+ "n_reference": 5000,
+ "V0_max_abs_N_minus_prediction": 1.7260245323317073e-07,
+ "frequencies": {
+  "3": {
+   "recovered": 3,
+   "max_abs_err": 1.3257611897188326e-08,
+   "median_abs_err": 1.1667928845326969e-08,
+   "missing_heights": []
+  },
+  "10": {
+   "recovered": 10,
+   "max_abs_err": 1.3257611897188326e-08,
+   "median_abs_err": 3.0452227406385646e-09,
+   "missing_heights": []
+  },
+  "100": {
+   "recovered": 100,
+   "max_abs_err": 2.9381528463545692e-05,
+   "median_abs_err": 1.3017757538591468e-08,
+   "missing_heights": []
+  }
+ },
+ "spurious_components": [],
+ "missing_in_range": [],
+ "n_published_in_range": 105,
+ "n_components": 106,
+ "beta": {
+  "median_abs_beta_minus_half": 1.591655431263626e-08,
+  "max_abs_first10": 1.4467220701345185e-08,
+  "max_abs_all_wellmatched": 2.0828355348292012e-05
+ },
+ "other_methods": {
+  "C_modes_matched_first10": [
+   7,
+   0.0021775440919551414
+  ],
+  "C_gamma_median_abs_minus_half": 0.00016266106752152454,
+  "B_sigma06_peaks_matched_T_lt_118": [
+   37,
+   0.027878149603466795
+  ],
+  "n_published_T_lt_118": 37,
+  "X1e6_first10": [
+   10,
+   7.432817028529826e-09
+  ],
+  "X1e7_first10": [
+   10,
+   2.922506681102277e-09
+  ],
+  "D_beta_inversion_first10": [
+   0.499992229387568,
+   0.500015185355971,
+   0.49999631921681764,
+   0.4999913387782459,
+   0.5000172946622804,
+   0.5000014407307325,
+   0.499974125615622,
+   0.4999910415576975,
+   0.5000259602598767,
+   0.5000057150104635
+  ],
+  "hann_first30_median_err": 0.00038215164560995163
+ },
+ "Treq_vs_published_count": [
+  {
+   "decade": 1.0,
+   "Treq_median": 33.772121026090275,
+   "n_published_below_Treq_median": 5
+  },
+  {
+   "decade": 2.0,
+   "Treq_median": 274.10395902570946,
+   "n_published_below_Treq_median": 122
+  },
+  {
+   "decade": 3.0,
+   "Treq_median": 2218.6376118601634,
+   "n_published_below_Treq_median": 1720
+  },
+  {
+   "decade": 4.0,
+   "Treq_median": 17584.80307908107,
+   "n_published_below_Treq_median": ">5000 (T_req au-dela de la liste)"
+  },
+  {
+   "decade": 5.0,
+   "Treq_median": 149333.97054221708,
+   "n_published_below_Treq_median": ">5000 (T_req au-dela de la liste)"
+  },
+  {
+   "decade": 6.0,
+   "Treq_median": 1297577.075167023,
+   "n_published_below_Treq_median": ">5000 (T_req au-dela de la liste)"
+  },
+  {
+   "decade": 7.0,
+   "Treq_median": 11434616.835091816,
+   "n_published_below_Treq_median": ">5000 (T_req au-dela de la liste)"
+  }
+ ]
+}

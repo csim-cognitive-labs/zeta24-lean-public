@@ -1,5 +1,7 @@
 # RHV6Fresh: semantic master document (English, condensed)
 
+> **Update, 30 November 2026.** This document describes zeta24's own route as of 15 November. An external Lean proof of RH (Alpöge, with Claude, 20 November) now exists; it is not part of this project. See section 0 of the root `README.md`.
+
 > Condensed English master document (current state and latest attempt only). The complete French master with the full research history is `RHV6final_STRATEGIE_SEMANTIQUE.md`.
 
 State: 15 November 2026 (HEAD `4d4114c6` of the private research repository). Author: Charles S.

@@ -1,0 +1,40 @@
+{
+  "worker_cap_allowed": 7,
+  "workers_actually_used": 1,
+  "note": "single-process sequential pipeline throughout; no multiprocessing pool was used since neither stage's computation was split into independent parallel configurations. OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=NUMEXPR_NUM_THREADS=1 set before all numerics.",
+  "stage_5": {
+    "wall_clock_seconds": 2.74,
+    "cpu_percent": 99,
+    "peak_rss_kb": 279272,
+    "measured_with": "/usr/bin/time -v venv/bin/python run_recovery.py --stage 5",
+    "internal_pipeline_elapsed_seconds": 1.53
+  },
+  "stage_100": {
+    "esprit_order_1500_extraction_seconds": 149.34,
+    "full_first_pass_seconds_ESPRIT_plus_padded_refinement_DISCARDED": 748.86,
+    "note_discarded_run": "the first stage-100 pass padded missing ranks with synthetic evenly-spaced frequency guesses that survived nonlinear refinement into the output CSV; this violated the no-fabrication rule and was discarded. Its wall time is reported for honesty about total compute spent, but its CSV/seal were NOT used.",
+    "genuine_only_refinement_primary_seconds": 85.17,
+    "longdouble_D_and_O_recompute_seconds": 3.77,
+    "genuine_only_refinement_stability_pass_seconds": 40.88,
+    "final_reported_pipeline_wall_seconds_genuine_only": 279.16,
+    "peak_rss_kb_observed_during_esprit_svd": 3776332,
+    "measured_with": "ps -o rss during the order-1500 background/foreground run"
+  },
+  "corrective_round_ladder_2026-08-06": {
+    "note": "sigma per rung chosen a priori from the classical tail-budget criterion (PREREGISTRATION.md section 11), never tuned against the manifest. All wall times are single-process, OMP/OPENBLAS/MKL/NUMEXPR threads=1.",
+    "R_5":   {"wall_clock_seconds": 1.01,  "internal_residual": 0.0616},
+    "R_10":  {"wall_clock_seconds": 1.03,  "internal_residual": 0.1107},
+    "R_25":  {"wall_clock_seconds": 2.05,  "internal_residual": 0.1844},
+    "R_50":  {"wall_clock_seconds": 10.69, "internal_residual": 0.3214},
+    "R_100": {
+      "wall_clock_seconds": 77.19,
+      "internal_residual": 0.5588,
+      "peak_rss_kb": 695904,
+      "cpu_percent": 99,
+      "measured_with": "/usr/bin/time -v venv/bin/python -c 'run_ladder_rung(100)'"
+    },
+    "workers_used": 1,
+    "hard_cap_seconds_per_rung": 900,
+    "all_rungs_within_cap": true
+  }
+}

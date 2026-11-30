@@ -1,0 +1,18 @@
+{
+  "stage": "ladder_R5",
+  "n_ranks_checked": 5,
+  "n_recovered": 5,
+  "first_unrecovered_rank": null,
+  "tol": 0.08487672251555749,
+  "max_abs_error": 0.0011530429595119074,
+  "median_abs_error": 0.00010544215431096404,
+  "errors": [
+    3.042796530472458e-05,
+    1.880437155676873e-05,
+    0.00010544215431096404,
+    0.0011530429595119074,
+    0.0004595224608081594
+  ],
+  "seal_hash_checked": true,
+  "seal_hash": "771c8510d5f748fb7503476a82f37de61c4143f40ca114a6ecc0da6eddd461c3"
+}

@@ -1,0 +1,39 @@
+{
+  "block_functional": {
+    "blocks_tested": 2880,
+    "definition": "F=sum_k grammarWeight_k * E_gamma(p_right_k)",
+    "equivalent": "F=sum w A_gamma(log p_right)-M_gamma(state_out-state_in)",
+    "max_boundary_identity_abs_error": 5.684341886080802e-14,
+    "off_line_sign": "for every block with a change, sign(F)=last nonzero grammarWeight",
+    "violations": 0
+  },
+  "claim_boundary": {"experiment_only": true,"lean_premise": false,"rh_claim": false},
+  "experiment_id": "E041_TOUR_10BN_GRAMMAR_RADIAL_BOUNDARY_SATURATION",
+  "load_bearing_counterexample": {
+    "meaning": "without alternating directed changes, strict radial growth alone does not prevent cancellation",
+    "strictly_increasing_excess": [1,2,3],"sum": 0,"weights": [1,1,-1]
+  },
+  "prime_grammar": {
+    "boundary_law": "sum grammarWeight = state_out-state_in",
+    "change_alternation_violations": 0,"change_count": 11851,"prime_count_used": 19998
+  },
+  "radial": {
+    "law": "E_gamma(p)=A_gamma(log p)-M_gamma; under reflection E=0 iff vertical, else E>0 and strictly increasing for p>1",
+    "monotonicity_stress": {
+      "critical2_plus_pair_.10": {"min_excess": 0.02595886560880345,"strict_increase_violations": 0},
+      "critical_mult1": {"all_zero": true},"critical_mult5": {"all_zero": true},
+      "pair_delta_.001": {"min_excess": 2.5902909532860008e-06,"strict_increase_violations": 0},
+      "pair_delta_.01": {"min_excess": 0.0002590346307833613,"strict_increase_violations": 0},
+      "pair_delta_.10": {"min_excess": 0.02595886560880345,"strict_increase_violations": 0},
+      "pair_delta_.40": {"min_excess": 0.42895949959663193,"strict_increase_violations": 0},
+      "two_pairs": {"min_excess": 0.19004795180644596,"strict_increase_violations": 0}
+    }
+  },
+  "verdicts": {
+    "BLOCK_INTERNAL_CANCELLATION_OFFLINE": "IMPOSSIBLE_FOR_THIS_FUNCTIONAL",
+    "CRITICAL_BLOCK_FUNCTIONAL": "IDENTICALLY_ZERO",
+    "GRAMMAR_ALTERNATION_LOAD_BEARING": "YES",
+    "PRIME_SIDE_REQUIRES_ZERO_FUNCTIONAL_INDEPENDENTLY": "NOT_PROVED",
+    "RADIAL_EXCESS_STRICT_MONOTONE_OFFLINE": "PASS_STRESS_AND_ALGEBRAIC"
+  }
+}

@@ -1,0 +1,40 @@
+# Tour 10DK — les deux cotes de la soudure, types Lean exacts
+# Sonde rejouable : placer ce contenu dans RhGapCriterion/ZZWeldProbe.lean puis
+#   $ lake env lean RhGapCriterion/ZZWeldProbe.lean
+
+== SOURCE (le fichier sonde) ==
+import RhGapCriterion.Round26EEGrammarFinitenessSubstitution
+open RhGap
+#check @RhGap.completeGrammarBlock_state_finite
+#check @RhGap.exists_grammatical_return
+#check @RhGap.prod_one_sub_two_cross_of_return
+#check @RhGap.trueZeroCarrier_return_eq_towerCharacter
+#check @RhGap.LoopPowerBoundedAt
+#check @RhGap.loopPowerBoundedAt_iff_half_le_re
+#check @RhGap.trueZeroLoopPowerBounded_forces_rh
+#check @RhGap.grammatical_return_does_not_decide_loop
+#check @RhGap.grammatical_return_is_not_transport_return
+
+== SORTIE ==
+@completeGrammarBlock_state_finite : ∀ {n : ℕ},
+  2 ≤ n →
+    ∀ (k i : ℕ),
+      i < k →
+        blockState (completeGrammarBlockOf piCount p gnat n k) i = 1 ∨
+          blockState (completeGrammarBlockOf piCount p gnat n k) i = 5
+@exists_grammatical_return : ∀ {M : ℕ}, 2 ≤ M → ∃ A B, 2 ≤ A ∧ A < B ∧ sigma A = sigma B
+@prod_one_sub_two_cross_of_return : ∀ {A B : ℕ},
+  2 ≤ A → A ≤ B → sigma A = sigma B → ∏ n ∈ Finset.Ico A B, (1 - 2 * cross n) = 1
+@trueZeroCarrier_return_eq_towerCharacter : ∀ {A B : ℕ},
+  sigma A = sigma B →
+    ∀ (ρ : { ρ // IsNontrivialZetaZero ρ }),
+      trueZeroCarrier ρ B / trueZeroCarrier ρ A = towerCharacter (↑(p B) / ↑(p A)) ↑ρ
+LoopPowerBoundedAt : ℕ → ℕ → ℂ → Prop
+@loopPowerBoundedAt_iff_half_le_re : ∀ {M N : ℕ}, M < N → ∀ {ρ : ℂ}, LoopPowerBoundedAt M N ρ ↔ 1 / 2 ≤ ρ.re
+@trueZeroLoopPowerBounded_forces_rh : ∀ {M N : ℕ}, M < N → TrueZeroLoopPowerBounded M N → RiemannHypothesis
+@grammatical_return_does_not_decide_loop : ∀ {A B : ℕ},
+  A < B → (∃ z, LoopPowerBoundedAt A B z) ∧ ∃ z, ¬LoopPowerBoundedAt A B z
+@grammatical_return_is_not_transport_return : ∀ {A B : ℕ},
+  A < B →
+    ∀ {ρ : { ρ // IsNontrivialZetaZero ρ }},
+      sigma A = sigma B → (↑ρ).re ≠ 1 / 2 → ‖trueZeroCarrier ρ B‖ ≠ ‖trueZeroCarrier ρ A‖

@@ -1,0 +1,8 @@
+'RHV6Fresh.rankThetaBound_implies_zero_free_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.weightedResidualBound_implies_zero_free_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.rankTheta_family_is_the_existing_conditional_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RHV6Fresh.weightedResidual_family_is_the_existing_conditional_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

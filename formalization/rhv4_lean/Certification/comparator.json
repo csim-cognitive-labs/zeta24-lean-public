@@ -1,0 +1,12 @@
+{
+  "challenge_module": "RHV4Certification.Challenge",
+  "solution_module": "RHV4Certification.Solution",
+  "theorem_names": ["RHV4Lean.Certification.cmp_RH"],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "RHV4Lean.PENDING_ExperimentalInterMemberPiOverT"
+  ],
+  "enable_nanoda": true
+}

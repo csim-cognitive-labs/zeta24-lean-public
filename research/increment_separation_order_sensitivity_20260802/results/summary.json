@@ -1,0 +1,135 @@
+{
+  "actual_prime_count_used": 1000000,
+  "requested_prime_count": 1000000,
+  "prime_count_reduced": false,
+  "sieve_bound_used": 16000000,
+  "working_precision_digits": 40,
+  "window_starts": [
+    10,
+    100,
+    1000,
+    10000,
+    100000,
+    500000
+  ],
+  "window_length": 200,
+  "k_ladder": [
+    25,
+    50,
+    100,
+    200,
+    400,
+    800,
+    1600
+  ],
+  "o9_fixed_window_starts": [
+    10,
+    1000,
+    100000
+  ],
+  "zero_indices": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "O6_max_linear_form_discrepancy": 1.9048948874045377e-39,
+  "O6_roundoff_threshold_used": 1e-35,
+  "O6_verdict": "CONFIRMED_AT_ROUNDOFF",
+  "O9_two_point_growth_exponent_by_zero_and_n_RETRACTED_AS_CLASSIFIER": {
+    "zero1_n10": -0.036171751079200995,
+    "zero1_n1000": -0.5403924808165956,
+    "zero1_n100000": 0.9823722812525036,
+    "zero2_n10": -0.2250915543142597,
+    "zero2_n1000": -0.3816451661347821,
+    "zero2_n100000": 0.9816432052110702,
+    "zero3_n10": -0.2960529087701126,
+    "zero3_n1000": -0.32743857410982274,
+    "zero3_n100000": 0.9810897335576672,
+    "zero4_n10": -0.22647436410800398,
+    "zero4_n1000": -0.2020880740528349,
+    "zero4_n100000": 0.9801839460395209,
+    "zero5_n10": -0.38227621908274906,
+    "zero5_n1000": -0.09721130350924859,
+    "zero5_n100000": 0.9797033885917223
+  },
+  "O9_two_point_exponent_classifier_status": "REFUTED_AS_CLASSIFIER_FOR_THIS_DATA",
+  "O9_two_point_exponent_classifier_status_reason": "Two-point exponent divides an endpoint by an outlier near-zero minimum at K_lo on an oscillating, bounded sequence (observed at n=100000): this manufactures a spurious growth exponent instead of measuring a trend. Superseded by the envelope-based classifier in alternating_cancellation_envelope.csv.",
+  "O9_envelope_max_per_K": {
+    "25": 5.869265838901649,
+    "50": 4.0340531591432836,
+    "100": 5.130375456772017,
+    "200": 4.53310975282027,
+    "400": 3.5773458569668026,
+    "800": 2.570970913786747,
+    "1600": 1.7056056437917433
+  },
+  "O9_envelope_monotonic_nonincreasing_steps": 5,
+  "O9_envelope_monotonic_steps_total": 6,
+  "O9_envelope_alpha_first_vs_last_K": -0.29714932284769413,
+  "O9_envelope_classification_rule_applied": "R6",
+  "O9_envelope_global_max_S_over_supT": 5.869265838901649,
+  "O9_envelope_global_min_S_over_supT": 0.003807904095423479,
+  "O9_cancellation_ratio_median_by_zero": {
+    "1": 0.001787695140562017,
+    "2": 0.0012696227147795747,
+    "3": 0.0019422197438603353,
+    "4": 0.0016065481037875618,
+    "5": 0.0017295342670790273
+  },
+  "O9_cancellation_ratio_spread_factor_across_zeros": 1.5297613387434814,
+  "O9_abel_ratio_min_median_max": {
+    "min": 0.0018976092609039776,
+    "median": 0.032975275989806485,
+    "max": 0.4963780842923523
+  },
+  "O9_abel_bound_open_observation": "S_signed / abel_bound_proxy stays well below 1 in the measured range: the bounded partial sums of c_i (|sum c_i|<=2 since w in {-1,0,1}) do not by themselves explain the measured cancellation; part of it comes from unidentified phase behaviour. This is an open observation, not a mechanism -- the source is not identified here.",
+  "O9_nonzero_cdiff_sign_alternation_fraction_full_range": 0.689656428665109,
+  "O7_w_value_distribution": {
+    "-1": 283956,
+    "0": 432086,
+    "1": 283955
+  },
+  "O7_w_diff_distribution": {
+    "-2": 156219,
+    "-1": 255472,
+    "0": 176527,
+    "1": 255645,
+    "2": 156133
+  },
+  "O7_sliding_block_max_abs_imbalance": 1,
+  "O7_total_weight_indices_used": 999997,
+  "O5_min_interior_fraction": 0.4775478691568724,
+  "O5_max_sbp_vs_direct_discrepancy": 1.0811661511120174e-40,
+  "O1_O2_min_abs_D_weight_differs_global": 0.010412380367138289,
+  "O1_O2_min_abs_D_weight_equal_global": 1.1993679849243037e-07,
+  "O1_O2_min_abs_D_weight_differs_by_n": {
+    "10": 0.02798410088398025,
+    "100": 0.016236312536823855,
+    "1000": 0.2882090656097247,
+    "10000": 0.08643630186202234,
+    "100000": 0.024773568069013503,
+    "500000": 0.010412380367138289
+  },
+  "O3_min_distance_to_nearest_2pi_k_over_gamma": 8.139294806072255e-07,
+  "O3_num_extreme_pairs_with_gap_i_eq_gap_j": 250,
+  "O4_swap_signal_min_max_median_over_all": {
+    "min": 0.010412541371389023,
+    "max": 90.3825467054896,
+    "median_of_medians": 1.213217741170173
+  },
+  "O8_offline_sigma_min_abs_D_weight_differs_by_sigma": {
+    "0.3": 0.016634174111608883,
+    "0.4": 0.037978942100536824,
+    "0.5": 0.02798410088398025,
+    "0.6": 0.15790897865594802,
+    "0.7": 0.1927220583569684
+  },
+  "decision_rules_matched": [
+    "R2",
+    "R6"
+  ],
+  "experiment_is_non_probative": true,
+  "proof_premise": false
+}

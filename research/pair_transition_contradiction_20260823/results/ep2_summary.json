@@ -1,0 +1,371 @@
+{
+  "COUNTERCONTROLS": {
+    "false_arithmetic_mean_pivot_log_curvature": {
+      "count": 99998,
+      "max": 0.20294084399669043,
+      "mean": 9.685920783466223e-06,
+      "median": 4.553424304276632e-10,
+      "min": 5.339728659237153e-12
+    },
+    "false_pivot_sign_distribution": {
+      "negative": 0,
+      "positive": 99998,
+      "zero": 0
+    },
+    "formula_status_under_controls": "unchanged algebraic carrier identity; therefore not prime-specific",
+    "permuted_prime_values_log_curvature": {
+      "count": 99998,
+      "max": 25.565912660553497,
+      "mean": 1.9602438091935657,
+      "median": 1.4323374750326652,
+      "min": 0.00011384855583074227
+    },
+    "permuted_sign_distribution": {
+      "negative": 44393,
+      "positive": 55605,
+      "zero": 0
+    }
+  },
+  "DISCOVERY_RANGE": "deterministic buckets 0/1 (50%)",
+  "EXACT_SCOPE_OF_NEGATIVE_RESULT": "The controls falsify prime-specificity of this formula alone; they do not falsify enriched pivot/transition constructions.",
+  "EXPERIMENT_ID": "EP2_PIVOT_CURVATURE_REAL_PRIME_TRIPLES",
+  "GIT_HEAD": "26081f54a57767d9428872d2338c66d756771a7c",
+  "HOLDOUT_RANGE": "deterministic bucket 3 (25%); no optimization performed",
+  "INPUT_DATA_SHA256": "321baeded3a6f2f61c185cc85cf1e05051baff7e7afe4e29e6d04ce678abc670",
+  "INTERPRETATION": "The direct/reflected carrier modulus formula is reproduced on every real-prime triple, including 5,7,11. It is algebraic in log(q) and also survives permuted and false-pivot controls.",
+  "METRICS": {
+    "abs_log_curvature": {
+      "count": 99998,
+      "max": 0.28493103907989115,
+      "mean": 9.486897627592446e-05,
+      "median": 1.558534024592717e-05,
+      "min": 2.1334045641197008e-11
+    },
+    "by_split": {
+      "discovery": {
+        "abs_log_curvature": {
+          "count": 49999,
+          "max": 0.17435338714477777,
+          "mean": 9.091188935430239e-05,
+          "median": 1.5592991722712668e-05,
+          "min": 2.141398169897002e-11
+        },
+        "q_equals_1_exact_count": 0,
+        "sign_distribution": {
+          "negative": 24128,
+          "positive": 25871,
+          "zero": 0
+        }
+      },
+      "holdout": {
+        "abs_log_curvature": {
+          "count": 25000,
+          "max": 0.16511023955865234,
+          "mean": 0.00010244651702475004,
+          "median": 1.569918609245491e-05,
+          "min": 2.1334045641197008e-11
+        },
+        "q_equals_1_exact_count": 0,
+        "sign_distribution": {
+          "negative": 11931,
+          "positive": 13069,
+          "zero": 0
+        }
+      },
+      "validation": {
+        "abs_log_curvature": {
+          "count": 24999,
+          "max": 0.28493103907989115,
+          "mean": 9.520546454639695e-05,
+          "median": 1.5486004041775914e-05,
+          "min": 2.1371349134824413e-11
+        },
+        "q_equals_1_exact_count": 0,
+        "sign_distribution": {
+          "negative": 12127,
+          "positive": 12872,
+          "zero": 0
+        }
+      }
+    },
+    "canonical_5_7_11": {
+      "by_d": [
+        {
+          "d": 0.0,
+          "predicted_pair_log_modulus_ratio": 0.0
+        },
+        {
+          "d": 1e-06,
+          "predicted_pair_log_modulus_ratio": 2.310257742436887e-07
+        },
+        {
+          "d": 1e-05,
+          "predicted_pair_log_modulus_ratio": 2.3102577424368873e-06
+        },
+        {
+          "d": 0.0001,
+          "predicted_pair_log_modulus_ratio": 2.3102577424368872e-05
+        },
+        {
+          "d": 0.001,
+          "predicted_pair_log_modulus_ratio": 0.0002310257742436887
+        },
+        {
+          "d": 0.01,
+          "predicted_pair_log_modulus_ratio": 0.002310257742436887
+        },
+        {
+          "d": 0.05,
+          "predicted_pair_log_modulus_ratio": 0.011551288712184436
+        },
+        {
+          "d": 0.1,
+          "predicted_pair_log_modulus_ratio": 0.023102577424368873
+        },
+        {
+          "d": 0.25,
+          "predicted_pair_log_modulus_ratio": 0.057756443560922174
+        }
+      ],
+      "log_curvature": -0.11551288712184435,
+      "primes": [
+        5,
+        7,
+        11
+      ],
+      "q_exact": "49/55"
+    },
+    "formula_max_abs_residual": 4.921045430145935e-16,
+    "q_equals_1_exact_count": 0,
+    "sensitivity_by_d": [
+      {
+        "d": 0.0,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "sign_distribution": {
+          "negative": 0,
+          "positive": 0,
+          "zero": 99998
+        }
+      },
+      {
+        "d": 1e-06,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.433248834869326e-16,
+          "mean": 9.215757490941886e-17,
+          "median": 7.946142118061283e-17,
+          "min": 9.935860873439688e-23
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 5.698620781597823e-07,
+          "mean": 1.897379525518489e-10,
+          "median": 3.1170680491854335e-11,
+          "min": 4.2668091282394016e-17
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 1e-05,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.4392803691303153e-16,
+          "mean": 9.443181454936249e-17,
+          "median": 8.096067275912337e-17,
+          "min": 1.74514429733375e-21
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 5.698620781597823e-06,
+          "mean": 1.897379525518489e-09,
+          "median": 3.117068049185435e-10,
+          "min": 4.266809128239402e-16
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.0001,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.409286242806205e-16,
+          "mean": 9.684079502968373e-17,
+          "median": 8.267543177865181e-17,
+          "min": 7.730836871165916e-29
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 5.698620781597823e-05,
+          "mean": 1.897379525518489e-08,
+          "median": 3.1170680491854344e-09,
+          "min": 4.266809128239402e-15
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.001,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.856031945675023e-16,
+          "mean": 9.99028719108508e-17,
+          "median": 8.510665280752927e-17,
+          "min": 1.0854726055841122e-27
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.0005698620781597823,
+          "mean": 1.897379525518489e-07,
+          "median": 3.1170680491854336e-08,
+          "min": 4.2668091282394015e-14
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.01,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.921045430145935e-16,
+          "mean": 1.0198938982738645e-16,
+          "median": 8.702632228794436e-17,
+          "min": 9.784399579637254e-26
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.005698620781597823,
+          "mean": 1.8973795255184885e-06,
+          "median": 3.117068049185434e-07,
+          "min": 4.266809128239402e-13
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.05,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.66227262959501e-16,
+          "mean": 1.0305797335912625e-16,
+          "median": 8.881742348156917e-17,
+          "min": 2.2755544780877724e-24
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.028493103907989117,
+          "mean": 9.486897627592446e-06,
+          "median": 1.558534024592717e-06,
+          "min": 2.133404564119701e-12
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.1,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.627311344697089e-16,
+          "mean": 1.0258182092617684e-16,
+          "median": 8.869938441233901e-17,
+          "min": 0.0
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.05698620781597823,
+          "mean": 1.8973795255184892e-05,
+          "median": 3.117068049185434e-06,
+          "min": 4.266809128239402e-12
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      },
+      {
+        "d": 0.25,
+        "formula_abs_residual": {
+          "count": 99998,
+          "max": 4.834745478314931e-16,
+          "mean": 1.0286876227602196e-16,
+          "median": 8.884168594747773e-17,
+          "min": 0.0
+        },
+        "predicted_abs_ratio_log": {
+          "count": 99998,
+          "max": 0.14246551953994557,
+          "mean": 4.743448813796223e-05,
+          "median": 7.792670122963585e-06,
+          "min": 1.0667022820598504e-11
+        },
+        "sign_distribution": {
+          "negative": 51812,
+          "positive": 48186,
+          "zero": 0
+        }
+      }
+    ],
+    "sign_distribution": {
+      "negative": 48186,
+      "positive": 51812,
+      "zero": 0
+    }
+  },
+  "PARAMETERS": {
+    "d_values": [
+      0.0,
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "gamma_count": 100,
+    "multiplicity": 1,
+    "pair_definition": "K_pair = u_rho u_rho^T + u_mirror u_mirror^T = 2(xx^T-yy^T)",
+    "partition_rule": "bucket=((index*2654435761+1013904223)&3); 0/1 discovery, 2 validation, 3 holdout",
+    "pivot_probe_definition": "abs(t_incoming - t_outgoing); equals abs(log(pivot^2/(left*right))) for adjacent two-edge returns",
+    "prime_count": 100000,
+    "rng_seed": 20260823
+  },
+  "PROMOTED_HYPOTHESIS": "no",
+  "RAW_RESULT_PATH": "research/pair_transition_contradiction_20260823/results/ep2_summary.json",
+  "SCRIPT_SHA256": "87a49533bb1c4c06844b61c7a859ffb10d201caecf349b4b321134728ef099ef",
+  "VALIDATION_RANGE": "deterministic bucket 2 (25%)",
+  "triple_count": 99998
+}

@@ -1,0 +1,285 @@
+{
+  "experiment": "tour10n_constellation_gap_element",
+  "local_proposition": "the proper difference imposed by a member off the critical line is carried by the GAP element of the constellation, where it takes the exact value 0",
+  "arithmetic": "exact rational, no floating point in any decision",
+  "zero_sample": 100,
+  "real_constellation": {
+    "member_count": 100,
+    "gap_count": 99,
+    "first_exactly_null_gap_position": null,
+    "every_gap_strictly_positive": true,
+    "smallest_gap_exact": "7157867153793233683245489/10000000000000000000000000",
+    "smallest_gap_is_strictly_positive": true
+  },
+  "offline_controls": [
+    {
+      "collision_position": 0,
+      "placement_re": "1/4",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 0,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 0,
+        "reference_gap": "68873144970368613826394721/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 0,
+      "placement_re": "2/5",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 0,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 0,
+        "reference_gap": "68873144970368613826394721/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 0,
+      "placement_re": "49/100",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 0,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 0,
+        "reference_gap": "68873144970368613826394721/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 1,
+      "placement_re": "1/4",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 1,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 1,
+        "reference_gap": "39888179413741333689813473/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 1,
+      "placement_re": "2/5",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 1,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 1,
+        "reference_gap": "39888179413741333689813473/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 1,
+      "placement_re": "49/100",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 1,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 1,
+        "reference_gap": "39888179413741333689813473/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 7,
+      "placement_re": "1/4",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 7,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 7,
+        "reference_gap": "46780776002521591294680547/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 7,
+      "placement_re": "2/5",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 7,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 7,
+        "reference_gap": "46780776002521591294680547/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 7,
+      "placement_re": "49/100",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 7,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 7,
+        "reference_gap": "46780776002521591294680547/10000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 42,
+      "placement_re": "1/4",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 42,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 42,
+        "reference_gap": "3017968661953204900783021/2000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 42,
+      "placement_re": "2/5",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 42,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 42,
+        "reference_gap": "3017968661953204900783021/2000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 42,
+      "placement_re": "49/100",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 42,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 42,
+        "reference_gap": "3017968661953204900783021/2000000000000000000000000",
+        "altered_gap": "0",
+        "altered_gap_is_exactly_zero": true
+      }
+    },
+    {
+      "collision_position": 99,
+      "placement_re": "1/4",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 99,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 99,
+        "reference_gap": null,
+        "altered_gap": null,
+        "altered_gap_is_exactly_zero": false,
+        "note": "sequences differ only in length"
+      }
+    },
+    {
+      "collision_position": 99,
+      "placement_re": "2/5",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 99,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 99,
+        "reference_gap": null,
+        "altered_gap": null,
+        "altered_gap_is_exactly_zero": false,
+        "note": "sequences differ only in length"
+      }
+    },
+    {
+      "collision_position": 99,
+      "placement_re": "49/100",
+      "member_count": 101,
+      "first_exactly_null_gap_position": 99,
+      "carries_an_exactly_null_gap": true,
+      "first_gap_difference_from_real": {
+        "position": 99,
+        "reference_gap": null,
+        "altered_gap": null,
+        "altered_gap_is_exactly_zero": false,
+        "note": "sequences differ only in length"
+      }
+    }
+  ],
+  "online_specificity_controls": [
+    {
+      "moved_position": 0,
+      "shift_exact": "68873144970368613826394721/20000000000000000000000000",
+      "member_count": 100,
+      "first_exactly_null_gap_position": null,
+      "carries_an_exactly_null_gap": false,
+      "first_gap_difference_from_real": {
+        "position": 0,
+        "reference_gap": "68873144970368613826394721/10000000000000000000000000",
+        "altered_gap": "68873144970368613826394721/20000000000000000000000000",
+        "altered_gap_is_exactly_zero": false
+      }
+    },
+    {
+      "moved_position": 1,
+      "shift_exact": "39888179413741333689813473/20000000000000000000000000",
+      "member_count": 100,
+      "first_exactly_null_gap_position": null,
+      "carries_an_exactly_null_gap": false,
+      "first_gap_difference_from_real": {
+        "position": 0,
+        "reference_gap": "68873144970368613826394721/10000000000000000000000000",
+        "altered_gap": "35526893870895712268520583/4000000000000000000000000",
+        "altered_gap_is_exactly_zero": false
+      }
+    },
+    {
+      "moved_position": 7,
+      "shift_exact": "1505221417979689668698029/1250000000000000000000000",
+      "member_count": 100,
+      "first_exactly_null_gap_position": null,
+      "carries_an_exactly_null_gap": false,
+      "first_gap_difference_from_real": {
+        "position": 6,
+        "reference_gap": "1505221417979689668698029/625000000000000000000000",
+        "altered_gap": "4515664253939069006094087/1250000000000000000000000",
+        "altered_gap_is_exactly_zero": false
+      }
+    },
+    {
+      "moved_position": 42,
+      "shift_exact": "3017968661953204900783021/4000000000000000000000000",
+      "member_count": 100,
+      "first_exactly_null_gap_position": null,
+      "carries_an_exactly_null_gap": false,
+      "first_gap_difference_from_real": {
+        "position": 41,
+        "reference_gap": "10310101601797825310313783/5000000000000000000000000",
+        "altered_gap": "56330249716957325745170237/20000000000000000000000000",
+        "altered_gap_is_exactly_zero": false
+      }
+    },
+    {
+      "moved_position": 99,
+      "shift_exact": "28308254869078837145934813/20000000000000000000000000",
+      "member_count": 100,
+      "first_exactly_null_gap_position": null,
+      "carries_an_exactly_null_gap": false,
+      "first_gap_difference_from_real": {
+        "position": 98,
+        "reference_gap": "28308254869078837145934813/10000000000000000000000000",
+        "altered_gap": "84924764607236511437804439/20000000000000000000000000",
+        "altered_gap_is_exactly_zero": false
+      }
+    }
+  ],
+  "offline_controls_all_carry_a_null_gap": true,
+  "online_controls_never_carry_a_null_gap": true,
+  "decision": "A_HYPOTHESIS_SUPPORTED",
+  "elapsed_seconds": 0.006
+}

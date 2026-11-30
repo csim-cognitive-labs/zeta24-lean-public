@@ -1,0 +1,480 @@
+{
+  "C1_prime_labels_only": {
+    "reason": "prime labels are row-independent and do not read the zero-passage value",
+    "verdict": "REJECT_AS_P"
+  },
+  "C2_row_entry_equality": {
+    "on_adjacent_pairs": {
+      "z1-z2": {
+        "min_relative_difference_on_2_4": 0.3255627408344123,
+        "near_equal_1e-12_on_2_4": 0
+      },
+      "z2-z3": {
+        "min_relative_difference_on_2_4": 0.15885787254575923,
+        "near_equal_1e-12_on_2_4": 0
+      },
+      "z3-z4": {
+        "min_relative_difference_on_2_4": 0.17746906033984391,
+        "near_equal_1e-12_on_2_4": 0
+      },
+      "z4-z5": {
+        "min_relative_difference_on_2_4": 0.07605194716613277,
+        "near_equal_1e-12_on_2_4": 0
+      }
+    },
+    "verdict": "REJECT_FALSE_POSITIVES_ON_ON_LINE"
+  },
+  "C3_grammarVoice_equality": {
+    "off_beta_0_40_0_60_equal_count_over_total_by_family": {
+      "0": [
+        432086,
+        432086
+      ],
+      "2": [
+        0,
+        283956
+      ],
+      "4": [
+        0,
+        283955
+      ]
+    },
+    "on_z1_z2_equal_count_over_total_by_family": {
+      "0": [
+        432086,
+        432086
+      ],
+      "2": [
+        0,
+        283956
+      ],
+      "4": [
+        0,
+        283955
+      ]
+    },
+    "verdict": "REJECT_MASK_OR_FALSE_POSITIVES"
+  },
+  "C4_pattern_recurrence_forces_row_ratio": {
+    "family_first_last": [
+      {
+        "count": 432086,
+        "family": 0,
+        "first_n": 8,
+        "last_n": 999998,
+        "off_ratio_factor_last_over_first": 0.06829022101733218,
+        "on_ratio_factor_last_over_first": 1.0
+      },
+      {
+        "count": 283956,
+        "family": 2,
+        "first_n": 2,
+        "last_n": 999997,
+        "off_ratio_factor_last_over_first": 0.05032768996907549,
+        "on_ratio_factor_last_over_first": 1.0
+      },
+      {
+        "count": 283955,
+        "family": 4,
+        "first_n": 3,
+        "last_n": 999991,
+        "off_ratio_factor_last_over_first": 0.05383107221472072,
+        "on_ratio_factor_last_over_first": 1.0000000000000002
+      }
+    ],
+    "historical_10AK": "3000/3000 tested repeated local contexts violated ratio equality",
+    "top_length4_patterns": [
+      {
+        "count": 48498,
+        "first_n": 2,
+        "last_n": 999977,
+        "off_ratio_factor_last_over_first": 0.05032787326627339,
+        "on_ratio_factor_last_over_first": 1.0000000000000002,
+        "pattern": [
+          2,
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "count": 48453,
+        "first_n": 3,
+        "last_n": 999986,
+        "off_ratio_factor_last_over_first": 0.053831130614450336,
+        "on_ratio_factor_last_over_first": 0.9999999999999998,
+        "pattern": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      {
+        "count": 40630,
+        "first_n": 9,
+        "last_n": 999984,
+        "off_ratio_factor_last_over_first": 0.07153088612971102,
+        "on_ratio_factor_last_over_first": 1.0000000000000002,
+        "pattern": [
+          2,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "count": 40628,
+        "first_n": 18,
+        "last_n": 999988,
+        "off_ratio_factor_last_over_first": 0.08457238627140581,
+        "on_ratio_factor_last_over_first": 1.0000000000000002,
+        "pattern": [
+          4,
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "count": 40467,
+        "first_n": 6,
+        "last_n": 999979,
+        "off_ratio_factor_last_over_first": 0.06428418265083066,
+        "on_ratio_factor_last_over_first": 1.0000000000000002,
+        "pattern": [
+          2,
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "count": 40415,
+        "first_n": 21,
+        "last_n": 999980,
+        "off_ratio_factor_last_over_first": 0.08740569876925751,
+        "on_ratio_factor_last_over_first": 1.0000000000000002,
+        "pattern": [
+          4,
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "verdict": "REJECT_FOR_TESTED_FORM"
+  },
+  "C5_phase_transition_coupling": {
+    "canonical_mod6_root_transition": [
+      {
+        "exact_match_1e-12_count": 0,
+        "median_distance": 1.7320372541252995,
+        "min_distance": 2.6684915775663057e-06,
+        "near_match_1e-6_count": 0,
+        "pair": "z1-z2"
+      },
+      {
+        "exact_match_1e-12_count": 0,
+        "median_distance": 1.7320429584975743,
+        "min_distance": 1.5454684239530203e-06,
+        "near_match_1e-6_count": 0,
+        "pair": "z2-z3"
+      },
+      {
+        "exact_match_1e-12_count": 0,
+        "median_distance": 1.7320401534292005,
+        "min_distance": 2.0976627241637397e-06,
+        "near_match_1e-6_count": 0,
+        "pair": "z3-z4"
+      },
+      {
+        "exact_match_1e-12_count": 0,
+        "median_distance": 1.7320458681168096,
+        "min_distance": 9.725719314892477e-07,
+        "near_match_1e-6_count": 3505,
+        "pair": "z4-z5"
+      }
+    ],
+    "phase_sector_vs_family": [
+      {
+        "best_3sector_accuracy": 0.34107102321306965,
+        "best_mapping": [
+          2,
+          4,
+          0
+        ],
+        "majority_family_baseline": 0.4320872962618888,
+        "mi_nats": 3.4904488193674495e-06,
+        "pair": "z1-z2"
+      },
+      {
+        "best_3sector_accuracy": 0.3411980235940708,
+        "best_mapping": [
+          0,
+          4,
+          2
+        ],
+        "majority_family_baseline": 0.4320872962618888,
+        "mi_nats": 2.649374178804553e-06,
+        "pair": "z2-z3"
+      },
+      {
+        "best_3sector_accuracy": 0.3461580384741154,
+        "best_mapping": [
+          0,
+          4,
+          2
+        ],
+        "majority_family_baseline": 0.4320872962618888,
+        "mi_nats": 8.432163237479892e-07,
+        "pair": "z3-z4"
+      },
+      {
+        "best_3sector_accuracy": 0.36593109779329336,
+        "best_mapping": [
+          4,
+          0,
+          2
+        ],
+        "majority_family_baseline": 0.4320872962618888,
+        "mi_nats": 5.860258740624197e-06,
+        "pair": "z4-z5"
+      }
+    ],
+    "verdict": "REJECT_FULL_CHARACTER_COUPLING"
+  },
+  "C6_passage_character_unitarity": {
+    "off_controls": [
+      {
+        "beta": 0.49,
+        "first_modulus": 1.032712419896443,
+        "last_modulus": 1.3925112256220065,
+        "max_modulus": 1.3925112256220065,
+        "min_abs_modulus_minus_one": 0.032712419896443024
+      },
+      {
+        "beta": 0.4,
+        "first_modulus": 1.3797296614612147,
+        "last_modulus": 27.41492416724933,
+        "max_modulus": 27.41492416724933,
+        "min_abs_modulus_minus_one": 0.3797296614612147
+      },
+      {
+        "beta": 0.25,
+        "first_modulus": 2.2360679774997894,
+        "last_modulus": 3935.2073642947953,
+        "max_modulus": 3935.2073642947953,
+        "min_abs_modulus_minus_one": 1.2360679774997894
+      }
+    ],
+    "on_adjacent_pairs": [
+      {
+        "max_abs_modulus_minus_one": 2.220446049250313e-16,
+        "pair": "z1-z2"
+      },
+      {
+        "max_abs_modulus_minus_one": 2.220446049250313e-16,
+        "pair": "z2-z3"
+      },
+      {
+        "max_abs_modulus_minus_one": 2.220446049250313e-16,
+        "pair": "z3-z4"
+      },
+      {
+        "max_abs_modulus_minus_one": 2.220446049250313e-16,
+        "pair": "z4-z5"
+      }
+    ],
+    "verdict": "DETECTOR_PASSES_TESTS_BUT_NOT_PRIME_FORCED",
+    "warning": "must be anti-circularly classified before any theorem uses it as a premise"
+  },
+  "C7_table_step_norm_ratio": {
+    "regression_100k_even_sample": {
+      "off_beta_0_40_0_60_gamma2": {
+        "family2_effect": 1.8080567594669323e-07,
+        "family4_effect": 2.694817207940128e-07,
+        "intercept": 0.0006160561392567239,
+        "log_prime_slope": -0.1999962435530483,
+        "residual_sd": 1.4066436108786018e-05
+      },
+      "on_z1_z2": {
+        "family2_effect": -1.7697070768084502e-08,
+        "family4_effect": -9.16366297218125e-08,
+        "intercept": 0.3939001676641942,
+        "log_prime_slope": -1.5040606542006912e-06,
+        "residual_sd": 1.733492886643672e-05
+      }
+    },
+    "stress_15_off_controls_20k_sample": [
+      {
+        "beta": 0.49,
+        "expected_scale_slope": -0.020000000000000018,
+        "family2_effect": -6.062726092584017e-09,
+        "family4_effect": 1.4201292671217709e-09,
+        "gamma_index": 1,
+        "log_prime_slope": -0.01999952733676325,
+        "residual_sd": 2.007654536478488e-06
+      },
+      {
+        "beta": 0.49,
+        "expected_scale_slope": -0.020000000000000018,
+        "family2_effect": -6.0628577933748834e-09,
+        "family4_effect": 1.4199141402315375e-09,
+        "gamma_index": 2,
+        "log_prime_slope": -0.01999952733604414,
+        "residual_sd": 2.007662204128394e-06
+      },
+      {
+        "beta": 0.49,
+        "expected_scale_slope": -0.020000000000000018,
+        "family2_effect": -6.063136802273413e-09,
+        "family4_effect": 1.4198355820438575e-09,
+        "gamma_index": 3,
+        "log_prime_slope": -0.019999527335536192,
+        "residual_sd": 2.0076680556868807e-06
+      },
+      {
+        "beta": 0.49,
+        "expected_scale_slope": -0.020000000000000018,
+        "family2_effect": -6.063084619151148e-09,
+        "family4_effect": 1.4194639773243713e-09,
+        "gamma_index": 4,
+        "log_prime_slope": -0.01999952733460206,
+        "residual_sd": 2.0076776557989945e-06
+      },
+      {
+        "beta": 0.49,
+        "expected_scale_slope": -0.020000000000000018,
+        "family2_effect": -6.06334096972268e-09,
+        "family4_effect": 1.4193814961926874e-09,
+        "gamma_index": 5,
+        "log_prime_slope": -0.01999952733413641,
+        "residual_sd": 2.0076827766629456e-06
+      },
+      {
+        "beta": 0.4,
+        "expected_scale_slope": -0.19999999999999996,
+        "family2_effect": -6.062829665403532e-08,
+        "family4_effect": 1.4201085805684402e-08,
+        "gamma_index": 1,
+        "log_prime_slope": -0.19999527336751788,
+        "residual_sd": 2.007654534183944e-05
+      },
+      {
+        "beta": 0.4,
+        "expected_scale_slope": -0.19999999999999996,
+        "family2_effect": -6.06298293409444e-08,
+        "family4_effect": 1.419933281854923e-08,
+        "gamma_index": 2,
+        "log_prime_slope": -0.19999527336037262,
+        "residual_sd": 2.007662201890384e-05
+      },
+      {
+        "beta": 0.4,
+        "expected_scale_slope": -0.19999999999999996,
+        "family2_effect": -6.063076229843863e-08,
+        "family4_effect": 1.4197920885730639e-08,
+        "gamma_index": 3,
+        "log_prime_slope": -0.19999527335490982,
+        "residual_sd": 2.007668045873274e-05
+      },
+      {
+        "beta": 0.4,
+        "expected_scale_slope": -0.19999999999999996,
+        "family2_effect": -6.063203730556196e-08,
+        "family4_effect": 1.4195391037473796e-08,
+        "gamma_index": 4,
+        "log_prime_slope": -0.1999952733458658,
+        "residual_sd": 2.0076776519301353e-05
+      },
+      {
+        "beta": 0.4,
+        "expected_scale_slope": -0.19999999999999996,
+        "family2_effect": -6.0632856442603e-08,
+        "family4_effect": 1.419411633670849e-08,
+        "gamma_index": 5,
+        "log_prime_slope": -0.19999527334104264,
+        "residual_sd": 2.0076827701633787e-05
+      },
+      {
+        "beta": 0.25,
+        "expected_scale_slope": -0.5,
+        "family2_effect": -1.5157162554296505e-07,
+        "family4_effect": 3.550285366304367e-08,
+        "gamma_index": 1,
+        "log_prime_slope": -0.4999881834189858,
+        "residual_sd": 5.019136337092237e-05
+      },
+      {
+        "beta": 0.25,
+        "expected_scale_slope": -0.5,
+        "family2_effect": -1.5157419836540356e-07,
+        "family4_effect": 3.549821114790413e-08,
+        "gamma_index": 2,
+        "log_prime_slope": -0.49998818340091367,
+        "residual_sd": 5.0191555030838206e-05
+      },
+      {
+        "beta": 0.25,
+        "expected_scale_slope": -0.5,
+        "family2_effect": -1.5157662643238443e-07,
+        "family4_effect": 3.549444927002485e-08,
+        "gamma_index": 3,
+        "log_prime_slope": -0.49998818338722983,
+        "residual_sd": 5.019170112279451e-05
+      },
+      {
+        "beta": 0.25,
+        "expected_scale_slope": -0.5,
+        "family2_effect": -1.5158011976531732e-07,
+        "family4_effect": 3.548850628195649e-08,
+        "gamma_index": 4,
+        "log_prime_slope": -0.4999881833646642,
+        "residual_sd": 5.019194128236033e-05
+      },
+      {
+        "beta": 0.25,
+        "expected_scale_slope": -0.5,
+        "family2_effect": -1.5158201480902535e-07,
+        "family4_effect": 3.54851907505683e-08,
+        "gamma_index": 5,
+        "log_prime_slope": -0.49998818335262674,
+        "residual_sd": 5.0192069244198154e-05
+      }
+    ],
+    "verdict": "DETECTS_OFFLINE_BUT_SCALE_DOMINATES_GRAMMAR"
+  },
+  "experiment_id": "E031",
+  "inputs": {
+    "family_counts": {
+      "0": 432086,
+      "2": 283956,
+      "4": 283955
+    },
+    "gammas": [
+      "14.134725141734695",
+      "21.022039638771556",
+      "25.010857580145689",
+      "30.424876125859512",
+      "32.935061587739192"
+    ],
+    "last_prime": 15485863,
+    "off_betas": [
+      0.49,
+      0.4,
+      0.25
+    ],
+    "prime_census": "validation/p4_autoresearch_prime/p4_structured_family_scale_campaign_009/prime_gap_census_N1000000.json",
+    "prime_count": 1000000,
+    "transitions_tested": 999997,
+    "zero_manifest": "validation/riemann_zeta_alignment_p4/ZETA_ZERO_MANIFEST.json"
+  },
+  "name": "Tour 10BB local passage rigidity candidate audit",
+  "proof_premise": false,
+  "starting_main_sha": "dbdba09b5bd90d9c3cbe0aa827af3e24dba268eb",
+  "survivor": {
+    "description": "a row-sensitive prime/grammar admissibility law constraining table values, not row equality, direct gap positivity, character unitarity, or scale recurrence",
+    "status": "OPEN"
+  }
+}

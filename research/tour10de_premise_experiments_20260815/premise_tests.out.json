@@ -1,0 +1,149 @@
+{
+  "S3_chebyshev_exponent": {
+    "X": 2000000,
+    "fenetres": [
+      [
+        1000,
+        10000
+      ],
+      [
+        10000,
+        100000
+      ],
+      [
+        100000,
+        1000000
+      ],
+      [
+        1000000,
+        2000000
+      ]
+    ],
+    "resultats": {
+      "theta=0.5": {
+        "max_ratio_par_fenetre": [
+          0.80323,
+          0.71511,
+          0.71111,
+          0.63865
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.7951
+      },
+      "theta=0.505": {
+        "max_ratio_par_fenetre": [
+          0.7746,
+          0.68067,
+          0.66762,
+          0.59576
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.7691
+      },
+      "theta=0.51": {
+        "max_ratio_par_fenetre": [
+          0.74698,
+          0.6484,
+          0.62679,
+          0.55575
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.744
+      },
+      "theta=0.52": {
+        "max_ratio_par_fenetre": [
+          0.69467,
+          0.59038,
+          0.55247,
+          0.48362
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.6962
+      },
+      "theta=0.55": {
+        "max_ratio_par_fenetre": [
+          0.5587,
+          0.44566,
+          0.37833,
+          0.31869
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.5704
+      },
+      "theta=0.6": {
+        "max_ratio_par_fenetre": [
+          0.38862,
+          0.2789,
+          0.20129,
+          0.15903
+        ],
+        "croissant": false,
+        "ratio_derniere/premiere": 0.4092
+      }
+    },
+    "note": "Si le max par fenetre CROIT sans se stabiliser pour theta = 0.50, alors ChebyshevErrorExponent(1/2) sous la forme |E| <= C x^(1/2) avec C CONSTANT est refutee par la mesure \u2014 ce qui est coherent avec le theoreme de Littlewood : psi(x) - x = Omega_pm(sqrt(x) log log log x)."
+  },
+  "S2_residue_threshold": {
+    "en_un_vrai_zero": [
+      {
+        "zero": "(0.5 + 14.1347251417j)",
+        "r=0.001": 0.9995947879658108,
+        "r=0.0001": 0.9999594731861886,
+        "r=1.0e-5": 0.9999959472625125,
+        "r=1.0e-6": 0.9999995947256902
+      },
+      {
+        "zero": "(0.5 + 21.0220396388j)",
+        "r=0.001": 0.999396336323687,
+        "r=0.0001": 0.9999396213629547,
+        "r=1.0e-5": 0.9999939620136027,
+        "r=1.0e-6": 0.9999993962001333
+      },
+      {
+        "zero": "(0.5 + 25.0108575801j)",
+        "r=0.001": 0.9993094874108586,
+        "r=0.0001": 0.9999309333887862,
+        "r=1.0e-5": 0.9999930931853581,
+        "r=1.0e-6": 0.9999993093170007
+      }
+    ],
+    "a_droite_sans_zero": [
+      {
+        "point": "(0.75 + 20.0j)",
+        "r=0.001": 0.0009145779990562656,
+        "r=0.0001": 9.152021504262122e-05,
+        "r=1.0e-5": 9.1526455432599e-06,
+        "r=1.0e-6": 9.152707946032327e-07
+      },
+      {
+        "point": "(0.9 + 50.0j)",
+        "r=0.001": 0.0016374851130954245,
+        "r=0.0001": 0.00016414723210538215,
+        "r=1.0e-5": 1.6418717868665815e-05,
+        "r=1.0e-6": 1.6419117409085607e-06
+      },
+      {
+        "point": "(0.6 + 100.0j)",
+        "r=0.001": 0.001221658698125395,
+        "r=0.0001": 0.00012231092246038926,
+        "r=1.0e-5": 1.2232542994286725e-05,
+        "r=1.0e-6": 1.2232688071321918e-06
+      }
+    ],
+    "note": "En un zero le residu echelonne tend vers la multiplicite m = 1 : le seuil 1 est donc ATTEINT, et non depasse. Le budget est TENDU \u2014 il ne peut pas etre abaisse sous 1. A droite, sans zero, il tend vers 0 : le budget y est plausible avec une marge maximale."
+  },
+  "S1_strip": {
+    "n_zeros": 50,
+    "min_Re": 0.5,
+    "max_Re": 0.5,
+    "tous_dans_0_1": true
+  },
+  "S4_combined_channel_positivity": {
+    "n_termes": 19999,
+    "min_coeff_Lambda_x_(1+chi3)": 0.0,
+    "tous_positifs_ou_nuls": true,
+    "min_apres_retrait_du_pole": -1.0,
+    "signes_apres_retrait_du_pole": false,
+    "note": "La positivite brute est CONFIRMEE. Mais apres retrait du pole 1/(s-1) les coefficients deviennent Lambda(n)(1+chi3(n)) - 1, qui prennent des valeurs NEGATIVES : le theoreme de Landau ne s'applique donc pas. L'avertissement du Tour 10DC est confirme par la mesure."
+  }
+}

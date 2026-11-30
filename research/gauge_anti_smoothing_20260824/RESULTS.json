@@ -1,0 +1,119 @@
+{
+  "anchor": {
+    "name": "5->11",
+    "ratio": 2.2
+  },
+  "block_count": 23,
+  "formula": {
+    "T_d": "[[0,R^(-d)],[R^d,0]]",
+    "global_gauge_ratio": "lambda^4 R^(-2d)",
+    "single_block_flattening_lambda": "R^(d/2)",
+    "two_block_cross_ratio": "(R1/R2)^(-2d)"
+  },
+  "note": "Executed local numerical replay of exact algebraic identities on 2026-08-24. No numerical observation is a proof premise.",
+  "runs": [
+    {
+      "d": 1e-06,
+      "edge_cross_ratio_5_7_vs_7_11": 1.000000231025801,
+      "edge_cross_ratio_abs_log": 2.310257742476919e-07,
+      "global_lambda_from_5_to_11": 1.0000003942287579,
+      "global_max_abs_log_residual": 1.4816586228136393e-06,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23
+    },
+    {
+      "d": 0.001,
+      "edge_cross_ratio_5_7_vs_7_11": 1.0002310524627531,
+      "edge_cross_ratio_abs_log": 0.00023102577424373555,
+      "global_lambda_from_5_to_11": 1.0003943063985208,
+      "global_max_abs_log_residual": 0.0014816586227497435,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23
+    },
+    {
+      "d": 0.01,
+      "edge_cross_ratio_5_7_vs_7_11": 1.0023129284441288,
+      "edge_cross_ratio_abs_log": 0.002310257742436797,
+      "global_lambda_from_5_to_11": 1.0039500678360982,
+      "global_max_abs_log_residual": 0.014816586227500587,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23,
+      "sample": {
+        "11->13": {"abs_log_residual": 0.012428065514022377, "gauged_ratio": 1.0125056148499771},
+        "5->11": {"abs_log_residual": 4.440892098500625e-16, "gauged_ratio": 1.0000000000000004},
+        "5->7": {"abs_log_residual": 0.00903970247486153, "gauged_ratio": 1.0090806839790671},
+        "7->11": {"abs_log_residual": 0.0067294447324246455, "gauged_ratio": 1.0067521383221543}
+      }
+    },
+    {
+      "d": 0.05,
+      "edge_cross_ratio_5_7_vs_7_11": 1.011618262476979,
+      "edge_cross_ratio_abs_log": 0.011551288712184419,
+      "global_lambda_from_5_to_11": 1.0199069870883266,
+      "global_max_abs_log_residual": 0.0740829311375016,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23
+    },
+    {
+      "d": 0.1,
+      "edge_cross_ratio_5_7_vs_7_11": 1.023371508976942,
+      "edge_cross_ratio_abs_log": 0.023102577424368925,
+      "global_lambda_from_5_to_11": 1.040210262311588,
+      "global_max_abs_log_residual": 0.14816586227500314,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23,
+      "sample": {
+        "11->13": {"abs_log_residual": 0.12428065514022103, "gauged_ratio": 1.1323336216592752},
+        "5->11": {"abs_log_residual": 2.2204460492503128e-16, "gauged_ratio": 1.0000000000000002},
+        "5->7": {"abs_log_residual": 0.09039702474861169, "gauged_ratio": 1.0946087842231578},
+        "7->11": {"abs_log_residual": 0.06729444732424271, "gauged_ratio": 1.069610375725069}
+      }
+    },
+    {
+      "d": 0.25,
+      "edge_cross_ratio_5_7_vs_7_11": 1.0594569267279519,
+      "edge_cross_ratio_abs_log": 0.05775644356092219,
+      "global_lambda_from_5_to_11": 1.1035774941665433,
+      "global_max_abs_log_residual": 0.3704146556875082,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23
+    },
+    {
+      "d": 0.49,
+      "edge_cross_ratio_5_7_vs_7_11": 1.119858826259173,
+      "edge_cross_ratio_abs_log": 0.11320262937940741,
+      "global_lambda_from_5_to_11": 1.2130914919463252,
+      "global_max_abs_log_residual": 0.726012725147515,
+      "global_nonzero_residual_blocks": 22,
+      "global_total_blocks": 23,
+      "per_block_gauge_flattened": 23,
+      "per_block_gauge_total": 23,
+      "sample": {
+        "11->13": {"abs_log_residual": 0.6089752101870817, "gauged_ratio": 1.8385463095079089},
+        "5->11": {"abs_log_residual": 3.33066907387547e-16, "gauged_ratio": 0.9999999999999997},
+        "5->7": {"abs_log_residual": 0.44294542126819586, "gauged_ratio": 1.5572873372543619},
+        "7->11": {"abs_log_residual": 0.3297427918887886, "gauged_ratio": 1.3906104061852107}
+      }
+    }
+  ],
+  "verdict": {
+    "all_23_blocks_hidden_with_independent_gauges": true,
+    "global_gauge_residual_nonzero_even_at_d_1e_minus_6": true,
+    "one_global_gauge_hides_all_distinct_blocks_for_nonzero_d": false,
+    "single_block_off_can_be_hidden_by_block_dependent_gauge": true,
+    "two_block_cross_ratio_equals_one_iff_d_zero_when_ratios_differ": true,
+    "two_block_cross_ratio_is_global_gauge_invariant": true
+  }
+}

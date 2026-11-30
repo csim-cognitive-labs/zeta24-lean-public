@@ -1,0 +1,88 @@
+{
+  "experiment": "Quartet assembly priority audit after E44 x grammar transport",
+  "scope": "COUNTERFACTUAL_OFF_QUARTET_VS_MULTIPLICITY_MATCHED_CRITICAL_CONTROL",
+  "heights": 15,
+  "beta_off": ["0.6", "0.4"],
+  "beta_on": "0.5",
+  "X17_internal_conjugation": {
+    "tested_edges": 15,
+    "max_member_conjugation_error": "0.0",
+    "max_full_quartet_imaginary_residual": "8.23609214315e-84",
+    "verdict": "CONJUGATION_COMPENSATION_INTERNAL_TO_QUARTET_ON_TESTED_EDGES"
+  },
+  "X18_full_quartet_vs_on": {
+    "tested_edges": 15,
+    "nonzero_differences": 15,
+    "positive": 6,
+    "negative": 9,
+    "min_abs_difference": "0.0000785703198455864344",
+    "max_abs_difference": "0.00100157829928110012",
+    "rows": [
+      {"n":1,"p":2,"q":3,"difference":"-0.000160785579161"},
+      {"n":2,"p":3,"q":5,"difference":"-0.000209138554711"},
+      {"n":3,"p":5,"q":7,"difference":"0.000213069298588"},
+      {"n":4,"p":7,"q":11,"difference":"-0.0000785703198456"},
+      {"n":5,"p":11,"q":13,"difference":"-0.000125265193872"},
+      {"n":6,"p":13,"q":17,"difference":"0.000670816206891"},
+      {"n":7,"p":17,"q":19,"difference":"0.000558580658139"},
+      {"n":8,"p":19,"q":23,"difference":"-0.000173861281703"},
+      {"n":9,"p":23,"q":29,"difference":"-0.000444810368419"},
+      {"n":10,"p":29,"q":31,"difference":"0.000319209025514"},
+      {"n":11,"p":31,"q":37,"difference":"-0.00100157829928"},
+      {"n":12,"p":37,"q":41,"difference":"0.0000921382565804"},
+      {"n":13,"p":41,"q":43,"difference":"-0.000957760773803"},
+      {"n":14,"p":43,"q":47,"difference":"0.000331095243591"},
+      {"n":15,"p":47,"q":53,"difference":"-0.0000855478005050"}
+    ],
+    "verdict": "FULL_QUARTET_AGGREGATION_DOES_NOT_ERASE_OFF_ON_DIFFERENCE_ON_15_CANONICAL_EDGES"
+  },
+  "X19_return_pivot": {
+    "return_blocks": [
+      [3,5,7,11],[4,7,11,13],[5,11,13,17],[6,13,17,19],[7,17,19,23],[12,37,41,43],[13,41,43,47],[15,47,53,59],[19,67,71,73]
+    ],
+    "quartet_height_count": 15,
+    "cases": 135,
+    "zero_block_differences": 0,
+    "min_abs_block_difference": "5.142929778639752e-7",
+    "max_telescoping_error": "2.22374487865e-82",
+    "existing_lean_theorem": "row_telescoping",
+    "verdict": "GRAMMAR_RETURN_AND_SHARED_PIVOT_DO_NOT_FORCE_ZERO; ROW_SUM_TELESCOPES_TO_BOUNDARY"
+  },
+  "X20_multiplicative_center_and_arithmetic_cancellation": {
+    "stage_range": [1,35],
+    "cells_tested": 525,
+    "strict_positive_log_midpoint_defect_cells": 525,
+    "min_log_midpoint_defect": "5.56274436025568278e-10",
+    "max_log_midpoint_defect": "8.74602515584471999e-6",
+    "symmetric_delta_pi_nonzero_cells": 20,
+    "symmetric_delta_psi_nonzero_cells": 25,
+    "rows_with_some_symmetric_delta_pi_nonzero": 10,
+    "rows_with_some_symmetric_delta_psi_nonzero": 11,
+    "per_row": [
+      {"n":1,"first_symmetric_delta_psi_stage":22,"first_symmetric_delta_pi_stage":22},
+      {"n":2,"first_symmetric_delta_psi_stage":null,"first_symmetric_delta_pi_stage":null},
+      {"n":3,"first_symmetric_delta_psi_stage":25,"first_symmetric_delta_pi_stage":25},
+      {"n":4,"first_symmetric_delta_psi_stage":11,"first_symmetric_delta_pi_stage":11},
+      {"n":5,"first_symmetric_delta_psi_stage":27,"first_symmetric_delta_pi_stage":27},
+      {"n":6,"first_symmetric_delta_psi_stage":null,"first_symmetric_delta_pi_stage":null},
+      {"n":7,"first_symmetric_delta_psi_stage":null,"first_symmetric_delta_pi_stage":null},
+      {"n":8,"first_symmetric_delta_psi_stage":13,"first_symmetric_delta_pi_stage":null},
+      {"n":9,"first_symmetric_delta_psi_stage":7,"first_symmetric_delta_pi_stage":7},
+      {"n":10,"first_symmetric_delta_psi_stage":21,"first_symmetric_delta_pi_stage":21},
+      {"n":11,"first_symmetric_delta_psi_stage":26,"first_symmetric_delta_pi_stage":26},
+      {"n":12,"first_symmetric_delta_psi_stage":28,"first_symmetric_delta_pi_stage":34},
+      {"n":13,"first_symmetric_delta_psi_stage":null,"first_symmetric_delta_pi_stage":null},
+      {"n":14,"first_symmetric_delta_psi_stage":28,"first_symmetric_delta_pi_stage":28},
+      {"n":15,"first_symmetric_delta_psi_stage":14,"first_symmetric_delta_pi_stage":14}
+    ],
+    "verdict": "GEOMETRIC_MIRROR_DISPLACEMENTS_DO_NOT_CENTER_EXACTLY_ON_CRITICAL_CELL; ARITHMETIC_PAIR_CANCELLATION_IS_NOT_AN_IDENTITY"
+  },
+  "status": {
+    "quartet_internal_reality": "SUPPORTED_NUMERICALLY_AND_ALGEBRAICALLY_DIRECT",
+    "external_rest_imaginary_compensation_needed_for_quartet": "NO_FOR_QUARTET_CONTRIBUTION_ITSELF",
+    "full_quartet_off_equals_on_after_member_sum": "REFUTED_ON_15_CANONICAL_EDGES",
+    "simple_grammar_return_closes_defect": "REFUTED_BY_EXISTING_TELESCOPING_STRUCTURE_AND_NUMERIC_REPLAY",
+    "remaining_lock": "FIND_NON_AGGREGATE_CANONICAL_ASSEMBLY_RIGIDITY_BEYOND_CONJUGATION_REALITY_AND_SIMPLE_RETURN",
+    "rh_proved": false
+  }
+}

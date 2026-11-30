@@ -1,0 +1,6 @@
+configuration_kind,configuration,positive_zero_indices,positive_zero_count,conjugate_pairs_included,total_zero_terms_including_conjugates,exact_initial_prime_event_prefix,rmse_on_count_bounds,mean_absolute_error_on_count_bounds,first_inexact_predicted_event,corresponding_actual_prime,first_inexact_event_grammar_admissible
+cumulative_constellation,first_1_positive_representatives_plus_conjugates,1,1,1,2,8,0.645129115,0.50645,24,23,False
+cumulative_constellation,first_2_positive_representatives_plus_conjugates,1;2,2,2,4,8,0.524565026,0.391739,24,23,False
+cumulative_constellation,first_3_positive_representatives_plus_conjugates,1;2;3,3,3,6,12,0.539109217,0.390517333,40,41,False
+cumulative_constellation,first_4_positive_representatives_plus_conjugates,1;2;3;4,4,4,8,12,0.48822652,0.312399167,40,41,False
+cumulative_constellation,first_5_positive_representatives_plus_conjugates,1;2;3;4;5,5,5,10,15,0.420403922,0.294180167,52,53,False

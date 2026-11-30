@@ -1,0 +1,4 @@
+'RHV6Fresh.RootCause.fixed_output_of_equivariant_unique' does not depend on any axioms
+'RHV6Fresh.RootCause.mirrored_successor_iff_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.RootCause.mirror_reverses_same_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.RootCause.cell_span_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

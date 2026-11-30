@@ -1,0 +1,110 @@
+{
+ "experience": "E335 - ancre arithmetique du premier mode (reconstruction depuis les seuls premiers)",
+ "ecrit_le": "2026-10-18, avant toute execution de code E335",
+ "regle": "Tout critere ajoute apres la premiere execution est marque 'a posteriori'. Les echecs sont conserves et publies.",
+ "conventions": {
+  "premier_mode": "composante ajustee de plus basse frequence au-dessus de tau = 8 (aucune fenetre centree sur une valeur cible)",
+  "second_mode": "composante suivante en frequence",
+  "fenetre_principale": "gaussienne tronquee a +-5s sur [0.5, log X] (comme E334-A) ; variantes : k = 4, 6 ; ua = 1, 2 ; Hann",
+  "grille_tau": "[5, 60], pas 0.01 ; ajustement conjoint des pics gaussiens exacts (E334)",
+  "beta_i": "beta normalise : (i-a) pente de phase en tau de l'ajustement gaussien (exposant d du mode e^{(beta-1/2)u}cos(Tu)) ; (i-b) pente d'amplitude sur 8 fenetres successives s = 0.6",
+  "beta_ii": "beta brut, non normalise : (ii-a) pente d'amplitude du champ brut dC = dJ0 - dF sur fenetres successives, modele -e^{beta u}e^{iTu}/u, iteration a pente nulle ; (ii-b) meme estimateur sur la mesure discrete des seules corrections D_n placees au milieu de l'ecart en u",
+  "beta_iii": "beta par la phase brute theta = arg rho mesuree sur R(u) = e^{-u/2}(psi - x + 1/2 log(1 - x^{-2})), inversion beta = T cot theta",
+  "sources_B": {
+   "1": "premiers seuls Lambda(p) = log p, fond analytique soustrait",
+   "2": "premiers et puissances, sans fond",
+   "3": "corrections D_n par ecart (canal J, J0 au demi-saut), normalisees -u e^{-u/2}/2, milieu de l'ecart en u",
+   "4a": "rangs seuls : atomes en li^{-1}(n), poids log",
+   "4b": "classes mod 6 des ecarts (+1 si g = 2 mod 6, -1 si g = 4 mod 6, 0 sinon) aux positions li^{-1}(n)",
+   "5": "premiers et puissances, fond analytique soustrait (signal complet)"
+  },
+  "horizons_B": [
+   100,
+   300,
+   1000,
+   3000,
+   10000,
+   30000,
+   100000,
+   300000,
+   1000000,
+   3000000,
+   10000000,
+   30000000,
+   100000000
+  ],
+  "identifiabilite": "a X donne : (a) au moins deux composantes au-dessus de 8 ; (b) les deux premieres sont deux maxima locaux distincts de |N| avec un creux < 0.9 x min des deux hauteurs ; (c) hauteur du premier pic > 3 x RMS du residu de l'ajustement sur [5, 60] ; (d) pour tout X' >= X de la liste : |T(X') - T(1e8)| < 0.05 et |beta(X') - beta(1e8)| < 0.05. Horizon = plus petit X tel que (a)-(c) tiennent pour tout X' >= X et (d) tient."
+ },
+ "criteres_reconstruction": {
+  "NC1": "aucune occurrence de odlyzko, zetazero, zeta, ζ, siegel, 14.134, 21.022 dans common_e335.py et reconstruct_anchor.py",
+  "NC2": "aucune fonction mpmath piegee (nom contenant zeta, siegelz, siegeltheta, grampoint, riemannr, primezeta) appelee pendant la reconstruction",
+  "NC3": "aucun fichier de data/, ni criteres_predeclares.json, ni fichier d'une autre experience ouvert pendant la reconstruction",
+  "NC4": "empreintes SHA-256 des premiers, des atomes et des sources enregistrees",
+  "A0": "moteur de Taylor contre somme directe : erreur relative < 1e-10",
+  "A1": "X = 1e8, source 5 : premier mode identifie, residu relatif local de l'amas < 1e-3",
+  "A2": "etendue de T1 sur les variantes de fenetre et X in {1e6, 3e6, 1e7, 3e7, 1e8} < 1e-6",
+  "A3": "|m1 - 1| < 1e-3 et |psi1| < 1e-3 (coherence de la normalisation, m = coefficient normalise)",
+  "A4": "beta(i-a) et beta(i-b) d'accord a 1e-4",
+  "A5": "beta(ii-a) brut : erreur type < 1e-2 et |beta(ii-a) - beta(i-a)| < 1e-2",
+  "A6": "beta(ii-b) sur les seules D_n : |beta(ii-b) - beta(i-a)| < 5e-2",
+  "A7": "|beta1 - 1/2| < 1e-3 pour chacun des estimateurs (i-a), (i-b), (ii-a), (iii) (mesure finie, non une preuve)",
+  "B1": "source 5 : horizon d'identifiabilite <= 1e3",
+  "B2": "source 1 : horizon <= 1e4 ; biais |T(1) - T(5)| a 1e8 < 1e-2",
+  "B3": "source 3 : horizon <= 1e5 ; |T(3) - T(5)| a 1e8 < 1e-2",
+  "B4": "sources 4a et 4b : aucune composante a moins de 0.5 de T(5) avec une hauteur > 3 x RMS du residu, a tout X >= 1e4 (attendu : aucune frequence)",
+  "B5": "source 2 : |T(2) - T(5)| a 1e8 < 1e-3",
+  "C1": "D_n : deux calculs de F (increment par quadrature, difference de F(x)) d'accord a 1e-10",
+  "C2": "d_{1,n} par difference de -2 Re Ei(rho log x) egal a l'integrale -2 int x^{beta-1} cos(T log x)/log x dx a 1e-9",
+  "D1": "inversion T = pi/log(C_{k+1}/C_k) restitue T a 1e-9 (identite)",
+  "D2": "beta par les contacts = T cot theta a 1e-9 (identite)",
+  "D3": "|beta(iii) - beta(i-a)| < 1e-3 aux deux horizons X = 1e6 et 1e7"
+ },
+ "criteres_validation": {
+  "V1": "|T1 - 14.134725141734693| < 1e-6 (valeur centrale E185)",
+  "V2": "|T1 - T1(E185)| <= 3 x incertitude E335 + 5.52e-15 (compatibilite)",
+  "V3": "T1 dans l'intervalle certifie E185 strict [14.13472514173469 +- 5.52e-15] (attendu ECHEC : une mesure a 1e-8 ne peut pas etre au niveau du certificat)",
+  "V4": "|T1 - premiere hauteur publiee| < 1e-6",
+  "V5": "aucune composante reconstruite entre 8 et T1 (a comparer a N(14) = 0, E185) et seconde composante a moins de 1e-6 de la seconde hauteur publiee",
+  "V6": "a l'horizon d'identifiabilite de la source 5, |T1(X) - 14.134725141734693| < 0.5",
+  "V7": "d_{1,n} avec parametres reconstruits et publies (beta = 1/2) d'accord a 1e-6 sur I1..I5",
+  "V8": "|R_n| apres 5000 hauteurs publiees < 0.05 sur I1..I5"
+ },
+ "extension_trois_arrivees": {
+  "statut": "ajoutee le 2026-10-18 sur demande de l'auteur, AVANT toute execution de la reconstruction (seul un test unitaire des fonctions auxiliaires a tourne)",
+  "regle": "le producteur ne recoit jamais les zeros certifies ; ils n'interviennent qu'en validation",
+  "criteres_reconstruction": {
+   "X1": "les trois premieres composantes (au-dessus de 8) sont identifiees a X = 1e8 : residu relatif local < 1e-3 chacune",
+   "X2": "pour j = 1, 2, 3 : |beta_j(i-a) - beta_j(ii-a)| < 1e-2 (normalise contre brut)",
+   "X3": "pour j = 1, 2, 3 : |d_j| < 1e-3 avec chacun des estimateurs (i-a), (ii-a), (iii) (mesure finie)",
+   "X4": "regime initial mesure : T1 < T2 < T3 et |d_{j+1} - d_j| < 1e-3 pour j = 1, 2 ((i-a) et (ii-a))",
+   "X5": "arrivee suivante (4e composante, parametres inconnus du producteur) : |d_4| < 1e-3 avec (i-a) et (ii-a)",
+   "X6": "classes de transitions grammaticales (g_{n-1} mod 6, g_n mod 6) : l'estimateur brut beta_1 restreint a chaque classe est d'accord a 0.05 avec le beta_1 global (mesure de ce que porte chaque classe ; aucune contrainte n'est attendue de la classe elle-meme)",
+   "X7": "matrice locale-globale sur les 30 premiers ecarts : la sensibilite |d d_{j,n}/d beta| est inferieure au residu |R_{n,K}| sur au moins la moitie des ecarts pour j = 1 (un ecart isole ne fixe pas beta sans le complement)"
+  },
+  "criteres_validation": {
+   "W1": "|T_j - T_j(E176)| < 1e-6 pour j = 1, 2, 3 et T_j dans ]cut_low, cut_high[ de E176",
+   "W2": "aucune composante reconstruite entre 8 et 28 hors des trois (le comptage Lean N(28) = 3 est le certificat ; la transformee n'en est qu'une mesure)",
+   "W3": "|T_4 - 4e hauteur publiee| < 1e-6",
+   "W4": "|R_n| apres 5000 hauteurs publiees < 0.05 sur les 30 premiers ecarts",
+   "W5": "d_{j,n} reconstruits et publies d'accord a 1e-6 (j = 1, 2, 3, 30 ecarts)"
+  },
+  "rupture_hypothetique": {
+   "statut": "hypothetique, parametrique : quadruplet rho, conj, 1 - conj, 1 - rho avec beta = 1/2 +- d, T in ]T3, T4[ (bornes lues sur les hauteurs publiees), multiplicite m ; jamais presente comme un zero",
+   "H1": "parite : la contribution de la paire (1/2 + d, 1/2 - d) a chaque ecart est paire en d (identite, ecart < 1e-12)",
+   "H2": "l'ecart a d = 0 est d'ordre d^2 : rapport (defaut a 2d)/(defaut a d) dans [3.9, 4.1] pour d <= 0.01",
+   "H3": "insertion dans la famille authentique : defaut non nul sur chaque ecart des 30 premiers (identite insertTwo_not_reconstruct ; ce n'est pas une contradiction avec une arrivee OFF authentique)"
+  }
+ },
+ "conservation_integrale_rupture": {
+  "statut": "ajoutee le 2026-10-18 sur demande de l'auteur, AVANT toute execution de la reconstruction ; hypothetique, parametrique ; jamais un zero",
+  "configuration": "famille de reference = 5000 hauteurs publiees (validation seulement), beta = 1/2 ; quadruplet hypothetique rho, conj, 1 - conj, 1 - rho a T_off in {29.0, 39.0} (au-dessus de 28, hors des hauteurs publiees), d in {0.01, 0.1, 0.3}, m = 1 ; ecarts de premiers p <= 1e4 (1228 ecarts, I1..I5 compris), fenetres de 12 ecarts consecutifs ; aucun premier deplace, aucun poids modifie, aucun mode reajuste d'une fenetre a l'autre",
+  "R1": "(a) defaut non compense : |q_n| > 0 sur chaque ecart et somme des defauts par fenetre non nulle ; rapport RMS(q)/RMS(R_5000) > 1 sur les fenetres I1..I5 pour d = 0.1 (le defaut depasse le plancher de troncature)",
+  "R2": "(b) compensation par 2K parametres fixes (amplitudes et phases complexes des K = 20 premiers modes de reference), ajustee sur les 10 premieres fenetres : residu hors fenetres d'ajustement > 10 x residu dans les fenetres",
+  "R3": "(c) compensation exacte sur un nombre fini de fenetres : avec 2K >= nombre d'equations (K = 100, fenetres 1..8), rang plein et residu dans les fenetres < 1e-10 (compatibilite finie exacte possible)",
+  "R4": "(c) meme ajustement : residu hors des fenetres d'ajustement superieur au defaut non compense moyen (la compatibilite finie ne se transporte pas)",
+  "R5": "courbe C(x) : la reconstruction avec le quadruplet non compense s'ecarte de C(x) de plus que la reconstruction de reference (sup sur [2, 1e4] hors voisinages des sauts)",
+  "R6": "contacts du quadruplet : inversion T = pi/log(C_{k+1}/C_k) et beta = T cot theta restituent (1/2 +- d, T_off) a 1e-9 ; contacts distincts de ceux de la ligne a la meme hauteur (aucune egalite imposee)",
+  "R7": "transformee normalisee des premiers (X = 1e8) : residu mesure pres de T_off inferieur a 1e-3 x la hauteur du pic qu'aurait un membre hypothetique (mesure ; le certificat d'absence sous 28 est le comptage Lean)",
+  "nouvelle_contrainte": "colonne 'nouvelle contrainte de rigidite' : vide sauf si une propriete arithmetique independante est demontree ; aucune n'est attendue"
+ }
+}

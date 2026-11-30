@@ -1,0 +1,138 @@
+{
+  "C1": {
+    "argmax_m": 1779,
+    "max_relative_error": "6.4259329e-47",
+    "pass": true,
+    "range": [
+      1,
+      2000
+    ],
+    "theorem": "thetaLocalEnergy_prime_gap_exact"
+  },
+  "C2": {
+    "count_negative": 0,
+    "first_negative_m": null,
+    "pass": true,
+    "range": [
+      1,
+      20000
+    ],
+    "theorem": "primeGapExactMellinTerm_nonneg"
+  },
+  "C3": {
+    "argmin_m": 18967,
+    "count_violations": 0,
+    "min_slack_term_minus_lower": "6.0842288e-11",
+    "pass": true,
+    "range": [
+      1,
+      20000
+    ],
+    "theorem": "primeGapExactMellinTerm_lower_bound"
+  },
+  "C4": {
+    "pass": true,
+    "ranges": [
+      {
+        "integral_total": "6.8606837289689497802",
+        "m0": 1,
+        "m1": 50,
+        "pass": true,
+        "relative_error": "1.2622295e-49",
+        "sum_of_terms": "6.8606837289689497802"
+      },
+      {
+        "integral_total": "2.820221460348030272",
+        "m0": 100,
+        "m1": 400,
+        "pass": true,
+        "relative_error": "8.8061629e-48",
+        "sum_of_terms": "2.820221460348030272"
+      },
+      {
+        "integral_total": "0.76462454421650869083",
+        "m0": 1000,
+        "m1": 1500,
+        "pass": true,
+        "relative_error": "3.2334306e-46",
+        "sum_of_terms": "0.76462454421650869083"
+      }
+    ],
+    "theorem": "theta_mellin_prime_bracket_exact"
+  },
+  "M1": {
+    "checkpoints": [
+      {
+        "M": 10,
+        "U_eq_log_pM": "3.433987204",
+        "energy_1_M": "3.16695240227462",
+        "energy_over_log_pM": "0.9222376828",
+        "energy_over_pM": "0.1021597549",
+        "energy_over_sqrt_pM": "0.5688014427",
+        "p_M": 31
+      },
+      {
+        "M": 100,
+        "U_eq_log_pM": "6.304448802",
+        "energy_1_M": "8.41911457165918",
+        "energy_over_log_pM": "1.33542437",
+        "energy_over_pM": "0.01539143432",
+        "energy_over_sqrt_pM": "0.3599753449",
+        "p_M": 547
+      },
+      {
+        "M": 1000,
+        "U_eq_log_pM": "8.978029933",
+        "energy_1_M": "12.9452021817729",
+        "energy_over_log_pM": "1.441875587",
+        "energy_over_pM": "0.001633051871",
+        "energy_over_sqrt_pM": "0.1453966528",
+        "p_M": 7927
+      },
+      {
+        "M": 5000,
+        "U_eq_log_pM": "10.79176968",
+        "energy_1_M": "15.7093391433229",
+        "energy_over_log_pM": "1.455677763",
+        "energy_over_pM": "0.0003231111118",
+        "energy_over_sqrt_pM": "0.07124508429",
+        "p_M": 48619
+      },
+      {
+        "M": 10000,
+        "U_eq_log_pM": "11.55926501",
+        "energy_1_M": "16.7585069945972",
+        "energy_over_log_pM": "1.449790015",
+        "energy_over_pM": "0.0001599964389",
+        "energy_over_sqrt_pM": "0.05178128465",
+        "p_M": 104743
+      },
+      {
+        "M": 20000,
+        "U_eq_log_pM": "12.32271281",
+        "energy_1_M": "17.8192458656596",
+        "energy_over_log_pM": "1.446048946",
+        "energy_over_pM": "7.928721191e-5",
+        "energy_over_sqrt_pM": "0.03758774166",
+        "p_M": 224743
+      }
+    ],
+    "note": "MESURE PURE. Ne prouve ni ne refute PrimeGapExactMellinSubexponential (enonce universel en epsilon et U). Aucune extrapolation.",
+    "object": "primeGapExactMellinEnergy 1 M"
+  },
+  "all_tests_pass": true,
+  "final_status": "LEAN_AND_NUMERIC_RESULTS_AGREE",
+  "indexing_check": {
+    "p0": 2,
+    "p1": 3,
+    "p2": 5
+  },
+  "m_max": 20000,
+  "m_quad": 2000,
+  "mp_dps": 50,
+  "protocol": "NUMERIC_PROTOCOL_PREREGISTERED.md",
+  "randomness_used": false,
+  "statistical_inference_used": false,
+  "tolerance_relative": "1e-12",
+  "tour": "10AA-RC"
+}

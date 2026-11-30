@@ -1,0 +1,6 @@
+RHV6Fresh source decls (comments stripped): 720 missing from extraction: 0 []
+rhv3_lean source decls (comments stripped): 2116 missing from extraction: 0 []
+rhv2_fresh source decls (comments stripped): 1315 missing from extraction: 0 []
+rhv4_lean source decls (comments stripped): 187 missing from extraction: 0 []
+RHV5Fresh source decls (comments stripped): 744 missing from extraction: 0 []
+rh_gap_criterion source decls (comments stripped): 6598 missing from extraction: 0 []

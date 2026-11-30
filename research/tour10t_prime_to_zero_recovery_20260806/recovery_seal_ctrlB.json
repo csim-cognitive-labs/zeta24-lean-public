@@ -1,0 +1,32 @@
+{
+  "stage": 5,
+  "csv_file": "recovered_zeros_unvalidated_ctrlB.csv",
+  "sha256": "84e514e7d6264b53da20f43f11a7eabd92c5769542162042f322bb38b081217a",
+  "params": {
+    "sigma": 0.03,
+    "u_lo": 1.0,
+    "u_hi_full": 16.555438101189427,
+    "u_hi_eff": 16.255438101189426,
+    "du": 0.00375,
+    "n_target": 5,
+    "esprit_order": 160,
+    "band": [
+      0.0,
+      80.0
+    ],
+    "x_max": 15485863,
+    "bin_refine": 64,
+    "max_nfev": 60,
+    "corruption_log": {},
+    "drop_prime_powers": true
+  },
+  "diagnostics": {
+    "O_bounded_self_check": true,
+    "O_min": -14.880066377237654,
+    "O_max": 18.165286403849247,
+    "internal_residual": 3.5969110147675134,
+    "n_genuine_esprit_candidates_found": 14,
+    "n_von_mangoldt_entries": 1000000,
+    "elapsed_seconds": 3.256643295288086
+  }
+}

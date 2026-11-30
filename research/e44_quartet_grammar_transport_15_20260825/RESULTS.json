@@ -1,0 +1,79 @@
+{
+  "experiment": "E44 transported ON/OFF full-quartet grammar-VonMangoldt comparison on 15 heights",
+  "scientific_scope": "COUNTERFACTUAL_OFFLINE_QUARTET_INTERVENTION",
+  "protocol": {
+    "height_count": 15,
+    "max_stage": 35,
+    "working_dps": 80,
+    "beta_direct": "0.6",
+    "beta_on": "0.5",
+    "beta_reflected": "0.4",
+    "branch_rule": "choose k from beta=0.5 cell containing canonical p_n, then freeze k for beta=0.6 and beta=0.4",
+    "interval_rule": "left < atom <= right",
+    "negative_height_rule": "conjugate member uses branch -k-1 and same geometric interval reversed",
+    "full_quartet_retained": true,
+    "aggregation_used": false,
+    "counterfactual_off_members_are_zeta_zeros": false
+  },
+  "stage1": {
+    "all_15_same_discrete_signature": true,
+    "rows": [
+      {"n":1,"gamma_abs":"14.13472514173469379045725198356247027078","prime":2,"incoming_gap":null,"outgoing_gap":1,"incoming_transform":null,"outgoing_transform":"initial","branch":2,"off_0_6":{"L":"1.73785254964036568","R":"2.17039850957328899","D":"-pi/3"},"on_0_5":{"L":"1.73872128571719993","R":"2.17148347129041754","D":"0"},"off_0_4":{"L":"1.73959089076710321","R":"2.17256951826524111","D":"pi/2"},"cell_primes":[2],"cell_prime_powers":[[2,2,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"0.693147180559945309","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":2,"gamma_abs":"21.02203963877155499262847959389690277733","prime":3,"incoming_gap":1,"outgoing_gap":2,"incoming_transform":"initial","outgoing_transform":"initial","branch":6,"off_0_6":{"L":"2.63799968210523418","R":"3.06321109359368288","D":"-pi/3"},"on_0_5":{"L":"2.63859627235432534","R":"3.06390384647069908","D":"0"},"off_0_4":{"L":"2.63919313250420253","R":"3.06459691275301503","D":"pi/2"},"cell_primes":[3],"cell_prime_powers":[[3,3,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"1.09861228866810969","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":3,"gamma_abs":"25.01085758014568876321379099256282181866","prime":5,"incoming_gap":2,"outgoing_gap":2,"incoming_transform":"initial","outgoing_transform":"tau51","branch":12,"off_0_6":{"L":"4.80259039669277167","R":"5.44536393213835067","D":"-pi/3"},"on_0_5":{"L":"4.8033578333437824","R":"5.4462340816856643","D":"0"},"off_0_4":{"L":"4.80412551530056535","R":"5.4471045093702102","D":"pi/2"},"cell_primes":[5],"cell_prime_powers":[[5,5,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"1.60943791243410037","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":4,"gamma_abs":"30.42487612585951321031189753058409132018","prime":7,"incoming_gap":2,"outgoing_gap":4,"incoming_transform":"tau51","outgoing_transform":"tau15","branch":18,"off_0_6":{"L":"6.75047740508566489","R":"7.48477230939407175","D":"-pi/3"},"on_0_5":{"L":"6.75120645625606258","R":"7.48558066437178272","D":"0"},"off_0_4":{"L":"6.75193566491815679","R":"7.48638919397262192","D":"pi/2"},"cell_primes":[7],"cell_prime_powers":[[7,7,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"1.94591014905531331","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":5,"gamma_abs":"32.93506158773918969066236896407490348881","prime":11,"incoming_gap":4,"outgoing_gap":2,"incoming_transform":"tau15","outgoing_transform":"tau51","branch":24,"off_0_6":{"L":"10.3443479133708835","R":"11.3796623640554607","D":"-pi/3"},"on_0_5":{"L":"10.3453013344346922","R":"11.3807112083023647","D":"0"},"off_0_4":{"L":"10.3462549312648466","R":"11.3817602459071977","D":"pi/2"},"cell_primes":[11],"cell_prime_powers":[[11,11,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"2.39789527279837054","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":6,"gamma_abs":"37.58617815882567125721776348070533282141","prime":13,"incoming_gap":2,"outgoing_gap":4,"incoming_transform":"tau51","outgoing_transform":"tau15","branch":30,"off_0_6":{"L":"12.7927529448939785","R":"13.9079769395006877","D":"-pi/3"},"on_0_5":{"L":"12.7936583226179986","R":"13.9089612446429382","D":"0"},"off_0_4":{"L":"12.7945638285029966","R":"13.9099456891187585","D":"pi/2"},"cell_primes":[13],"cell_prime_powers":[[13,13,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"2.56494935746153674","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":7,"gamma_abs":"40.91871901214749518739812691463325439573","prime":17,"incoming_gap":4,"outgoing_gap":2,"incoming_transform":"tau15","outgoing_transform":"tau51","branch":36,"off_0_6":{"L":"16.4772544854979214","R":"17.7921496893477558","D":"-pi/3"},"on_0_5":{"L":"16.4782384401544764","R":"17.7932121642007388","D":"0"},"off_0_4":{"L":"16.4792225123334851","R":"17.7942747659545342","D":"pi/2"},"cell_primes":[17],"cell_prime_powers":[[17,17,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"2.83321334405621608","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":8,"gamma_abs":"43.32707328091499951949612216540680578265","prime":19,"incoming_gap":2,"outgoing_gap":4,"incoming_transform":"tau51","outgoing_transform":"tau15","branch":40,"off_0_6":{"L":"18.8457129390468823","R":"20.2629526186161064","D":"-pi/3"},"on_0_5":{"L":"18.8467167114700705","R":"20.264031876966098","D":"0"},"off_0_4":{"L":"18.8477205908259952","R":"20.2651112502904024","D":"pi/2"},"cell_primes":[19],"cell_prime_powers":[[19,19,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"2.94443897916644046","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":9,"gamma_abs":"48.00515088116715972794247274942751604169","prime":23,"incoming_gap":4,"outgoing_gap":6,"incoming_transform":"tau15","outgoing_transform":"tau55","branch":47,"off_0_6":{"L":"22.3823747139578986","R":"23.8961326082447939","D":"-pi/3"},"on_0_5":{"L":"22.3833458559753917","R":"23.8971694302410297","D":"0"},"off_0_4":{"L":"22.3843170822696442","R":"23.8982063422138046","D":"pi/2"},"cell_primes":[23],"cell_prime_powers":[[23,23,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.13549421592914969","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":10,"gamma_abs":"49.77383247767230218191678467856372405772","prime":29,"incoming_gap":6,"outgoing_gap":2,"incoming_transform":"tau55","outgoing_transform":"tau51","branch":52,"off_0_6":{"L":"27.4789144295048052","R":"29.2692160673107817","D":"-pi/3"},"on_0_5":{"L":"27.4800234842926988","R":"29.2703973790507593","D":"0"},"off_0_4":{"L":"27.4811326286075214","R":"29.2715787861505017","D":"pi/2"},"cell_primes":[29],"cell_prime_powers":[[29,29,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.36729582998647403","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":11,"gamma_abs":"52.97032147771446064414729660888099006383","prime":31,"incoming_gap":2,"outgoing_gap":6,"incoming_transform":"tau51","outgoing_transform":"tau11","branch":57,"off_0_6":{"L":"30.2660754482385855","R":"32.115410965690561","D":"-pi/3"},"on_0_5":{"L":"30.2671540265510542","R":"32.1165554479285284","D":"0"},"off_0_4":{"L":"30.2682326817398289","R":"32.1177000117401502","D":"pi/2"},"cell_primes":[31],"cell_prime_powers":[[31,31,1],[32,2,5]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"4.12713438504509156","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":12,"gamma_abs":"56.44624769706339480436775947670612755278","prime":37,"incoming_gap":6,"outgoing_gap":4,"incoming_transform":"tau11","outgoing_transform":"tau15","branch":64,"off_0_6":{"L":"36.2212832351654454","R":"38.2943834886110747","D":"-pi/3"},"on_0_5":{"L":"36.222419969946581","R":"38.2955852836262078","D":"0"},"off_0_4":{"L":"36.2235567760783523","R":"38.2967871540756768","D":"pi/2"},"cell_primes":[37],"cell_prime_powers":[[37,37,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.61091791264422444","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":13,"gamma_abs":"59.3470440026023530796536486749922190311","prime":41,"incoming_gap":4,"outgoing_gap":2,"incoming_transform":"tau15","outgoing_transform":"tau51","branch":69,"off_0_6":{"L":"39.6019659254927815","R":"41.7548127469808107","D":"-pi/3"},"on_0_5":{"L":"39.6030902387324079","R":"41.7559981802716184","D":"0"},"off_0_4":{"L":"39.6042146158130816","R":"41.7571836808740105","D":"pi/2"},"cell_primes":[41],"cell_prime_powers":[[41,41,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.7135720667043078","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":14,"gamma_abs":"60.83177852460980984425990182452400380291","prime":43,"incoming_gap":2,"outgoing_gap":4,"incoming_transform":"tau51","outgoing_transform":"tau15","branch":72,"off_0_6":{"L":"42.2677099262875084","R":"44.5079299639690405","D":"-pi/3"},"on_0_5":{"L":"42.2688520626536071","R":"44.509132634411327","D":"0"},"off_0_4":{"L":"42.2699942607457903","R":"44.5103353698512303","D":"pi/2"},"cell_primes":[43],"cell_prime_powers":[[43,43,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.76120011569356242","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true},
+      {"n":15,"gamma_abs":"65.11254404808160666087505425318370502935","prime":47,"incoming_gap":4,"outgoing_gap":6,"incoming_transform":"tau15","outgoing_transform":"tau55","branch":79,"off_0_6":{"L":"46.322440991540847","R":"48.6122319279527227","D":"-pi/3"},"on_0_5":{"L":"46.3235335285526714","R":"48.6133784707831888","D":"0"},"off_0_4":{"L":"46.3246261171017123","R":"48.6145250676984466","D":"pi/2"},"cell_primes":[47],"cell_prime_powers":[[47,47,1]],"cell_gaps":[],"cell_word":[],"delta_pi":1,"delta_psi":"3.85014760171005859","same_discrete_signature_all_three":true,"negative_height_is_oriented_conjugate":true}
+    ]
+  },
+  "multistage": {
+    "per_row_first_separation_up_to_m35": [
+      {"n":1,"prime":2,"off_0_6_first_psi":31,"off_0_6_first_grammar":31,"off_0_4_first_psi":22,"off_0_4_first_grammar":22},
+      {"n":2,"prime":3,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":null,"off_0_4_first_grammar":null},
+      {"n":3,"prime":5,"off_0_6_first_psi":26,"off_0_6_first_grammar":26,"off_0_4_first_psi":25,"off_0_4_first_grammar":25},
+      {"n":4,"prime":7,"off_0_6_first_psi":11,"off_0_6_first_grammar":11,"off_0_4_first_psi":33,"off_0_4_first_grammar":33},
+      {"n":5,"prime":11,"off_0_6_first_psi":27,"off_0_6_first_grammar":27,"off_0_4_first_psi":34,"off_0_4_first_grammar":null},
+      {"n":6,"prime":13,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":null,"off_0_4_first_grammar":null},
+      {"n":7,"prime":17,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":null,"off_0_4_first_grammar":null},
+      {"n":8,"prime":19,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":13,"off_0_4_first_grammar":null},
+      {"n":9,"prime":23,"off_0_6_first_psi":7,"off_0_6_first_grammar":7,"off_0_4_first_psi":32,"off_0_4_first_grammar":32},
+      {"n":10,"prime":29,"off_0_6_first_psi":21,"off_0_6_first_grammar":21,"off_0_4_first_psi":null,"off_0_4_first_grammar":null},
+      {"n":11,"prime":31,"off_0_6_first_psi":26,"off_0_6_first_grammar":26,"off_0_4_first_psi":27,"off_0_4_first_grammar":27},
+      {"n":12,"prime":37,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":28,"off_0_4_first_grammar":34},
+      {"n":13,"prime":41,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":null,"off_0_4_first_grammar":null},
+      {"n":14,"prime":43,"off_0_6_first_psi":28,"off_0_6_first_grammar":28,"off_0_4_first_psi":31,"off_0_4_first_grammar":31},
+      {"n":15,"prime":47,"off_0_6_first_psi":null,"off_0_6_first_grammar":null,"off_0_4_first_psi":14,"off_0_4_first_grammar":14}
+    ],
+    "counts": {
+      "off_0_6_rows_with_psi_separation": 8,
+      "off_0_6_rows_with_grammar_separation": 8,
+      "off_0_4_rows_with_psi_separation": 10,
+      "off_0_4_rows_with_grammar_separation": 8,
+      "quartet_rows_with_either_side_psi_separation": 11,
+      "quartet_rows_with_either_side_grammar_separation": 10
+    },
+    "global_first_events": {
+      "off_0_6_psi": {"stage":7,"n":9,"prime":23,"branch":6,"off_primes":[23,29],"on_primes":[23,29,31],"off_powers":[[23,23,1],[25,5,2],[27,3,3],[29,29,1]],"on_powers":[[23,23,1],[25,5,2],[27,3,3],[29,29,1],[31,31,1]],"off_word":["tau55"],"on_word":["tau55","tau51"],"delta_psi_difference":"log(31)"},
+      "off_0_6_grammar": {"stage":7,"n":9,"prime":23,"branch":6,"same_event_as_off_0_6_psi":true},
+      "off_0_4_psi": {"stage":13,"n":8,"prime":19,"branch":2,"off_primes":[11,13,17,19,23],"on_primes":[11,13,17,19,23],"off_additional_prime_power":[27,3,3],"off_delta_psi":"17.2771885510738689","on_delta_psi":"16.1785762624057592","delta_psi_difference":"log(3)"},
+      "off_0_4_grammar": {"stage":14,"n":15,"prime":47,"branch":5,"off_primes":[43,47,53,59,61,67,71,73,79],"on_primes":[41,43,47,53,59,61,67,71,73,79],"off_word":["tau15","tau55","tau55","tau51","tau11","tau15","tau51","tau11"],"on_word":["tau51","tau15","tau55","tau55","tau51","tau11","tau15","tau51","tau11"],"lost_prime_from_off_0_4_relative_to_on":41}
+    }
+  },
+  "status": {
+    "stage1_off_on_discrete_signature_separation": "NONE_15_OF_15_IDENTICAL",
+    "multistage_off_on_separation": "OBSERVED",
+    "negative_height_adds_new_geometric_signature": false,
+    "negative_height_preserves_quartet_identity_and_orientation": true,
+    "universal_statement_proved": false,
+    "rh_proved": false
+  }
+}

@@ -1,0 +1,6 @@
+metric,value
+real_gaps,"['6.88731449703686', '3.98881794137413', '5.41401854571382', '2.51018546187968']"
+real_all_positive,True
+synthetic_full_orbit_gaps_count,9
+synthetic_full_orbit_zero_gaps,5
+broken_symmetry_control_zero_gaps,0

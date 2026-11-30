@@ -1,0 +1,54 @@
+{
+  "experiment": "PAIR_FIRST_ZERO_PHASE_DUPLICATE_INSERTION",
+  "proof_premise": false,
+  "baseline_first_200": {
+    "offset_counts": {"-1": 1, "0": 197, "1": 2},
+    "outside_abs1": 0,
+    "plus1_residual_violations": 0,
+    "minus1_residual_violations": 0,
+    "min_e": -1,
+    "max_e": 1
+  },
+  "duplicate_positions_tested": 200,
+  "positions_with_any_rule_violation": 200,
+  "positions_with_abs_e_violation": 136,
+  "minimum_total_violations_over_all_insertions": 1,
+  "maximum_total_violations_over_all_insertions": 170,
+  "first_10": [
+    {"duplicate_after_zero_1_based": 1, "offset_counts": {"-2": 1, "-1": 197, "0": 3}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 169, "min_e": -2, "max_e": 0, "total_rule_violations": 170},
+    {"duplicate_after_zero_1_based": 2, "offset_counts": {"-2": 1, "-1": 196, "0": 4}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 168, "min_e": -2, "max_e": 0, "total_rule_violations": 169},
+    {"duplicate_after_zero_1_based": 3, "offset_counts": {"-2": 1, "-1": 195, "0": 5}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 167, "min_e": -2, "max_e": 0, "total_rule_violations": 168},
+    {"duplicate_after_zero_1_based": 4, "offset_counts": {"-2": 1, "-1": 194, "0": 6}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 166, "min_e": -2, "max_e": 0, "total_rule_violations": 167},
+    {"duplicate_after_zero_1_based": 5, "offset_counts": {"-2": 1, "-1": 193, "0": 7}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 165, "min_e": -2, "max_e": 0, "total_rule_violations": 166},
+    {"duplicate_after_zero_1_based": 6, "offset_counts": {"-2": 1, "-1": 192, "0": 8}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 164, "min_e": -2, "max_e": 0, "total_rule_violations": 165},
+    {"duplicate_after_zero_1_based": 7, "offset_counts": {"-2": 1, "-1": 191, "0": 9}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 163, "min_e": -2, "max_e": 0, "total_rule_violations": 164},
+    {"duplicate_after_zero_1_based": 8, "offset_counts": {"-2": 1, "-1": 190, "0": 10}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 162, "min_e": -2, "max_e": 0, "total_rule_violations": 163},
+    {"duplicate_after_zero_1_based": 9, "offset_counts": {"-2": 1, "-1": 189, "0": 11}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 161, "min_e": -2, "max_e": 0, "total_rule_violations": 162},
+    {"duplicate_after_zero_1_based": 10, "offset_counts": {"-2": 1, "-1": 188, "0": 12}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 161, "min_e": -2, "max_e": 0, "total_rule_violations": 162}
+  ],
+  "around_original_e_minus1": [
+    {"duplicate_after_zero_1_based": 131, "offset_counts": {"-2": 1, "-1": 68, "0": 131, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 59, "min_e": -2, "max_e": 1, "total_rule_violations": 60},
+    {"duplicate_after_zero_1_based": 132, "offset_counts": {"-2": 1, "-1": 67, "0": 132, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 58, "min_e": -2, "max_e": 1, "total_rule_violations": 59},
+    {"duplicate_after_zero_1_based": 133, "offset_counts": {"-2": 1, "-1": 66, "0": 133, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 57, "min_e": -2, "max_e": 1, "total_rule_violations": 58},
+    {"duplicate_after_zero_1_based": 134, "offset_counts": {"-2": 1, "-1": 65, "0": 134, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 56, "min_e": -2, "max_e": 1, "total_rule_violations": 57},
+    {"duplicate_after_zero_1_based": 135, "offset_counts": {"-2": 1, "-1": 64, "0": 135, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 56, "min_e": -2, "max_e": 1, "total_rule_violations": 57},
+    {"duplicate_after_zero_1_based": 136, "offset_counts": {"-2": 1, "-1": 64, "0": 135, "1": 1}, "outside_abs1": 1, "plus1_residual_violations": 0, "minus1_residual_violations": 55, "min_e": -2, "max_e": 1, "total_rule_violations": 56},
+    {"duplicate_after_zero_1_based": 137, "offset_counts": {"-1": 64, "0": 136, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 55, "min_e": -1, "max_e": 1, "total_rule_violations": 55},
+    {"duplicate_after_zero_1_based": 138, "offset_counts": {"-1": 63, "0": 137, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 54, "min_e": -1, "max_e": 1, "total_rule_violations": 54},
+    {"duplicate_after_zero_1_based": 139, "offset_counts": {"-1": 62, "0": 138, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 53, "min_e": -1, "max_e": 1, "total_rule_violations": 53},
+    {"duplicate_after_zero_1_based": 140, "offset_counts": {"-1": 61, "0": 139, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 52, "min_e": -1, "max_e": 1, "total_rule_violations": 52}
+  ],
+  "last_10": [
+    {"duplicate_after_zero_1_based": 191, "offset_counts": {"-1": 10, "0": 190, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 9, "min_e": -1, "max_e": 1, "total_rule_violations": 9},
+    {"duplicate_after_zero_1_based": 192, "offset_counts": {"-1": 9, "0": 191, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 8, "min_e": -1, "max_e": 1, "total_rule_violations": 8},
+    {"duplicate_after_zero_1_based": 193, "offset_counts": {"-1": 8, "0": 192, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 7, "min_e": -1, "max_e": 1, "total_rule_violations": 7},
+    {"duplicate_after_zero_1_based": 194, "offset_counts": {"-1": 7, "0": 193, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 6, "min_e": -1, "max_e": 1, "total_rule_violations": 6},
+    {"duplicate_after_zero_1_based": 195, "offset_counts": {"-1": 6, "0": 194, "1": 1}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 5, "min_e": -1, "max_e": 1, "total_rule_violations": 5},
+    {"duplicate_after_zero_1_based": 196, "offset_counts": {"-1": 5, "0": 194, "1": 2}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 4, "min_e": -1, "max_e": 1, "total_rule_violations": 4},
+    {"duplicate_after_zero_1_based": 197, "offset_counts": {"-1": 5, "0": 194, "1": 2}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 4, "min_e": -1, "max_e": 1, "total_rule_violations": 4},
+    {"duplicate_after_zero_1_based": 198, "offset_counts": {"-1": 4, "0": 195, "1": 2}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 3, "min_e": -1, "max_e": 1, "total_rule_violations": 3},
+    {"duplicate_after_zero_1_based": 199, "offset_counts": {"-1": 3, "0": 196, "1": 2}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 2, "min_e": -1, "max_e": 1, "total_rule_violations": 2},
+    {"duplicate_after_zero_1_based": 200, "offset_counts": {"-1": 2, "0": 197, "1": 2}, "outside_abs1": 0, "plus1_residual_violations": 0, "minus1_residual_violations": 1, "min_e": -1, "max_e": 1, "total_rule_violations": 1}
+  ],
+  "verdict": "200/200 SAME-HEIGHT DUPLICATE INSERTIONS BREAK THE FINITE E036 ORDER/OFFSET RULE; THIS IS NUMERICALLY PROMISING BUT THE E036 OFFSET RULE IS NOT UNIVERSAL IN LEAN"
+}
