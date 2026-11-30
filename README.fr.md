@@ -15,13 +15,6 @@
 > **Ce que le build ne compile pas.** Les certificats de rectangles de ζ aux hauteurs 22 et 28 et les contrôles qui en dépendent sont hors de la cible par défaut (cible optionnelle `RHV6FreshCertificates`, non reconstruite dans le journal ci-dessus). Les modules isolés écrits depuis le 29 octobre pour des expériences (par exemple `TentBreakObligation.lean`) ne sont pas importés par la racine `RHV6Fresh.lean` ; ils ont été compilés individuellement, chacun avec ses journaux dans `attempts/` du dossier d'expérience.
 > **Écart documentaire à connaître.** `formalization/RHV6Fresh/scripts/status.sh` relit un journal daté du 27 octobre 2026 qui affiche encore un échec ; ce journal est périmé (le but terminal a été transformé le 28 octobre, commit `1c2ef553`). Nous rapportons l'état constaté, pas celui affirmé par ce script.
 
-## 0. Ajouts du 30 novembre 2026
-
-- **Tous les TDD et expériences** du dépôt privé qui manquaient sont publiés (`experiments/` complet, `research/`, anciennes formalisations, `docs/experiments/`). Liste et caviardages : `PUBLICATION_ADDITION_20261130.tsv`. Ces archives contiennent des résultats négatifs et des conclusions rétractées ; les anciennes arborescences n'ont pas été recompilées ; un fichier ajouté contient `sorry` et deux utilisent `native_decide`.
-- **Recompilés le 30 novembre** (16 modules, 27 théorèmes, trois axiomes standard) : grammaire des premiers modulo 6, Tours et contacts, relations locales au premier partagé. Détail dans la section 0 de [README.md](README.md).
-- **Contrainte au point de rencontre (Q475) : ouverte.** Le lien entre les obligations dérivées de la reconstruction et les prédicats violés par la paire hors ligne n'est pas démontré.
-- **Preuve d'Alpöge avec Claude** (20 novembre) : extérieure à ce projet et non incluse. Sa version courte a été recompilée chez nous (axiomes standard) ; 86 corollaires de nos équivalences compilent sous l'argument `RiemannHypothesis`. La composition dans un seul noyau n'est pas compilée. Ces fermetures seraient celles de leur preuve ; rien ici ne l'améliore.
-
 ## 1. Propriété et dépôt
 
 **Projet, méthode, textes, code et découvertes : © 2026 Charles S. Enveloppe Soleau INPI n° DSO2026044645, déposée le 15/11/2026 (conservée dix ans).** Référence complète : numéro national DSO2026044645, déposée à l'INPI (démarche en ligne) le 15/11/2026 à 18:14:32 UTC.
@@ -245,7 +238,7 @@ Ces neuf essais compilent individuellement selon les journaux de `authentic_tran
 
 ## A3. Registre des expériences : objectifs et résultats documentés
 
-Le registre complet des **107 dossiers** `formalization/RHV6Fresh/experiments/` (tous présents dans ce dépôt depuis le 30 novembre ; section 0) est organisé ci-dessous par vagues ; les rapports de chaque dossier restent la source de détails, de chiffres et d'éventuelles rectifications.
+Le registre complet des **107 dossiers** `formalization/RHV6Fresh/experiments/` (dans le dépôt de recherche privé ; le dépôt public n'en contient que la sélection E400–E477) est organisé ci-dessous par vagues ; les rapports de chaque dossier restent la source de détails, de chiffres et d'éventuelles rectifications.
 
 | Séries | But commun | Résultats et réserves |
 |---|---|---|

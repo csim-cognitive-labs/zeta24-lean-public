@@ -1,6 +1,0 @@
-{"window": 41, "n_peaks": 5, "peaks": [[14.13, 1.004, true], [20.51, 0.888, true], [26.24, 0.974, true], [31.56, 1.602, null]], "max_resid_over_B": 0.0231, "excl_ON": 0.7257, "excl_pair": 0.7704, "ON_not_excl": [[21.69, 27.99]]}
-{"window": 167, "n_peaks": 4, "peaks": [[14.13, 1.0, true], [21.42, 1.059, true], [24.6, 1.059, true], [31.67, 1.399, null]], "max_resid_over_B": 0.0083, "excl_ON": 0.7761, "excl_pair": 0.8009, "ON_not_excl": [[22.85, 27.99]]}
-{"window": 617, "n_peaks": 4, "peaks": [[14.13, 1.0, true], [21.02, 0.999, true], [25.02, 0.999, true], [29.9, 0.814, null]], "max_resid_over_B": 0.0033, "excl_ON": 0.7948, "excl_pair": 0.8117, "ON_not_excl": [[23.28, 27.99]]}
-{"window": 10067, "n_peaks": 4, "peaks": [[14.13, 1.0, true], [21.04, 1.003, true], [24.99, 1.003, true], [31.68, 1.272, null]], "max_resid_over_B": 0.0005, "excl_ON": 0.8139, "excl_pair": 0.8243, "ON_not_excl": [[23.72, 27.99]]}
-{"window": 100019, "n_peaks": 4, "peaks": [[14.13, 1.0, true], [21.02, 1.0, true], [25.01, 1.0, true], [30.33, 0.965, null]], "max_resid_over_B": 0.0, "excl_ON": 0.8387, "excl_pair": 0.8478, "ON_not_excl": [[24.29, 27.99]]}
-{"window": 999959, "n_peaks": 4, "peaks": [[14.13, 1.0, true], [21.02, 1.0, true], [25.01, 1.0, true], [30.45, 1.007, null]], "max_resid_over_B": 0.0002, "excl_ON": 0.8539, "excl_pair": 0.8622, "ON_not_excl": [[24.64, 27.99]]}

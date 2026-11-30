@@ -1,4 +1,0 @@
-PASS static_scan_producer — aucun motif interdit
-PASS guarded_rerun_exit — code 0
-PASS guarded_rerun_identical_outputs — minimal_closed_windows.csv: 42811fee21f2→42811fee21f2; inverse_results_cut28.json: 9a8856a53231→9a8856a53231; weighted_fit_cut28.json: 4f013fa85fb5→4f013fa85fb5; weighted_enclosure_cut28.json: 57cd15d1bc4b→57cd15d1bc4b; ghost_check_cut28.json: 985ecb021175→985ecb021175
-PASS producer_does_not_use_mpmath — le producteur n'importe pas mpmath

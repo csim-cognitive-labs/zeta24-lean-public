@@ -1,9 +1,0 @@
-import RHV4Lean
-open Lean in
-run_cmd do
-  let standard := #[`propext, `Classical.choice, `Quot.sound]
-  let axs ← collectAxioms `RHV4Lean.riemannHypothesis_rhv4
-  let scientific := axs.filter fun n => !standard.contains n
-  unless scientific.isEmpty do
-    throwError "CURRENT_MASTER_VALIDATOR=FAIL; scientific axioms: {scientific}"
-  logInfo "CURRENT_MASTER_VALIDATOR=PASS"

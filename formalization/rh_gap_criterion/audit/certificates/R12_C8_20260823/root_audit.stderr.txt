@@ -1,1 +1,0 @@
-/bin/bash: line 1: scripts/rh_formal_excellence_audit.sh: Permission denied

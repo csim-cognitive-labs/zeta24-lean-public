@@ -1,7 +1,0 @@
-LEAN_FINAL_RH_CERTIFIED=false
-Build completed successfully (3838 jobs).
-Build completed successfully (3838 jobs).
-Nanoda kernel accepts the solution
-Lean default kernel accepts the solution
-Your solution is okay!
-RHV4_COMPARATOR=PASS

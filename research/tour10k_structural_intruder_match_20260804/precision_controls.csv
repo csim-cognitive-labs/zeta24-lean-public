@@ -1,2 +1,0 @@
-control,scope,expected_first_wrong,observed_first_wrong,precision_stable,notes
-C5_vectorized_formula_crosscheck,first_200_integers,52 instead of 53,52 instead of 53,True,"Vectorized J0 correction uses sum E1(2m log x), equivalent to the mpmath integral in the five-zero script."

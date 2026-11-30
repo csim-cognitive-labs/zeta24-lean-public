@@ -1,7 +1,0 @@
-Comparator source commit: 2312244ac716564a61cc0bf4e107d9abf1757a61
-Comparator binary SHA256: 5dca99684e841c3c1dd8a50fa18d9119327295cf3b68c6e4e70f0c17c31321cc
-lean4export source commit (tag v4.33.0-rc2): 9fb131bb100eb32ccf6836f14e4f8328d13b6792
-lean4export binary SHA256: 8d10cd2596176885cc4f8e9fa771ff271e2d57a28c5676542e01dd8e1d4300d6
-nanoda version: 0.4.15
-nanoda binary SHA256: 29ce059b45f234f0cfc982ec52d82927c6cd7d0f03a9d02f27687a61fb76bf17
-landrun binary SHA256: 67043055130ff4ba1e773fe67dbc2ed25d89851bf7759048a677f0bae1240919

@@ -1,6 +1,0 @@
-'RHV6Fresh.windowResidual_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.prefix_stability_implies_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.critical_transition_stability_implies_prime_blocks' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'RHV6Fresh.critical_transition_stability_implies_RH' depends on axioms: [propext, Classical.choice, Quot.sound]

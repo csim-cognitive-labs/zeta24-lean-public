@@ -1,7 +1,0 @@
-{
- "points": 429,
- "verdict": "E238_COUNTING=DIAGNOSTIC (d\u00e9tection seulement relative \u00e0 une troncature non certifi\u00e9e)",
- "duree_s": 4.7,
- "pass_": 5,
- "fail": 0
-}

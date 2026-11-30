@@ -1,7 +1,0 @@
-RHV6Fresh.localSynchronization -> [RHV6Fresh.prime_gap_synchronization]
-RHV6Fresh.localResidual_eq_tail -> [RHV6Fresh.localSynchronization, RHV6Fresh.smoothedLocalContribution_summable]
-RHV6Fresh.prime_gap_synchronization -> [RHV3Lean.thm_primeAtRank_isPrime, RHV6Fresh.smoothed_gap_synchronization]
-RHV6Fresh.smoothed_gap_synchronization -> [RHV6Fresh.smoothedRemainder_eq_tsum_residueTerm, RHV3Lean.nontrivial_zero_residue_series_summable, RHV6Fresh.residueTerm_gap_eq]
-RHV6Fresh.smoothedRemainder_eq_tsum_residueTerm -> [RHV6Fresh.channel_eq_arithmetic]
-FERMETURE RHV6Fresh.localSynchronization : 301 théorèmes RHV6Fresh/RHV3Lean ; un type mentionne RiemannHypothesis : false
-FERMETURE RHV6Fresh.localResidual_eq_tail : 306 théorèmes RHV6Fresh/RHV3Lean ; un type mentionne RiemannHypothesis : false

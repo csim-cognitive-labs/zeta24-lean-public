@@ -1,2 +1,0 @@
-'RHV6Fresh.contact_height_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.contact_width_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

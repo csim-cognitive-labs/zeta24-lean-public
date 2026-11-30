@@ -1,7 +1,0 @@
-configuration,bound_x,estimate,actual_prime_count,error
-supplied_constellation,10,3.996331,4,-0.003669
-supplied_constellation,20,8.105048,8,0.105048
-supplied_constellation,50,15.256118,15,0.256118
-supplied_constellation,100,25.395458,25,0.395458
-supplied_constellation,200,45.095981,46,-0.904019
-supplied_constellation,1000,167.899231,168,-0.100769

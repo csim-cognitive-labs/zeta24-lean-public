@@ -1,1 +1,0 @@
-{"rounds": 2, "incidents": ["rhv3_lean: module Certification.Solution (Comparator Solution) shares theorem names with its Challenge; extracted in its own round (a joint import silently keeps only one copy)"]}

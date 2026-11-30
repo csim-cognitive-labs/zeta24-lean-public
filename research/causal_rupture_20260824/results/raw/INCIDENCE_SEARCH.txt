@@ -1,8 +1,0 @@
-SCOPE=whole current repository plus all Git history
-CURRENT_TREE_QUERY=OrderedMirrorPrimeOrientationIncidence|tau15.*(rho|reflect|mirror|member)|tau51.*(rho|reflect|mirror|member)|(rho|reflect|mirror|member).*tau15|(rho|reflect|mirror|member).*tau51|orientation.*incidence|incidence.*orientation
-HISTORY_QUERY=git log --all -S OrderedMirrorPrimeOrientationIncidence; git log --all -G tau15.*rho|rho.*tau15|tau51.*rho|rho.*tau51
-EXACT_INCIDENCE_TYPE_FOUND=false
-ORDERED_MIRROR_PRIME_ORIENTATION_INCIDENCE_FOUND=false
-RELATED_CURRENT_THEOREMS=canonical_tau51_tau15_reflected_blockHolonomy_relation; orientedTau_trueZero_correlation_reflection_residual
-RELATED_HISTORY_COMMITS=5e18a637,499bdc18,893f2ac6,3e217262,d433f829
-WHY_RELATED_RESULTS_DO_NOT_MATCH=They relate two prime incidences of one block or a generic reflection discrepancy; none associates tau15 with rho and tau51 with rho_star on the same analytic object.

@@ -1,2 +1,0 @@
-mirror=0
-frequency=0
