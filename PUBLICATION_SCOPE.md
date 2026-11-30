@@ -6,10 +6,6 @@ Public export dated 15 November 2026, with a fresh history, of the private resea
 
 Only files tracked by git in the private repository were copied (`git ls-files`), without links, preserving the files. No history is carried over.
 
-## Addition of 30 November 2026
-
-At the author's request, the tracked experiment and TDD material that the export of 15 November had left out was added: `formalization/RHV6Fresh/experiments/` (all campaigns), `research/`, `formalization/rh_gap_criterion`, `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`, `docs/experiments/`, the other TDD documents of `docs/`, and the E478/E479 modules and logs. This supersedes the corresponding exclusions listed below and in `PUBLICATION_EXCLUSIONS.tsv`. List, sizes and redaction counts: `PUBLICATION_ADDITION_20261130.tsv`. Redactions: personal e-mail address and name, names of unrelated applications, local home paths and user name. Excluded: one file of 50 MB or more and one unreadable archive. The older trees were not rebuilt here. A copy of the Apache 2.0 licence was added in `rh_gap_criterion/RhGapCriterion/P4Port/` and `PerronPort/`.
-
 ## Included
 
 - `formalization/RHV6Fresh/`: library `RHV6Fresh/` (including `Zeta23Port` and `PNTPort` with their `LICENSE`, `NOTICE`, `PROVENANCE.md` intact), `RHV6Fresh.lean`, `RHV6FreshCertificates.lean`, `lakefile.toml`, `lean-toolchain`, `scripts/`, `audits_compilation/`, the three master documents `RHV6final_STRATEGIE_*.md` (and the older `RHV6_STRATEGIE_*.md`), `HANDOVER_20261107_LIGNE.md`, the `AUDIT_*.md` files and other documents of this folder, `README.md`.

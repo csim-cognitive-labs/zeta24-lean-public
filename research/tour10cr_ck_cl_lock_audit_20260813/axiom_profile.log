@@ -1,8 +1,0 @@
-../../research/tour10cr_ck_cl_lock_audit_20260813/cl_compile.log:'RhGap.monotone_positive_defect_forces_linear_cumulative_lower_bound' depends on axioms: [propext,
-../../research/tour10cr_ck_cl_lock_audit_20260813/cl_compile.log:'RhGap.strict_cumulative_upper_forces_zero_at_start' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/cl_compile.log:'RhGap.strict_cumulative_certificate_iff_zero_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/ck_compile.log:'RhGap.gapResidue_polynomial_eq_eight_changeIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/ck_compile.log:'RhGap.grammarAdjacentSign_eq_gapResidueCode' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/ck_compile.log:'RhGap.orderQWeightedSum_eq_gapDerived' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/ck_compile.log:'RhGap.changeSquareWeightedSum_eq_indicatorWeightedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
-../../research/tour10cr_ck_cl_lock_audit_20260813/ck_compile.log:'RhGap.common_sub_orderQ_eq_two_changeIndicatorWeightedSum' depends on axioms: [propext, Classical.choice, Quot.sound]

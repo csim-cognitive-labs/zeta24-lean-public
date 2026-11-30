@@ -1,8 +1,0 @@
-map,summation_order,injectivity_status,member_identity,signed_d,indices_retained,certificate
-D1,branch,PROVEN_NONINJECTIVE,lost,lost (d and -d collide),"p,m",branch sum is even in d
-D2,m,PROVEN_NONINJECTIVE,preserved,survives as ordered discriminant; recovery UNKNOWN,"branch,p",finite-sum kernel loses level allocation
-D3,p,PROVEN_NONINJECTIVE,preserved,survives as ordered discriminant; recovery UNKNOWN,"branch,m",finite-sum kernel loses prime allocation
-D4,branch_then_m,PROVEN_NONINJECTIVE,lost at branch,lost at branch,p,D1 factor
-D5,branch_then_p,PROVEN_NONINJECTIVE,lost at branch,lost at branch,m,D1 factor
-D6,m_then_p,PROVEN_NONINJECTIVE,preserved,survives as ordered discriminant; recovery UNKNOWN,branch,two independent finite-sum kernels
-D7,branch_then_m_then_p,PROVEN_NONINJECTIVE,lost at branch,lost at branch,none,D1 factor followed by more sums

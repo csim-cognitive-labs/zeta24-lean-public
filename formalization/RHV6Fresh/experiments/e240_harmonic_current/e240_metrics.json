@@ -1,7 +1,0 @@
-{
- "cases": 20,
- "verdict": "HARMONIC_CURRENT_IDENTITY=PROVED ; TWO_CONTACT_CURRENT_TRANSPORT=CIRCULAR (\u27fa but) ; A=REFUTED (contre-mod\u00e8le)",
- "duree_s": 0.9,
- "pass_": 7,
- "fail": 0
-}

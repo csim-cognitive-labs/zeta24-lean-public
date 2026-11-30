@@ -1,2 +1,0 @@
-'RHV6Fresh.riemannHypothesis_iff_remainderExponent_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.mirror_pair_exponent_le_remainderExponent' depends on axioms: [propext, Classical.choice, Quot.sound]

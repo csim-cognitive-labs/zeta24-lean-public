@@ -1,7 +1,0 @@
-{
- "inventory": 23,
- "verdict": "CROSS_CURRENT_IDENTITY=PROVED ; CONTACT_PHASE_LOCK=REFUTED ; CONTACT_AMPLITUDE_LOCK=CIRCULAR ; AUTHENTIC_TOWER_COUPLING=aucun",
- "duree_s": 1.5,
- "pass_": 9,
- "fail": 0
-}

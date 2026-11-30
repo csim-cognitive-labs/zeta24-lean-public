@@ -1,1 +1,0 @@
-/opt/NeuroSymbolicModel/formalization/RHV6Fresh/experiments/project_audit/KernelInventory.lean:1:0: error: import RHV6Fresh.Terminal.SpectralWindowProjection failed, environment already contains 'RHV6Fresh.windowProjection' from RHV6Fresh.Terminal.GapTranslationInvariance

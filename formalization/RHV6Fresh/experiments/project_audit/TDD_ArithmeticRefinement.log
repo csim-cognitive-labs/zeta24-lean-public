@@ -1,7 +1,0 @@
-'RHV6Fresh.criticalTransitionBound_implies_criticalPrimeBlockBound' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'RHV6Fresh.criticalPrimeBlockBound_implies_epsilon_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.criticalPrimeBlockBound_implies_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.criticalTransitionBound_implies_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.acquired_primeMass_bound_is_only_linear_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]

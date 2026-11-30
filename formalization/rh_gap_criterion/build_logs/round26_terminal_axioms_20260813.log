@@ -1,9 +1,0 @@
-'RhGap.analyticAt_primePowerCorrectionTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RhGap.meromorphicAt_primeGrammarChannelContinuation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RhGap.meromorphicOrderAt_primeGrammarChannelContinuation_zero' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'RhGap.prime_indicator_dirichlet_term_at_p' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RhGap.prime_indicator_dirichlet_term_of_not_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RhGap.prime_enumeration_dirichlet_reindexing' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RhGap.hasSum_primeThetaMellinValueTerm' depends on axioms: [propext, Classical.choice, Quot.sound]

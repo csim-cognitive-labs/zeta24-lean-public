@@ -1,3 +1,0 @@
-RhGapCriterion.Round26B4PromotedPrototypeLemmas
-RhGapCriterion.ScientificRebuild20260829.SemanticMasterTerminal
-RhGapCriterion.ZeroPrimeIntruderExclusion

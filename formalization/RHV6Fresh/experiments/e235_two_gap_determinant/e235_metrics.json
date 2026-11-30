@@ -1,7 +1,0 @@
-{
- "cas": 240,
- "verdict": "E235_DETERMINANT=DIAGNOSTIC (identifie d par les colonnes ; observation de rang 1)",
- "duree_s": 6.5,
- "pass_": 7,
- "fail": 0
-}

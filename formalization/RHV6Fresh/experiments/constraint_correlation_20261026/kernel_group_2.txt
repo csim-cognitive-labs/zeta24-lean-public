@@ -1,2 +1,0 @@
-RHV6Fresh.Terminal.GapDemandStability
-RHV6Fresh.Terminal.SpectralWindowProjection

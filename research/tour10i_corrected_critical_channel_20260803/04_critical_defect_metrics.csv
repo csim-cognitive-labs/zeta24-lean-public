@@ -1,2 +1,0 @@
-configuration,A,L,window,scale_factor,CRITICAL_DEFECT_MATRIX_FORMULA,FULL_CRITICAL_DEFECT_MATRIX_PSD,MIN_FULL_MATRIX_EIGENVALUE,NEGATIVE_EIGENVALUE_COUNT,MAX_MATRIX_DIRECT_DEFECT_DIFFERENCE
-zeta_25_pairs_primary,4.0,8.0,fejer_triangular,4.0,D_ij=(c^(alpha_i+conj(alpha_j))+c^-(alpha_i+conj(alpha_j))-2)G_ij,False,-8.655892715695195e-07,22,4.460250185242011e-13

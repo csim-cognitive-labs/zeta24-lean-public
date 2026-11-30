@@ -1,9 +1,0 @@
-name,source,check1_not_identity,check2_no_ON_assumption,check3_survives_controls,check4_lean_contract,status,reduces_continuations
-∂d_ij/∂β = −2 Re Δ(x^ρ/ρ),A,identité (dérivée de Ei),toute β,—,countingGapTerm_radial_hasDerivAt,IDENTITÉ,non
-signe de d_ij = −signe cos(T_i log √(p_j p_{j+1})),E345/A,lecture de phase (densité),toute β,623/640,marginal_contribution_re,IDENTITÉ (approchée),non
-d_center ≈ a d_prev + b d_next,B,non identité,—,R² ≤ synthétique,aucun,CONTRE-EXEMPLE,non
-|log λ| ≤ |β−1/2|/T² ; marges bilatérales ≫ déplacement réalisable,C,non identité,toute β,60 indices,abs_log_radialFactor_le; parameter_grid_admissible,THÉORÈME COMPILÉ (aveugle),non
-R_>N → 0 par fenêtre ; borne indépendante,D,mesure,—,jamais nul,localHeightResidual_bound (lissé; exposant 1),CONJECTURE OUVERTE,non (exposant 1)
-hauteur monte + β ≤ 1/2 + emboîtement réduisent l'ensemble admissible,E,non identité,sans supposer ON,4 continuations,passage_height_le; passage_entry_radial_le_half; towerRoomAtInfinity,MESURE (grille finie; 3 contraintes),non sur cette grille ; admissibilité non établie
-gel de la paire miroir exclu par une contrainte arithmétique,F,—,hauteurs égales permises,9 paires,low_arrival_freezes_cascade ; insertTwo_not_reconstruct (aveugle à β),ZÉROS FABRIQUÉS (archivé),sans énoncé sur zêta
-correction authentique + raccordement bilatéral + complément contrôlé ⟹ incompatibilité du gel,G,—,—,—,formes quantifiées ⟺ RH (amplitudeStable_law_iff_riemannHypothesis; no_sameHeight_iff_riemannHypothesis),CONJECTURE OUVERTE,cible; non atteinte

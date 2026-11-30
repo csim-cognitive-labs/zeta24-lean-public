@@ -1,2 +1,0 @@
-'RHV6Fresh.fixedRenormalizedSignal_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RHV6Fresh.fixedSignal_window_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
