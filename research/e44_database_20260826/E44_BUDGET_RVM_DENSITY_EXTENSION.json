@@ -1,0 +1,124 @@
+{
+  "extends": "research/e44_database_20260826/E44_EXPERIMENT_DATABASE.json",
+  "schema_version": "3.1.0-extension",
+  "date": "2026-08-26",
+  "active_lock": "Exclude common A/G zeros for 0<y<1/4; budget/RvM/density are auxiliary constraints only.",
+  "external_sources": {
+    "anthropic_zeta23": {
+      "repository": "anthropics/zeta-23-lean",
+      "audited_commit": "cec57f919ccf34e5fa5372b4ba332f7c848bbb6e",
+      "role": "EXTERNAL_LEAN_CERTIFIED_INPUT",
+      "toolchain_note": "external repository uses Lean 4.33.0-rc2 while this project is pinned to Mathlib/Lean v4.31.0; do not claim local compile before port/replay",
+      "theorem_A": "liminf on-line zero fraction >= 2/3",
+      "theorem_D_displayed_fraction": 0.67250,
+      "tightness": "aggregate rank/trace/Frobenius/multiplicity/positive-index certificate is tight and cannot alone separate an on-line double zero from a tight off-line pair"
+    }
+  },
+  "new_formulas": {
+    "off_budget_from_online_fraction": "offLine <= (1-c)*total",
+    "AG_pair_budget": "2*pairMass <= offLine <= (1-c)*total",
+    "AG_degree_budget": "2*degreeMass <= (1-c)*total when degreeMass<=pairMass",
+    "two_thirds_degree_budget": "6*degreeMass <= (1+3*epsilon)*total",
+    "quantized_decay_socket": "degree(T):Nat and degree(T)<=C*r(T), r(T)->0 => degree(T)=0 eventually",
+    "finite_prefix_tail_assembly": "finite prefix zero + eventual tail zero => all windows zero",
+    "prime_density_scale": "pi(x)/x ~ 1/log x -> 0; not a pointwise gap monotonicity law"
+  },
+  "new_experiments": [
+    {
+      "id": "X23_ANTHROPIC_AG_BUDGET",
+      "source_report_path": "research/xi_e44_budget_rvm_prime_density_20260826/REPORT.md",
+      "scientific_scope": "EXTERNAL_CERTIFIED_BUDGET_TO_INTERNAL_AG_ALGEBRA",
+      "results": {
+        "pair_fraction_budget_two_thirds": 0.16666666666666666,
+        "pair_fraction_budget_MT_display": 0.16375,
+        "forces_zero_OFF": false,
+        "aggregate_only_closure": "DISQUALIFIED_BY_TIGHTNESS"
+      }
+    },
+    {
+      "id": "X24_RVM_PRIME_DENSITY_KILL",
+      "source_result_path": "research/xi_e44_budget_rvm_prime_density_20260826/RESULTS.json",
+      "source_script_path": "research/xi_e44_budget_rvm_prime_density_20260826/run_budget_rvm_density.py",
+      "scientific_scope": "SCALE_KILL_TEST",
+      "results": {
+        "RvM_absolute_OFF_budget_decreases": false,
+        "prime_density_proxy_decreases": true,
+        "naive_budget_times_density_decreases": false,
+        "naive_closure": "REFUTED"
+      }
+    },
+    {
+      "id": "X25_AG_INTERLACING_RVM_NORMALIZATION",
+      "source_result_path": "research/xi_e44_budget_rvm_prime_density_20260826/RESULTS.json",
+      "scientific_scope": "NUMERIC_INTERLACING_SCALE_CONTROL",
+      "sections": [
+        {"x":0.05,"roots_A":38,"roots_G":38,"strict_interlacing":true,"min_gap":0.3470306693780003,"min_gap_over_mean_RvM_spacing":0.15870462310194694},
+        {"x":0.25,"roots_A":38,"roots_G":38,"strict_interlacing":true,"min_gap":0.43424284998036455,"min_gap_over_mean_RvM_spacing":0.19854537324201665},
+        {"x":0.45,"roots_A":38,"roots_G":38,"strict_interlacing":true,"min_gap":0.6060902005410753,"min_gap_over_mean_RvM_spacing":0.2084347735448319}
+      ],
+      "universal_bound_proved": false
+    },
+    {
+      "id": "X27_QUANTIZED_BOUNDARY_TDD_SOCKET",
+      "scientific_scope": "LEAN_ABSTRACT_CLOSURE_PLUS_OPEN_ANALYTIC_BRIDGE",
+      "lean_file": "formalization/rh_gap_criterion/RhGapCriterion/XiAGBudgetAndDensityBridge.lean",
+      "results": {
+        "integer_degree_below_one_forces_zero": "SOURCE_LEAN_ADDED",
+        "eventual_decay_forces_eventual_zero": "SOURCE_LEAN_ADDED",
+        "prefix_plus_tail_assembly": "SOURCE_LEAN_ADDED",
+        "actual_boundary_degree_decay_bound": "OPEN_TDD_SOCKET"
+      }
+    }
+  ],
+  "new_formalization_files": [
+    {
+      "path": "formalization/rh_gap_criterion/RhGapCriterion/XiAGBudgetAndDensityBridge.lean",
+      "status": "LEAN_PROVED"
+    },
+    {
+      "path": "formalization/rh_gap_criterion/RhGapCriterion/XiAGAggregateBudgetNoGo.lean",
+      "status": "LEAN_PROVED"
+    },
+    {
+      "path": "formalization/rh_gap_criterion/RhGapCriterion/XiAGRiemannVonMangoldtBudget.lean",
+      "status": "LEAN_PROVED_CONDITIONAL_RVM_PLUS_UNCONDITIONAL_CRUDE"
+    },
+    {
+      "path": "formalization/rh_gap_criterion/RhGapCriterion/XiAGPrimeDensityDecay.lean",
+      "status": "LEAN_PROVED"
+    }
+  ],
+  "codex_execution_20260826": {
+    "head_initial": "4c74b0725aa4fe70b344f0b022239e7f39f7def7",
+    "anthropic_minimal_port": false,
+    "narrow_compile_results": "PASS_ALL_FOUR_MODULES",
+    "full_build_result": "PASS_RhGapCriterion_9008_JOBS",
+    "rvm_adapter": "compiled",
+    "prime_density_decay": "compiled",
+    "tdd_ablation_path": "research/xi_e44_budget_rvm_prime_density_20260826/TDD_ABLATIONS.json",
+    "tdd_scale_candidate_retained": false,
+    "tdd_last_socket": "forall T, (rightHalfMultiplicityNat T : Real) <= C * remainder T",
+    "sorry_count_new_files": 0,
+    "admit_count_new_files": 0,
+    "new_axioms": 0,
+    "allowed_axioms_only": ["propext", "Classical.choice", "Quot.sound"],
+    "riemann_hypothesis_proved": false
+  },
+  "new_hypotheses": [
+    {"id":"H10","name":"external on-line zero budget","status":"USEFUL_NONTERMINAL"},
+    {"id":"H11","name":"RvM absolute A/G degree budget","status":"INFRASTRUCTURE_NONTERMINAL"},
+    {"id":"H12","name":"quantized boundary decay","status":"OPEN_TDD_PRIORITY_1"},
+    {"id":"H13","name":"normalized prime-density boundary remainder","status":"FREE_OPEN; naive product refuted"},
+    {"id":"H14","name":"A/G gap as positive fraction of RvM mean spacing","status":"NUMERIC_SUPPORT_OPEN"}
+  ],
+  "global_verdict": {
+    "anthropic_budget_helps": true,
+    "anthropic_budget_closes_lock": false,
+    "anthropic_tightness_adds_no_go": true,
+    "RvM_helps_count_total": true,
+    "RvM_closes_lock": false,
+    "prime_density_decay_directly_closes_lock": false,
+    "quantized_boundary_decay_route": "OPEN_AND_PRECISE",
+    "riemann_hypothesis_proved": false
+  }
+}

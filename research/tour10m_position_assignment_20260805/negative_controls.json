@@ -1,0 +1,1472 @@
+[
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": 45,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": 44,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 5,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 10,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 15,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 20,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 30,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 40,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.25",
+    "prefixe": 46,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": 45,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": 44,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 5,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 10,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 15,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 20,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 30,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 40,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.40",
+    "prefixe": 46,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": true
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": 45,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": 44,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 1,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 5,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 10,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 15,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 20,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 30,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 40,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "placement_hors_ligne": "0.49",
+    "prefixe": 46,
+    "premiere_position_non_definie": 3,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 1,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  }
+]

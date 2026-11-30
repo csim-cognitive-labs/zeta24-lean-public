@@ -1,0 +1,18 @@
+{
+  "CRITICAL_CENTERED_ORDER_EFFECT": {
+    "C0_real_prime_order": 6.752519729081035e-06,
+    "C1_permuted_successive_gaps": 9.952625777651969,
+    "C3_block_permutation": 6.223532582582326,
+    "C7_scale_factor_3": 3.7290844327024866e-06,
+    "C8_scale_factor_5": 4.354876726014076e-06,
+    "relative_permutation_effect": 9.95261902513224
+  },
+  "PRIME_ORDER_CONTROL_DISCRIMINATES_AFTER_CORRECTION": true,
+  "RAW_SMOOTHED_ORDER_EFFECT": {
+    "C0_real_prime_order": 3758686.580556423,
+    "C1_permuted_successive_gaps": 2592566.2616813085,
+    "C3_block_permutation": 2666454.450050916,
+    "relative_permutation_effect": 0.3102467561161979
+  },
+  "terminal_bound_status": "NO_U2_BOUND_CLAIM_WITHOUT_STABLE_SAME_OBSERVABLE_INEQUALITY"
+}

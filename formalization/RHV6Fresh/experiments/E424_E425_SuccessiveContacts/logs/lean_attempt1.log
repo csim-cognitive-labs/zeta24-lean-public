@@ -1,0 +1,80 @@
+  but is expected to have type
+    { cPoint // PIsNonTrivialZetaZero cPoint }
+  in the application
+    ↑zZero
+error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:310:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (↑↑C.zero).im / Real.pi *
+    Real.log
+      (crossAmplitudeRatio (zeroPoint ?m.35) ?m.25 (↑↑C.zero).im k /
+        crossAmplitudeRatio (zeroPoint ?m.36) ?m.25 (↑↑C.zero).im k)
+in the target expression
+  C.radialShift =
+    rZeroHeight ↑C.zero / Real.pi *
+      Real.log
+        (crossAmplitudeRatio (zeroPoint C.arrivalZero) (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k /
+          crossAmplitudeRatio (zeroPoint C.zero) (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k)
+
+C : OffCarrier
+k : ℤ
+⊢ C.radialShift =
+    rZeroHeight ↑C.zero / Real.pi *
+      Real.log
+        (crossAmplitudeRatio (zeroPoint C.arrivalZero) (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k /
+          crossAmplitudeRatio (zeroPoint C.zero) (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    zZero
+  has type
+    TNonTrivialZetaZero
+  but is expected to have type
+    { cPoint // PIsNonTrivialZetaZero cPoint }
+  in the application
+    ↑zZero
+error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:324:31: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (towerValue { re := rZeroRadialPosition ↑C.zero, im := (↑↑C.zero).im }
+          (contactAt (rZeroRadialPosition ↑C.zero) (↑↑C.zero).im k) +
+        towerValue { re := 1 - rZeroRadialPosition ↑C.zero, im := (↑↑C.zero).im }
+          (contactAt (rZeroRadialPosition ↑C.zero) (↑↑C.zero).im k)).im =
+    0
+in the target expression
+  ¬(towerValue { re := rZeroRadialPosition ↑C.zero, im := rZeroHeight ↑C.zero }
+            (contactAt (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k) +
+          towerValue { re := 1 - rZeroRadialPosition ↑C.zero, im := rZeroHeight ↑C.zero }
+            (contactAt (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k)).im =
+      0
+
+C : OffCarrier
+k : ℤ
+hβ : 0 < rZeroRadialPosition ↑C.zero
+hβ1 : rZeroRadialPosition ↑C.zero < 1
+⊢ ¬(towerValue { re := rZeroRadialPosition ↑C.zero, im := rZeroHeight ↑C.zero }
+            (contactAt (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k) +
+          towerValue { re := 1 - rZeroRadialPosition ↑C.zero, im := rZeroHeight ↑C.zero }
+            (contactAt (rZeroRadialPosition ↑C.zero) (rZeroHeight ↑C.zero) k)).im =
+      0
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    zZero
+  has type
+    TNonTrivialZetaZero
+  but is expected to have type
+    { cPoint // PIsNonTrivialZetaZero cPoint }
+  in the application
+    ↑zZero
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:331:0: 'RHV6Fresh.towerValue_step_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:332:0: 'RHV6Fresh.crossRatios_eq_iff_same_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:333:0: 'RHV6Fresh.pair_axis_at_contact_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:334:0: 'RHV6Fresh.OffCarrier.arrival_crossRatio_ne' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:335:0: 'RHV6Fresh.OffCarrier.radialShift_read_at_contacts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:336:0: 'RHV6Fresh.OffCarrier.pair_not_on_axis_at_zero_contact' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- RHV6Fresh.Terminal.SuccessiveContactConstraints
+error: build failed

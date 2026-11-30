@@ -1,0 +1,4 @@
+'RHV6Fresh.fixed_window_prime_gap_class_in_grammar' depends on axioms: [propext, Quot.sound]
+'RHV6Fresh.fixed_window_nonzero_transitions_alternate' depends on axioms: [propext, Quot.sound]
+'RHV6Fresh.fixed_window_remainder_raccord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.fixed_window_critical_candidate_implies_RH' depends on axioms: [propext, Classical.choice, Quot.sound]

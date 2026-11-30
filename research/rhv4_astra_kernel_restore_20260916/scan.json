@@ -1,0 +1,15 @@
+{
+  "files": 316,
+  "counts": {
+    "sorry": 0,
+    "admit": 0,
+    "axiom": 1
+  },
+  "hits": {
+    "sorry": [],
+    "admit": [],
+    "axiom": [
+      "rhv4_lean/RHV4Lean/Pending/ExperimentalInterMemberPiOverT.lean"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+# Tour 10DM — TEST DE COMPOSITION : hbridge est-il decharge ?
+# Rejouable : placer le bloc SOURCE dans RhGapCriterion/ZZCompose.lean puis
+#   $ lake env lean RhGapCriterion/ZZCompose.lean
+
+== SOURCE ==
+import RhGapCriterion.Round26EGChebyshevMellinBridge
+import RhGapCriterion.Round26DZChebyshevFamilyClosure
+open RhGap
+#check @RhGap.budgetFamily_of_chebyshevFamily
+#check @RhGap.riemannHypothesis_of_chebyshevFamily
+example : ∀ θ : ℝ, 1 / 2 < θ → ChebyshevExponentGivesLogDerivBound θ := by
+  intro θ hθ hE
+  exact ?bridgeStillOpen
+
+== SORTIE ==
+budgetFamily_of_chebyshevFamily : (∀ (θ : ℝ), 1 / 2 < θ → ChebyshevExponentGivesLogDerivBound θ) →
+  ChebyshevExponentFamily → PrimeChannelRegularityBudgetFamily
+riemannHypothesis_of_chebyshevFamily : (∀ (θ : ℝ), 1 / 2 < θ → ChebyshevExponentGivesLogDerivBound θ) →
+  ChebyshevExponentFamily → NontrivialZeroInStrip → RiemannHypothesis
+RhGapCriterion/ZZCompose.lean:8:8: error: don't know how to synthesize placeholder
+context:
+case bridgeStillOpen
+θ : ℝ
+hθ : 1 / 2 < θ
+hE : ChebyshevErrorExponent θ
+⊢ LogDerivBoundedRightOf θ
+RhGapCriterion/ZZCompose.lean:6:72: error: unsolved goals
+θ : ℝ
+hθ : 1 / 2 < θ
+hE : ChebyshevErrorExponent θ
+⊢ LogDerivBoundedRightOf θ
+
+== LECTURE ==
+hbridge N'EST PAS decharge. Le but restant, apres les etapes 1A/1B/2 prouvees, est
+exactement LogDerivBoundedRightOf theta sous ChebyshevErrorExponent theta.
+Les etapes 3 a 6 de la mission (EDO regularisee, prolongement, exclusion du zero,
+borne locale) ne sont PAS faites.

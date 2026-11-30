@@ -1,0 +1,4 @@
+'RHV6Fresh.AstraPrimeWeights.nonzero_weight_is_exact_zero_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RHV6Fresh.AstraPrimeWeights.active_support_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

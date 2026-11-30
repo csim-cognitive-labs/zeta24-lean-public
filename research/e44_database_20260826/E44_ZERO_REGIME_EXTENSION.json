@@ -1,0 +1,62 @@
+{
+  "extends": "E44_EXPERIMENT_DATABASE.json",
+  "schema_version": "1.1.0-extension",
+  "date": "2026-08-26",
+  "source_result_path": "research/zeta_zero_regime_e44_20260826/TRANSITION_ENRICHED.json",
+  "source_script_path": "research/zeta_zero_regime_e44_20260826/transition_scan.py",
+  "zero_regime_transition": {
+    "trivial_family": {
+      "coordinate_locus": "(beta,gamma)=(-2n,0), n>=1",
+      "beta_values_first_15": [-2,-4,-6,-8,-10,-12,-14,-16,-18,-20,-22,-24,-26,-28,-30],
+      "gamma_value": 0,
+      "mechanism": "trigonometric factor in the functional equation vanishes",
+      "completed_xi_zero": false
+    },
+    "first_positive_nontrivial_anchor": {
+      "beta_observed": 0.5,
+      "gamma": "14.13472514173469379045725198356247027078",
+      "modulus": "14.1435658457259942670362036373",
+      "E44_phase_u": "0.4887448388857599374495115"
+    },
+    "positive_height_zero_free_gap_before_anchor": {
+      "lower": 0,
+      "upper": "14.13472514173469379045725198356247027078",
+      "upper_is_first_sampled_nontrivial_zero_height": true
+    },
+    "modulus_bracketing": {
+      "previous_trivial": {"beta":-14,"gamma":0,"modulus":14},
+      "first_nontrivial": {"beta":0.5,"gamma":"14.13472514173469379045725198356247027078","modulus":"14.1435658457259942670362036373"},
+      "next_trivial": {"beta":-16,"gamma":0,"modulus":16},
+      "permanent_global_switch": false
+    },
+    "sampled_nontrivial_beta_half": "15/15",
+    "universal_nontrivial_beta_half": "OPEN_RH"
+  },
+  "E44_height_phase_constraint": {
+    "u": "atan2(gamma,beta)/pi modulo branch",
+    "beta": "gamma*cot(pi*u)",
+    "critical_phase_curve": "u_c(gamma)=atan(2*gamma)/pi",
+    "meaning": "height alone does not determine beta; zerohood must constrain the phase u"
+  },
+  "completed_xi_filter": {
+    "trivial_zero_values_xi_first_15": [
+      "0.5739398940467555133752297","0.7879706062703882919721032","1.280506950456886959838365","2.430209339727119336435808","5.310185916755788322985384","13.17932527073244439746887","36.70382711969620459088011","113.4912510267507024494606","386.0878637825431092864708","1433.779760932651986995839","5773.28428213700706623012","25059.45406955104009962995","116658.8249931854039745134","579856.3377674915920626821","3065246.862437137282300978"
+    ],
+    "interpretation": "completed xi removes the trivial-zero mechanism and retains the nontrivial zero set"
+  },
+  "xi_E44_horizontal_sample": {
+    "function": "H(u,gamma)=|xi(gamma*cot(pi*u)+i*gamma)|^2",
+    "beta_grid": "0.50..0.99 step 0.01",
+    "real_zero_heights": 15,
+    "increments_checked": 735,
+    "all_strict_increase_in_beta": true,
+    "phase_derivative_equivalent_sign_on_sample": "dH/du<0 for u<u_c",
+    "scientific_status": "FINITE_NUMERIC_OBSERVATION; universal form is RH-strength"
+  },
+  "new_constraint_search": {
+    "rejected_statement": "a single numeric pair (gamma,beta) is already proved to switch zeta permanently into beta=1/2 mode",
+    "retained_statement": "the zero set has two exact mechanisms; the first positive nontrivial anchor is quantified and every sampled positive-height zero lies on beta=1/2",
+    "priority_target": "derive an independent sign/factorization law for d/du |xi(gamma*cot(pi*u)+i*gamma)|^2 from E44/contact or xi-kernel structure",
+    "riemann_hypothesis_proved": false
+  }
+}

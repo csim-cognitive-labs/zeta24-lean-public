@@ -1,0 +1,48 @@
+{
+  "experience": "E264 matrice des contributions locales",
+  "date": "2026-10-14",
+  "zeros": {
+    "fichier": "data/odlyzko_zeros1_first5000.txt",
+    "source": "Odlyzko, hauteurs publiées (~9 décimales)",
+    "statut_1_3": "ON démontrés dans Lean (coupures 15/22/28)",
+    "statut_1_300": "ON et exhaustifs, certifiés HORS Lean (Arb, E174) — jamais « certifié dans Lean »",
+    "statut_301_5000": "numériques publiés, référence de troncature seulement",
+    "multiplicite": 1,
+    "beta": 0.5
+  },
+  "ecarts": {
+    "nombre": 5000,
+    "p_1": 2,
+    "p_dernier": 48619,
+    "csv_cellules": 1000
+  },
+  "canal_J": {
+    "contribution": "C_{j,n} = -2 Re[Ei(rho log p_{n+1}) - Ei(rho log p_n)], Ei principal = -E1(-z) + i pi sgn(Im z)",
+    "cible": "Delta J0_n = 1 + sum 1/k sur q^k strictement intérieurs (milieu des sauts)",
+    "fond": "Delta li (mpmath.li, valeur principale)",
+    "correctif_trivial": "R_n = -int_{p_n}^{p_{n+1}} dt/(t(t^2-1) log t)",
+    "ordre_sommation": "hauteurs croissantes (convergence conditionnelle)"
+  },
+  "canal_psi": {
+    "contribution": "Cpsi_{j,n} = 2 Re[-(1/(rho+1)) (q^rho - p^rho)/rho]",
+    "cible": "Rpsi(q) - Rpsi(p), Rpsi = sum_{n<x} Lambda(n)(1-n/x) - fond Lean smoothedZeroBackground",
+    "fond": "x/2 - log 2pi + (zeta'/zeta)(-1)/x - sum_{k>=1} x^{-2k}/(2k(2k-1)) ; (zeta'/zeta)(-1) = 1.985053724405",
+    "note": "E244 omettait le terme (zeta'/zeta)(-1)/x ; repris ici conformément à la définition Lean"
+  },
+  "precision": {
+    "J_scipy_vs_mpmath30_max": 8.12648559556095e-14,
+    "J_mediane": 8.45341591865223e-15,
+    "psi_scipy_vs_mpmath30_max": 1.1583399170400632e-14,
+    "psi_mediane": 2.9297853205989544e-16,
+    "equivalence_Ei_integrale_max": 7.213847574849552e-14,
+    "quadrature_4_vs_16_max": 0.0,
+    "R_trivial_scipy_vs_mpmath_max": 5.169878828456423e-26,
+    "cellules_testees": 220
+  },
+  "contacts": {
+    "formule": "C_k = exp((arctan(2T) + k pi)/T) (authentic_contacts, ON)",
+    "total_300x5000": 298922,
+    "fraction_cellules_avec_contact": 0.10154466666666667
+  },
+  "duree_s": 69.89308428764343
+}

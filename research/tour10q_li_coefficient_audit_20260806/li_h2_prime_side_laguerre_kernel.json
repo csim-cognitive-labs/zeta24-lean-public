@@ -1,0 +1,200 @@
+{
+  "tour": "10Q",
+  "precision_mpmath_dps": 40,
+  "prime_history_limit": 10000000,
+  "H2a_polynomial_identities": {
+    "1": {
+      "max_err_P_vs_Laguerre_assoc": "0.0",
+      "max_err_Q_vs_1_minus_Laguerre": "0.0"
+    },
+    "2": {
+      "max_err_P_vs_Laguerre_assoc": "0.0",
+      "max_err_Q_vs_1_minus_Laguerre": "0.0"
+    },
+    "3": {
+      "max_err_P_vs_Laguerre_assoc": "0.0",
+      "max_err_Q_vs_1_minus_Laguerre": "7.69755e-15"
+    },
+    "4": {
+      "max_err_P_vs_Laguerre_assoc": "4.14483e-15",
+      "max_err_Q_vs_1_minus_Laguerre": "5.68434e-14"
+    },
+    "5": {
+      "max_err_P_vs_Laguerre_assoc": "8.28967e-15",
+      "max_err_Q_vs_1_minus_Laguerre": "5.51263e-14"
+    },
+    "6": {
+      "max_err_P_vs_Laguerre_assoc": "3.06954e-13",
+      "max_err_Q_vs_1_minus_Laguerre": "1.48361e-12"
+    },
+    "7": {
+      "max_err_P_vs_Laguerre_assoc": "5.11591e-13",
+      "max_err_Q_vs_1_minus_Laguerre": "2.13406e-12"
+    },
+    "8": {
+      "max_err_P_vs_Laguerre_assoc": "7.24997e-12",
+      "max_err_Q_vs_1_minus_Laguerre": "5.67135e-12"
+    },
+    "9": {
+      "max_err_P_vs_Laguerre_assoc": "3.22741e-11",
+      "max_err_Q_vs_1_minus_Laguerre": "2.21007e-11"
+    },
+    "10": {
+      "max_err_P_vs_Laguerre_assoc": "7.57739e-11",
+      "max_err_Q_vs_1_minus_Laguerre": "7.98783e-11"
+    }
+  },
+  "H2b_arithmetic_identity": {
+    "1": {
+      "OSC_reference_eta": "-0.57721566490153286061",
+      "N=100000": {
+        "valeur": "np.float64(-0.5766633100263405)",
+        "ecart": "np.float64(-0.0005523548751923402)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-0.577618026969775)",
+        "ecart": "np.float64(0.00040236206824217913)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-0.5773589381898816)",
+        "ecart": "np.float64(0.0001432732883487331)"
+      }
+    },
+    "2": {
+      "OSC_reference_eta": "-0.96688509696270049662",
+      "N=100000": {
+        "valeur": "np.float64(-0.9721231289001011)",
+        "ecart": "np.float64(0.005238031937400578)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-0.9621212621496937)",
+        "ecart": "np.float64(-0.004763834813006795)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-0.9648595045452026)",
+        "ecart": "np.float64(-0.00202559241749789)"
+      }
+    },
+    "3": {
+      "OSC_reference_eta": "-1.2206969282166958018",
+      "N=100000": {
+        "valeur": "np.float64(-1.2016531455045651)",
+        "ecart": "np.float64(-0.019043782712130586)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.2437312671232519)",
+        "ecart": "np.float64(0.02303433890655615)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.2328466698789953)",
+        "ecart": "np.float64(0.01214974166229954)"
+      }
+    },
+    "4": {
+      "OSC_reference_eta": "-1.375588131871257926",
+      "N=100000": {
+        "valeur": "np.float64(-1.4051439570133226)",
+        "ecart": "np.float64(0.029555825142064673)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.3201623453823004)",
+        "ecart": "np.float64(-0.055425786488957574)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.3365581933680915)",
+        "ecart": "np.float64(-0.039029938503166495)"
+      }
+    },
+    "5": {
+      "OSC_reference_eta": "-1.4582685001971676535",
+      "N=100000": {
+        "valeur": "np.float64(-1.4516043072825298)",
+        "ecart": "np.float64(-0.006664192914637823)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.5161374024340404)",
+        "ecart": "np.float64(0.0578689022368728)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.5255152096326583)",
+        "ecart": "np.float64(0.06724670943549071)"
+      }
+    },
+    "6": {
+      "OSC_reference_eta": "-1.4882983272122175991",
+      "N=100000": {
+        "valeur": "np.float64(-1.460695328256854)",
+        "ecart": "np.float64(-0.027602998955363667)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.499306824332706)",
+        "ecart": "np.float64(0.011008497120488236)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.4447982096736567)",
+        "ecart": "np.float64(-0.04350011753856098)"
+      }
+    },
+    "7": {
+      "OSC_reference_eta": "-1.4801908402388426251",
+      "N=100000": {
+        "valeur": "np.float64(-1.4844655114130276)",
+        "ecart": "np.float64(0.004274671174185007)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.4189353081253842)",
+        "ecart": "np.float64(-0.061255532113458466)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.442920474350558)",
+        "ecart": "np.float64(-0.037270365888284696)"
+      }
+    },
+    "8": {
+      "OSC_reference_eta": "-1.4448557441194316563",
+      "N=100000": {
+        "valeur": "np.float64(-1.4740171577234342)",
+        "ecart": "np.float64(0.029161413604002595)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.4324308394215848)",
+        "ecart": "np.float64(-0.01242490469784685)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.4997417479527257)",
+        "ecart": "np.float64(0.05488600383329412)"
+      }
+    },
+    "9": {
+      "OSC_reference_eta": "-1.3905964067912959785",
+      "N=100000": {
+        "valeur": "np.float64(-1.4028015489961874)",
+        "ecart": "np.float64(0.01220514220489144)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.4485084310852159)",
+        "ecart": "np.float64(0.05791202429391995)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.4269400266980483)",
+        "ecart": "np.float64(0.03634361990675239)"
+      }
+    },
+    "10": {
+      "OSC_reference_eta": "-1.3238036836962940606",
+      "N=100000": {
+        "valeur": "np.float64(-1.3034676502741789)",
+        "ecart": "np.float64(-0.020336033422115207)"
+      },
+      "N=1000000": {
+        "valeur": "np.float64(-1.363012459717197)",
+        "ecart": "np.float64(0.039208776020903)"
+      },
+      "N=10000000": {
+        "valeur": "np.float64(-1.2764317160161696)",
+        "ecart": "np.float64(-0.04737196768012453)"
+      }
+    }
+  },
+  "wall_clock_seconds": 17.20781922340393
+}

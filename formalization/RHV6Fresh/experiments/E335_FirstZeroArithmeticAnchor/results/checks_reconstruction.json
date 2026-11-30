@@ -1,0 +1,127 @@
+[
+ {
+  "id": "A0",
+  "status": "PASS",
+  "detail": "moteur de Taylor contre somme directe (X=1e5) : erreur relative 5.81e-14"
+ },
+ {
+  "id": "A1",
+  "status": "PASS",
+  "detail": "X=1e8 : premier mode T1=14.1347251417, residu relatif local 1.80e-07"
+ },
+ {
+  "id": "A2",
+  "status": "PASS",
+  "detail": "etendue de T1 sur 10 variantes (fenetres, X) : max|dT|=2.13e-07"
+ },
+ {
+  "id": "A3",
+  "status": "PASS",
+  "detail": "m1=1.000000001, psi1=-2.63e-12"
+ },
+ {
+  "id": "A4",
+  "status": "PASS",
+  "detail": "beta(i-a)=0.4999999999, beta(i-b)=0.5000000000"
+ },
+ {
+  "id": "A5",
+  "status": "PASS",
+  "detail": "beta(ii-a) brut = 0.4999999989 (erreur type 2.6e-09)"
+ },
+ {
+  "id": "A6",
+  "status": "PASS",
+  "detail": "beta(ii-b) D_n seules = 0.49995612 (erreur type 1.7e-05)"
+ },
+ {
+  "id": "X1",
+  "status": "PASS",
+  "detail": "trois premieres composantes : T1=14.134725142 (res 1.8e-07), T2=21.022039626 (res 4.1e-07), T3=25.010857592 (res 4.2e-07)"
+ },
+ {
+  "id": "X2",
+  "status": "PASS",
+  "detail": "normalise (i-a) contre brut (ii-a) : j=1: 0.500000000 / 0.500000, j=2: 0.500000000 / 0.500000, j=3: 0.500000000 / 0.500000"
+ },
+ {
+  "id": "X4",
+  "status": "PASS",
+  "detail": "regime initial mesure : d(i-a) = ['-7.6e-11', '4.7e-10', '3.7e-10'], d(ii-a) = ['-1.1e-09', '4.6e-08', '-1.3e-07']"
+ },
+ {
+  "id": "X5",
+  "status": "PASS",
+  "detail": "arrivee suivante (4e composante) : T4=30.424876127, d(i-a)=1.4e-08, d(ii-a)=1.0e-05"
+ },
+ {
+  "id": "D1",
+  "status": "PASS",
+  "detail": "T = pi/log(C_(k+1)/C_k) restitue T1 (identite) : 1.1e-14"
+ },
+ {
+  "id": "D2",
+  "status": "PASS",
+  "detail": "beta par les contacts = T cot theta (identite) : 1.8e-13"
+ },
+ {
+  "id": "D3",
+  "status": "PASS",
+  "detail": "beta(iii) par la phase brute : X=1e+06: 0.49999228, X=1e+07: 0.49999376"
+ },
+ {
+  "id": "X3",
+  "status": "PASS",
+  "detail": "|d_j| j=1..3 : (i-a) 7.6e-11, 4.7e-10, 3.7e-10 ; (ii-a) 1.1e-09, 4.6e-08, 1.3e-07 ; (iii, X=1e7) 6.2e-06, 1.2e-05, 3.2e-06"
+ },
+ {
+  "id": "A7",
+  "status": "PASS",
+  "detail": "|beta1 - 1/2| : i-a 7.6e-11, i-b 3.7e-13, ii-a 1.1e-09, iii 6.2e-06 (mesure finie)"
+ },
+ {
+  "id": "B1",
+  "status": "PASS",
+  "detail": "source 5 (signal complet) : horizon 300"
+ },
+ {
+  "id": "B2",
+  "status": "FAIL",
+  "detail": "source 1 (premiers seuls) : horizon 1000000, biais T a 1e8 = 3.25e-02, beta = 0.484665"
+ },
+ {
+  "id": "B3",
+  "status": "PASS",
+  "detail": "source 3 (D_n) : horizon 30000, ecart T a 1e8 = -1.25e-03, beta = 0.498448"
+ },
+ {
+  "id": "B4",
+  "status": "PASS",
+  "detail": "sources 4a/4b (grammaire, rangs) : aucune composante significative pres de T(5) (detections : []) ; hauteur/RMS au maximum le plus proche a 1e8 : 4a 0.00, 4b 0.59"
+ },
+ {
+  "id": "B5",
+  "status": "PASS",
+  "detail": "source 2 (sans fond) : ecart T a 1e8 = 7.75e-09, beta = 0.500000"
+ },
+ {
+  "id": "C1",
+  "status": "PASS",
+  "detail": "Delta F par quadrature et par difference de F : 1.5e-13"
+ },
+ {
+  "id": "C2",
+  "status": "PASS",
+  "detail": "d_1n par Ei(rho log x) et par integrale directe : 5.7e-16"
+ },
+ {
+  "id": "X7",
+  "status": "FAIL",
+  "detail": "30 premiers ecarts : |d d_1n/d beta| < |R_n,K=13| sur 7% des ecarts (mediane |R|/|sensibilite| = 0.17)"
+ },
+ {
+  "id": "X6",
+  "status": "FAIL",
+  "detail": "beta1 brut par classe de transition : 0->0:0.6046, 0->2:0.6850, 0->4:0.4982, 2->0:0.6186, 2->4:0.4740, 4->0:0.5506, 4->2:0.6406 (global D_n : 0.499956)"
+ }
+]

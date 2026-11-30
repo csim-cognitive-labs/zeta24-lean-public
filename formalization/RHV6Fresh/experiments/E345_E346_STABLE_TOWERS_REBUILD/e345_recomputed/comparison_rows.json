@@ -1,0 +1,202 @@
+[
+ {
+  "experiment": "E345",
+  "key": "corrections.rms_D",
+  "old": 0.506018103538768,
+  "new": 0.506018103538768,
+  "diff": 0.0,
+  "justification": "contributions exactes seules ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "signs.sign_from_phase_ok",
+  "old": 623,
+  "new": 623,
+  "diff": 0.0,
+  "justification": "lecture de phase de la densit\u00e9 exacte (objet C) ; inchang\u00e9 ; la Tour Q a une autre phase"
+ },
+ {
+  "experiment": "E345",
+  "key": "signs.n_distinct_signatures",
+  "old": 31,
+  "new": 31,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "signs.n_transitions",
+  "old": 73,
+  "new": 73,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "signs.assoc_pmin",
+  "old": 0.07033435620799139,
+  "new": 0.07033435620799139,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9 ; port\u00e9e limit\u00e9e au \u03c7\u00b2"
+ },
+ {
+  "experiment": "E345",
+  "key": "amplitudes.first_zero_dominant_gaps",
+  "old": 32,
+  "new": 32,
+  "diff": 0.0,
+  "justification": "|d_1j| \u2265 |d_ij| : contributions exactes (enveloppe 2x^\u03b2/(|\u03c1| log x), d\u00e9croissante en |\u03c1|)"
+ },
+ {
+  "experiment": "E345",
+  "key": "collective.rms_partial[0]",
+  "old": 0.4824197655982858,
+  "new": 0.4824197655982858,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "collective.rms_partial[1]",
+  "old": 0.47389748493557626,
+  "new": 0.47389748493557626,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "collective.rms_partial[2]",
+  "old": 0.4587629675427033,
+  "new": 0.4587629675427033,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "collective.rms_partial[3]",
+  "old": 0.4551344561683074,
+  "new": 0.4551344561683074,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "collective.rms_partial[4]",
+  "old": 0.4456812776634049,
+  "new": 0.4456812776634049,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "triplets.Z1Z2Z3.sum3_sign_eq_D",
+  "old": 80,
+  "new": 80,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "triplets.Z2Z3Z4.sum3_sign_eq_D",
+  "old": 75,
+  "new": 75,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "triplets.Z3Z4Z5.sum3_sign_eq_D",
+  "old": 75,
+  "new": 75,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "contacts.sign_change_at_Ck",
+  "old": 139,
+  "new": 139,
+  "diff": 0.0,
+  "justification": "contacts ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "contacts.sign_change_at_Zk",
+  "old": 142,
+  "new": 142,
+  "diff": 0.0,
+  "justification": "contacts ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.5",
+  "old": 0.4456812776634049,
+  "new": 0.4456812776634049,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.10",
+  "old": 0.41011558634401907,
+  "new": 0.41011558634401907,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.50",
+  "old": 0.27075431208447187,
+  "new": 0.27075431208447187,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.300",
+  "old": 0.10495766588524699,
+  "new": 0.10495766588524699,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.1000",
+  "old": 0.03750183699723137,
+  "new": 0.03750183699723137,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "complement_rms.5000",
+  "old": 0.011115531818547072,
+  "new": 0.011115531818547072,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "inverse.n_frequencies_recovered",
+  "old": 5,
+  "new": 5,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E345",
+  "key": "inverse.max_abs_beta_minus_half",
+  "old": 0.04489316264577059,
+  "new": 0.04489316264577059,
+  "diff": 0.0,
+  "justification": "contributions exactes ; \u03b2 lu s\u00e9par\u00e9ment"
+ },
+ {
+  "experiment": "E345",
+  "key": "scenarios.ON-OFF-ON.rms_defect",
+  "old": 0.1470738876318575,
+  "new": 0.1470738876318575,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9 ; statut reclass\u00e9 en contr\u00f4le de non-correction"
+ }
+]

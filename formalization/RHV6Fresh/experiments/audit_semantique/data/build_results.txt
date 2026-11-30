@@ -1,0 +1,7 @@
+rhv3_lean exit=0 secs=25
+rhv2_fresh exit=0 secs=5
+rhv4_lean exit=0 secs=4
+RHV5Fresh exit=0 secs=455
+RHV6Fresh exit=0 secs=6
+rh_gap_criterion exit=0 secs=42
+DONE

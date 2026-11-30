@@ -1,0 +1,216 @@
+{
+  "E1_finite_algebra": {
+    "t11": {
+      "rank": 1,
+      "op_norm": 0.9999999999999999,
+      "partial_isometry (t t* t == t)": true
+    },
+    "t15": {
+      "rank": 1,
+      "op_norm": 0.9999999999999999,
+      "partial_isometry (t t* t == t)": true
+    },
+    "t51": {
+      "rank": 1,
+      "op_norm": 0.9999999999999999,
+      "partial_isometry (t t* t == t)": true
+    },
+    "t55": {
+      "rank": 1,
+      "op_norm": 0.9999999999999999,
+      "partial_isometry (t t* t == t)": true
+    }
+  },
+  "E2_collapse_summary": {
+    "H2_TTsT_eq_T": {
+      "admissible_moduli": [
+        0.9999999,
+        1.0,
+        1.0000001
+      ],
+      "depends_on_phase": false,
+      "PHASE_SAFE": true
+    },
+    "H3_norm_le_1": {
+      "admissible_moduli": [
+        0.25,
+        0.5,
+        0.8,
+        0.9999999,
+        1.0,
+        1.0000001
+      ],
+      "depends_on_phase": false,
+      "PHASE_SAFE": true
+    },
+    "H8_TsT_eq_tausTau": {
+      "admissible_moduli": [
+        0.9999999,
+        1.0,
+        1.0000001
+      ],
+      "depends_on_phase": false,
+      "PHASE_SAFE": true
+    },
+    "H12_norm_le_1p5": {
+      "admissible_moduli": [
+        0.25,
+        0.5,
+        0.8,
+        0.9999999,
+        1.0,
+        1.0000001,
+        1.25
+      ],
+      "depends_on_phase": false,
+      "PHASE_SAFE": true
+    },
+    "H13_specrad_le_1": {
+      "admissible_moduli": [
+        0.25,
+        0.5,
+        0.8,
+        0.9999999,
+        1.0,
+        1.0000001,
+        1.25,
+        2.0,
+        4.0
+      ],
+      "depends_on_phase": false,
+      "PHASE_SAFE": true
+    }
+  },
+  "E3_hermitian": {
+    "naive_TsHT_eq_H_has_solution_for_any_z": false,
+    "naive_form_is_VACUOUS_in_rank_one": true,
+    "restricted_form_per_transition": {
+      "t11": {
+        "src": "1",
+        "tgt": "1",
+        "is_loop": true,
+        "constraint": "|z|^2 * h_1 = h_1",
+        "forces_|z|=1_alone": true
+      },
+      "t15": {
+        "src": "1",
+        "tgt": "5",
+        "is_loop": false,
+        "constraint": "|z|^2 * h_5 = h_1",
+        "forces_|z|=1_alone": false
+      },
+      "t51": {
+        "src": "5",
+        "tgt": "1",
+        "is_loop": false,
+        "constraint": "|z|^2 * h_1 = h_5",
+        "forces_|z|=1_alone": false
+      },
+      "t55": {
+        "src": "5",
+        "tgt": "5",
+        "is_loop": true,
+        "constraint": "|z|^2 * h_5 = h_5",
+        "forces_|z|=1_alone": true
+      }
+    },
+    "verdict": "H4 restreinte == |z| est un cobord de l'etat (H5) ; une seule BOUCLE (src == tgt) donne |z| = 1. H4 == H5 == H13 en rang 1."
+  },
+  "E4_loops_on_real_primes": {
+    "n_primes": 598,
+    "prime_range": [
+      5,
+      4409
+    ],
+    "n_loop_blocks_found": 11109,
+    "first_10_loops": [
+      {
+        "M": 0,
+        "N": 2,
+        "p_M": 5,
+        "p_N": 11,
+        "state": "5",
+        "ratio": 2.2
+      },
+      {
+        "M": 0,
+        "N": 4,
+        "p_M": 5,
+        "p_N": 17,
+        "state": "5",
+        "ratio": 3.4
+      },
+      {
+        "M": 0,
+        "N": 6,
+        "p_M": 5,
+        "p_N": 23,
+        "state": "5",
+        "ratio": 4.6
+      },
+      {
+        "M": 0,
+        "N": 7,
+        "p_M": 5,
+        "p_N": 29,
+        "state": "5",
+        "ratio": 5.8
+      },
+      {
+        "M": 0,
+        "N": 10,
+        "p_M": 5,
+        "p_N": 41,
+        "state": "5",
+        "ratio": 8.2
+      },
+      {
+        "M": 0,
+        "N": 12,
+        "p_M": 5,
+        "p_N": 47,
+        "state": "5",
+        "ratio": 9.4
+      },
+      {
+        "M": 0,
+        "N": 13,
+        "p_M": 5,
+        "p_N": 53,
+        "state": "5",
+        "ratio": 10.6
+      },
+      {
+        "M": 0,
+        "N": 14,
+        "p_M": 5,
+        "p_N": 59,
+        "state": "5",
+        "ratio": 11.8
+      },
+      {
+        "M": 0,
+        "N": 17,
+        "p_M": 5,
+        "p_N": 71,
+        "state": "5",
+        "ratio": 14.2
+      },
+      {
+        "M": 0,
+        "N": 20,
+        "p_M": 5,
+        "p_N": 83,
+        "state": "5",
+        "ratio": 16.6
+      }
+    ],
+    "distinct_ratios_in_state_1": 5400
+  },
+  "E5_d_faithfulness": {
+    "ratio_used": 6.384615,
+    "map_d_to_radius_is_injective": true,
+    "radius_eq_1_iff_d_eq_0": true,
+    "note": "twistedTowerCharacter n rho = sigma n * (p n)^(-(rho - 1/2)) est une forme close elementaire : elle ne contient AUCUNE occurrence de zeta. Sa norme est p_n^(-d), fonction bijective de d. Toute propriete de cette famille a donc une valeur de verite calculable depuis d seul."
+  }
+}

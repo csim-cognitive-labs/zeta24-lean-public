@@ -1,0 +1,2 @@
+'RHV6Fresh.canonical_gap_class_of_primes' depends on axioms: [propext, Quot.sound]
+'RHV6Fresh.canonical_nonzero_transition_alternation' depends on axioms: [propext, Quot.sound]

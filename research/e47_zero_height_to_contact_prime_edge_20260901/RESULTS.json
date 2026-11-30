@@ -1,0 +1,27 @@
+{
+  "experiment": "E47 zero-height passage to contact-read canonical prime-edge audit",
+  "date": "2026-09-01",
+  "source": "research/e45_corrected_tower_three_prime_gap_audit_20260901/RESULTS.json",
+  "passages": [
+    {"zero_passage":[1,2],"zero_height_gap":"6.8873144970368612022","pivot_passage":[3,5],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[2,3],"zero_height_gap":"3.9888179413741337706","pivot_passage":[5,7],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[3,4],"zero_height_gap":"5.4140185457138244471","pivot_passage":[7,11],"pivot_prime_gap":4,"contact_first_prime_gap":4,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[4,5],"zero_height_gap":"2.5101854618796764804","pivot_passage":[11,13],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[5,6],"zero_height_gap":"4.6511165710864815666","pivot_passage":[13,17],"pivot_prime_gap":4,"contact_first_prime_gap":4,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[6,7],"zero_height_gap":"3.3325408533218239302","pivot_passage":[17,19],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[7,8],"zero_height_gap":"2.4083542687675043321","pivot_passage":[19,23],"pivot_prime_gap":4,"contact_first_prime_gap":4,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[8,9],"zero_height_gap":"4.6780776002521602084","pivot_passage":[23,29],"pivot_prime_gap":6,"contact_first_prime_gap":6,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[9,10],"zero_height_gap":"1.768681596505142454","pivot_passage":[29,31],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[10,11],"zero_height_gap":"3.1964890000421584622","pivot_passage":[31,37],"pivot_prime_gap":6,"contact_first_prime_gap":6,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[11,12],"zero_height_gap":"3.4759262193489341602","pivot_passage":[37,41],"pivot_prime_gap":4,"contact_first_prime_gap":4,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[12,13],"zero_height_gap":"2.9007963055389582753","pivot_passage":[41,43],"pivot_prime_gap":2,"contact_first_prime_gap":2,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[13,14],"zero_height_gap":"1.4847345220074567646","pivot_passage":[43,47],"pivot_prime_gap":4,"contact_first_prime_gap":4,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false},
+    {"zero_passage":[14,15],"zero_height_gap":"4.2807655234717968166","pivot_passage":[47,53],"pivot_prime_gap":6,"contact_first_prime_gap":6,"contact_gap_equals_pivot_gap":true,"raw_zero_height_gap_equals_prime_gap":false}
+  ],
+  "summary": {
+    "zero_passage_count": 14,
+    "contact_gap_equals_consecutive_pivot_gap_count": 14,
+    "raw_numeric_zero_gap_equals_prime_gap_count": 0,
+    "experimental_conclusion": "All 14 adjacent zero passages align, through the true-contact readout, with the consecutive canonical pivot edge. This is an adjacency/index weld on the sample; it is not raw numerical equality of zero-height and prime gaps."
+  }
+}

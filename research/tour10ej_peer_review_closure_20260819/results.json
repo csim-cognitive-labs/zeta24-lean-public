@@ -1,0 +1,157 @@
+{
+  "A_N": -135828,
+  "C_N": 567914,
+  "N": 1000000,
+  "abs_A_N_over_sqrt_N": 135.828,
+  "abs_A_N_over_sqrt_N_loglog_N": 83.8222188131118,
+  "change_frequency": 0.567914,
+  "definitions": {
+    "A(N)": "sum_{n<N} state(p[n+2])*state(p[n+3])",
+    "C(N)": "count_{n<N}(state(p[n+2]) != state(p[n+3]))",
+    "exact_identity": "A(N) = N - 2*C(N)",
+    "state": "+1 for p mod 6 = 1; -1 for p mod 6 = 5"
+  },
+  "dependencies": [
+    "Python standard library"
+  ],
+  "deterministic": true,
+  "disjoint_windows": [
+    {
+      "A_block": -37096,
+      "C_block": 143548,
+      "abs_A_block_over_sqrt_length": 74.192,
+      "change_frequency": 0.574192,
+      "length": 250000,
+      "loglog_slope_abs_block_prefix": 0.9153981892930583,
+      "range": [0, 250000],
+      "transition_counts": {
+        "tau11": 53170,
+        "tau15": 71774,
+        "tau51": 71774,
+        "tau55": 53282
+      }
+    },
+    {
+      "A_block": -33342,
+      "C_block": 141671,
+      "abs_A_block_over_sqrt_length": 66.684,
+      "change_frequency": 0.566684,
+      "length": 250000,
+      "loglog_slope_abs_block_prefix": 0.968010893003933,
+      "range": [250000, 500000],
+      "transition_counts": {
+        "tau11": 54079,
+        "tau15": 70835,
+        "tau51": 70836,
+        "tau55": 54250
+      }
+    },
+    {
+      "A_block": -33438,
+      "C_block": 141719,
+      "abs_A_block_over_sqrt_length": 66.876,
+      "change_frequency": 0.566876,
+      "length": 250000,
+      "loglog_slope_abs_block_prefix": 0.9708896006069704,
+      "range": [500000, 750000],
+      "transition_counts": {
+        "tau11": 54155,
+        "tau15": 70860,
+        "tau51": 70859,
+        "tau55": 54126
+      }
+    },
+    {
+      "A_block": -31952,
+      "C_block": 140976,
+      "abs_A_block_over_sqrt_length": 63.904,
+      "change_frequency": 0.563904,
+      "length": 250000,
+      "loglog_slope_abs_block_prefix": 1.011542624334065,
+      "range": [750000, 1000000],
+      "transition_counts": {
+        "tau11": 54469,
+        "tau15": 70488,
+        "tau51": 70488,
+        "tau55": 54555
+      }
+    }
+  ],
+  "identity_check": true,
+  "interpretation_guard": "finite diagnostics only; not a proof premise or asymptotic law",
+  "last_prime_used": 15485927,
+  "max_abs_A_prefix": 135830,
+  "prefix_checkpoints": [
+    {
+      "A": -19866,
+      "C": 72433,
+      "N": 125000,
+      "abs_A_over_sqrt_N": 56.18953326020781,
+      "abs_A_over_sqrt_N_loglog_N": 35.80573442497445,
+      "change_frequency": 0.579464
+    },
+    {
+      "A": -37096,
+      "C": 143548,
+      "N": 250000,
+      "abs_A_over_sqrt_N": 74.192,
+      "abs_A_over_sqrt_N_loglog_N": 46.73610474617823,
+      "change_frequency": 0.574192
+    },
+    {
+      "A": -54108,
+      "C": 214554,
+      "N": 375000,
+      "abs_A_over_sqrt_N": 88.35799400167481,
+      "abs_A_over_sqrt_N_loglog_N": 55.308600032174034,
+      "change_frequency": 0.572144
+    },
+    {
+      "A": -70438,
+      "C": 285219,
+      "N": 500000,
+      "abs_A_over_sqrt_N": 99.61437490643607,
+      "abs_A_over_sqrt_N_loglog_N": 62.085606153064155,
+      "change_frequency": 0.570438
+    },
+    {
+      "A": -87104,
+      "C": 356052,
+      "N": 625000,
+      "abs_A_over_sqrt_N": 110.1788133245226,
+      "abs_A_over_sqrt_N_loglog_N": 68.4461962961733,
+      "change_frequency": 0.5696832
+    },
+    {
+      "A": -103876,
+      "C": 426938,
+      "N": 750000,
+      "abs_A_over_sqrt_N": 119.94567312468314,
+      "abs_A_over_sqrt_N_loglog_N": 74.3193070406812,
+      "change_frequency": 0.5692506666666667
+    },
+    {
+      "A": -119554,
+      "C": 497277,
+      "N": 875000,
+      "abs_A_over_sqrt_N": 127.80860206239194,
+      "abs_A_over_sqrt_N_loglog_N": 79.01956042349319,
+      "change_frequency": 0.5683165714285714
+    },
+    {
+      "A": -135828,
+      "C": 567914,
+      "N": 1000000,
+      "abs_A_over_sqrt_N": 135.828,
+      "abs_A_over_sqrt_N_loglog_N": 83.8222188131118,
+      "change_frequency": 0.567914
+    }
+  ],
+  "seed": null,
+  "transition_counts": {
+    "tau11": 215873,
+    "tau15": 283957,
+    "tau51": 283957,
+    "tau55": 216213
+  }
+}

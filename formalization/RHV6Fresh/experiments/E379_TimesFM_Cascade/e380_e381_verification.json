@@ -1,0 +1,10 @@
+{
+ "E380_identity_A_eq_chi3_minus_B_maxdev": 1,
+ "E380_B_maxabs": 1,
+ "E380_A_max": 0,
+ "E380_A_all_nonpositive": true,
+ "E381_hp_vs_float_mismatch": 0,
+ "E381_sample_rate_hp": 0.20825,
+ "E381_json_last_window_rate": 0.19388,
+ "PASS": true
+}

@@ -1,0 +1,39 @@
+{
+  "protocol": "SYMBOLIC_ONLY_NO_SYNTHETIC_ZERO_EVIDENCE",
+  "execution": "REPLAYED_SYMBOLICALLY_2026-08-27",
+  "carrier": {
+    "T_squared": "I",
+    "determinant": "-1",
+    "trace": "0",
+    "offdiag_product": "1",
+    "mirror_covariance": "S*T_d*S=T_-d",
+    "classification": "GENERIC_IDENTITY_FOR_ALL_RADIAL_DEFECTS"
+  },
+  "discriminants": {
+    "commutator": "diag(u-u^-1,u^-1-u)",
+    "oriented_entry_gap": "u-u^-1",
+    "frobenius_excess_over_2": "(u-u^-1)^2",
+    "central_condition_under_u_positive": "u=1",
+    "classification": "TARGET_READOUT_REQUIRES_INDEPENDENT_PRODUCER"
+  },
+  "e44": {
+    "mirror_defect_sum": "m*pi*(2*beta-1)^2/(beta*(1-beta))",
+    "zero_at_positive_stage_inside_strip": "beta=1/2",
+    "classification": "TARGET_READOUT_REQUIRES_INDEPENDENT_PRODUCER"
+  },
+  "eliminated_side_b_families": [
+    "operator involution",
+    "determinant",
+    "trace",
+    "off-diagonal product",
+    "mirror covariance",
+    "aggregate-only signature"
+  ],
+  "surviving_information_requirement": [
+    "member-sensitive prime/assembly information",
+    "must not factor only through CompleteGrammarBlock",
+    "must not factor only through aggregate budget signature",
+    "must be proved before R12/common-contact/defect-zero readouts"
+  ],
+  "rh_proved": false
+}

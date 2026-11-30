@@ -1,0 +1,79 @@
+{
+  "campaign": "E035 / Tour 10BH — height-axis ↔ prime-grammar bridge audit",
+  "inputs": {
+    "prime_generation": "independent Eratosthenes sieve",
+    "prime_xmax": 20000000,
+    "prime_count": 1270607,
+    "zero_generation": "mpmath.zetazero(k), k=1..100, mp.dps=40",
+    "zero_count": 100,
+    "zero_strictly_increasing": true,
+    "seed_family": [20260812, 2026081203, 2026081204, 2026081206]
+  },
+  "E0": {
+    "status": "PASS_AS_NUMERICAL_BRIDGE",
+    "unique_blind_matches_first20": 16,
+    "half_resolution": 0.4133183750629343,
+    "true_over_random_decoy_ratio_median": 4.5687647809669905,
+    "ratio_q05": 3.2826092324011444,
+    "random_decoy_trials": 500,
+    "decoy_trials_ratio_le_1_fraction": 0.0
+  },
+  "E1": {
+    "status": "PASS_EXACT_ALGEBRA_NUMERIC_CONTROL",
+    "mixed_difference_max_abs_error_5000": 7.845491902078346e-13,
+    "telescoping_double_sum_abs_error": 0.0
+  },
+  "E2": {
+    "status": "REFUTED_FOR_FIXED_CLASS_DIRECTION_ONLY",
+    "old_ratio_metric_median_error": 4.1160406971267784,
+    "old_ratio_metric_p90_error": 16.4341640895431,
+    "direct_event_pairwise_coherence_by_window": [
+      {"window": 1, "median": 0.5837332310304533, "p10": 0.2821527907449912},
+      {"window": 2, "median": 0.6978075920797979, "p10": 0.3503015576759513},
+      {"window": 3, "median": 0.6380623158463461, "p10": 0.2659281677035026}
+    ]
+  },
+  "E3": {
+    "status": "UNSUPPORTED_NOT_REFUTED",
+    "ratio_signature_real_dispersion_median": 1.8588235332578886,
+    "ratio_signature_null_median": 2.287092401681216,
+    "direct_event_real_median_coherence": 0.5818301308039847,
+    "direct_event_null_median_coherence": 0.5221361024665457,
+    "direct_event_null_q95": 0.6079947025722385,
+    "direct_event_empirical_p_null_ge_real": 0.14,
+    "null_trials": 100
+  },
+  "E4": {
+    "status": "NO_ORDER_GRAMMAR_EVIDENCE_IN_TESTED_SIGNATURE",
+    "permutation_percentile": 0.483,
+    "real_z_vs_weak_perturb": 0.038855680136831966,
+    "real_percentile_vs_iid_same_span": 0.0,
+    "collision_insertion_impact_range": [0.8426694357600866, 12.396320390921957]
+  },
+  "E5": {
+    "status": "HEIGHT_PHASE_LOCAL_KERNEL_DEGENERATE_BUT_AMPLITUDE_CHANNEL_SEPARATES",
+    "local_real_min_distance_to_collision": 7.410161577775424e-06,
+    "local_real_median_distance_to_collision": 2.134700575186923e-05,
+    "collision_exact_modes": {"T": 3, "B": 0, "O": 0},
+    "off_vs_critical_double": [
+      {"beta": 0.55, "median_rel": 0.21883380868766994, "at_xmax": 0.37410872014547847, "max": 0.37410872014547847},
+      {"beta": 0.6, "median_rel": 0.9710671807870526, "at_xmax": 1.7762690487455306, "max": 1.7762690487455306},
+      {"beta": 0.75, "median_rel": 11.914158893497833, "at_xmax": 32.352059006019296, "max": 32.352059006019296},
+      {"beta": 0.9, "median_rel": 89.60362998976781, "at_xmax": 413.3052659864698, "max": 413.3052659864698}
+    ]
+  },
+  "E6": {
+    "status": "GATE_NOT_PASSED_FOR_GRAMMAR_FORMALIZATION",
+    "carrier_identities_ready": [
+      "u=log x",
+      "phase exp(i gamma u)",
+      "DeltaGamma",
+      "DeltaLogPrime",
+      "Omega=DeltaGamma*DeltaLogPrime",
+      "mixed finite-difference identity",
+      "two-axis telescoping",
+      "DeltaGamma=0 => exp(i Omega)=1"
+    ],
+    "reason": "E2 fixed same-grammar candidate refuted; E3 compatible candidate not statistically supported."
+  }
+}

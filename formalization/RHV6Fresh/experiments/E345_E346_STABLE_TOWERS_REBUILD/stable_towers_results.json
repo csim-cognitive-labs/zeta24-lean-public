@@ -1,0 +1,152 @@
+{
+ "zeros": [
+  {
+   "rank": 1,
+   "T": 14.134725142,
+   "beta": 0.5,
+   "A": 0.14140705546097357,
+   "phi_H": 1.6061554582656994,
+   "phi_Q": -1.5354371953240937,
+   "pitch": 0.22226061151021942
+  },
+  {
+   "rank": 2,
+   "T": 21.022039639,
+   "beta": 0.5,
+   "A": 0.09511134832115149,
+   "phi_H": 1.5945764050529674,
+   "phi_Q": -1.5470162485368257,
+   "pitch": 0.14944280895377648
+  },
+  {
+   "rank": 3,
+   "T": 25.01085758,
+   "beta": 0.5,
+   "A": 0.07994929644344592,
+   "phi_H": 1.5907849819448172,
+   "phi_Q": -1.550807671644976,
+   "pitch": 0.12560915368619652
+  },
+  {
+   "rank": 4,
+   "T": 30.424876126,
+   "beta": 0.5,
+   "A": 0.06572680765118315,
+   "phi_H": 1.5872287682264006,
+   "phi_Q": -1.5543638853633925,
+   "pitch": 0.10325736875901695
+  },
+  {
+   "rank": 5,
+   "T": 32.935061588,
+   "beta": 0.5,
+   "A": 0.060718561582135934,
+   "phi_H": 1.5859765502034255,
+   "phi_Q": -1.5556161033863676,
+   "pitch": 0.09538748379734145
+  }
+ ],
+ "dilation": {
+  "Z1": {
+   "first_period_x": 1.3578925737296759,
+   "last_period_x": 180.54572810571847,
+   "ratio": 132.9602441302259,
+   "period_u_min": 0.44440547464624913,
+   "period_u_max": 0.4445528728136283,
+   "period_u_theory": 0.44452122302043884,
+   "ratio_x_theory": 132.90564049251947
+  },
+  "Z2": {
+   "first_period_x": 0.734259333076106,
+   "last_period_x": 159.42335852281934,
+   "ratio": 217.12132395366515,
+   "period_u_min": 0.29877608527626753,
+   "period_u_max": 0.2989234834436463,
+   "period_u_theory": 0.29888561790755297,
+   "ratio_x_theory": 216.9974736157036
+  },
+  "Z3": {
+   "first_period_x": 0.6061756506218301,
+   "last_period_x": 152.4401816552661,
+   "ratio": 251.47856318360718,
+   "period_u_min": 0.2511664772130042,
+   "period_u_max": 0.2513138753803834,
+   "period_u_theory": 0.25121830737239303,
+   "ratio_x_theory": 251.31177149644563
+  }
+ },
+ "log": [
+  {
+   "test": "controls_Z1",
+   "status": "PASS",
+   "detail": "|Q|\u22121 max 2.2e-16 ; |d arg Q/du \u2212 T| max 9.6e-11 ; |\u0394log C_k \u2212 \u03c0/T| max 2.4e-15 ; |x^\u03c1/\u03c1 \u2212 env\u00b7Q| 1.9e-15 ; |\u22122Re(x^\u03c1/\u03c1)/\u221ax \u2212 e^((\u03b2\u22121/2)u)H| 6.1e-16 ; |S' \u2212 densit\u00e9| 2.6e-08 ; |Im Q(C_k)| 2.0e-14",
+   "depends": "mode"
+  },
+  {
+   "test": "controls_Z2",
+   "status": "PASS",
+   "detail": "|Q|\u22121 max 2.2e-16 ; |d arg Q/du \u2212 T| max 1.2e-10 ; |\u0394log C_k \u2212 \u03c0/T| max 8.9e-16 ; |x^\u03c1/\u03c1 \u2212 env\u00b7Q| 1.2e-14 ; |\u22122Re(x^\u03c1/\u03c1)/\u221ax \u2212 e^((\u03b2\u22121/2)u)H| 8.1e-16 ; |S' \u2212 densit\u00e9| 6.1e-08 ; |Im Q(C_k)| 2.8e-14",
+   "depends": "mode"
+  },
+  {
+   "test": "controls_Z3",
+   "status": "PASS",
+   "detail": "|Q|\u22121 max 2.2e-16 ; |d arg Q/du \u2212 T| max 1.2e-10 ; |\u0394log C_k \u2212 \u03c0/T| max 1.3e-15 ; |x^\u03c1/\u03c1 \u2212 env\u00b7Q| 1.1e-15 ; |\u22122Re(x^\u03c1/\u03c1)/\u221ax \u2212 e^((\u03b2\u22121/2)u)H| 7.9e-16 ; |S' \u2212 densit\u00e9| 8.4e-08 ; |Im Q(C_k)| 2.0e-14",
+   "depends": "mode"
+  },
+  {
+   "test": "controls_Z4",
+   "status": "PASS",
+   "detail": "|Q|\u22121 max 2.2e-16 ; |d arg Q/du \u2212 T| max 2.3e-10 ; |\u0394log C_k \u2212 \u03c0/T| max 1.2e-15 ; |x^\u03c1/\u03c1 \u2212 env\u00b7Q| 5.4e-15 ; |\u22122Re(x^\u03c1/\u03c1)/\u221ax \u2212 e^((\u03b2\u22121/2)u)H| 6.2e-16 ; |S' \u2212 densit\u00e9| 1.2e-07 ; |Im Q(C_k)| 2.3e-14",
+   "depends": "mode"
+  },
+  {
+   "test": "controls_Z5",
+   "status": "PASS",
+   "detail": "|Q|\u22121 max 2.2e-16 ; |d arg Q/du \u2212 T| max 1.8e-10 ; |\u0394log C_k \u2212 \u03c0/T| max 9.3e-16 ; |x^\u03c1/\u03c1 \u2212 env\u00b7Q| 2.5e-15 ; |\u22122Re(x^\u03c1/\u03c1)/\u221ax \u2212 e^((\u03b2\u22121/2)u)H| 8.4e-16 ; |S' \u2212 densit\u00e9| 1.5e-07 ; |Im Q(C_k)| 2.0e-14",
+   "depends": "mode"
+  },
+  {
+   "test": "intrinsic_invariance_Z1",
+   "status": "PASS",
+   "detail": "T lu localement : [14.134725142, 14.134725142] ; \u03b2 lu sur l'enveloppe du terme exact : [0.500000000, 0.500000000] ; A = 0.141407 = 2/|\u03c1| = 0.141407",
+   "depends": "mode"
+  },
+  {
+   "test": "intrinsic_invariance_Z2",
+   "status": "PASS",
+   "detail": "T lu localement : [21.022039639, 21.022039639] ; \u03b2 lu sur l'enveloppe du terme exact : [0.500000000, 0.500000000] ; A = 0.095111 = 2/|\u03c1| = 0.095111",
+   "depends": "mode"
+  },
+  {
+   "test": "intrinsic_invariance_Z3",
+   "status": "PASS",
+   "detail": "T lu localement : [25.010857580, 25.010857580] ; \u03b2 lu sur l'enveloppe du terme exact : [0.500000000, 0.500000000] ; A = 0.079949 = 2/|\u03c1| = 0.079949",
+   "depends": "mode"
+  },
+  {
+   "test": "intrinsic_invariance_Z4",
+   "status": "PASS",
+   "detail": "T lu localement : [30.424876126, 30.424876126] ; \u03b2 lu sur l'enveloppe du terme exact : [0.500000000, 0.500000000] ; A = 0.065727 = 2/|\u03c1| = 0.065727",
+   "depends": "mode"
+  },
+  {
+   "test": "intrinsic_invariance_Z5",
+   "status": "PASS",
+   "detail": "T lu localement : [32.935061588, 32.935061588] ; \u03b2 lu sur l'enveloppe du terme exact : [0.500000000, 0.500000000] ; A = 0.060719 = 2/|\u03c1| = 0.060719",
+   "depends": "mode"
+  },
+  {
+   "test": "figure0_dilation_is_coordinate_effect",
+   "status": "PASS",
+   "detail": "p\u00e9riode en u constante = 2\u03c0/T (Z1: [0.44441, 0.44455] vs 0.44452; Z2: [0.29878, 0.29892] vs 0.29889; Z3: [0.25117, 0.25131] vs 0.25122) ; p\u00e9riode en x multipli\u00e9e par 133, 217, 251 entre 2 et 727 (= rapport des abscisses, 133, 217, 251)",
+   "depends": "graphic"
+  },
+  {
+   "test": "modes_do_not_reconstruct_J0",
+   "status": "MESURE",
+   "detail": "r\u00e9sidu RMS de J0 \u2212 F apr\u00e8s 5 termes : contributions exactes 0.2362 ; somme des modes normalis\u00e9s 0.2622 ; modes \u00d7 \u221ax/log x 0.2360 ; les modes \u00d7 \u221ax/log x approchent S_i au premier ordre asymptotique (enveloppe), mais seule la contribution exacte entre dans l'identit\u00e9 de reconstruction (r\u00e8gle D)",
+   "depends": "graphic"
+  }
+ ]
+}

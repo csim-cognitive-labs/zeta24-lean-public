@@ -1,0 +1,2605 @@
+{
+ "M1": [
+  {
+   "k": 1,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.000000000000007,
+   "rapport_amp_plus": 0.9999999999999961,
+   "calage_moins_rad": 1.4990053276213103e-14,
+   "calage_plus_rad": -1.2632117962588594e-14,
+   "cond": 52.120643842990056,
+   "ok": true
+  },
+  {
+   "k": 1,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 0.9999999999999956,
+   "rapport_amp_plus": 1.0000000000000009,
+   "calage_moins_rad": -9.360694477645859e-16,
+   "calage_plus_rad": 1.169327868184986e-16,
+   "cond": 15.422990828731882,
+   "ok": true
+  },
+  {
+   "k": 1,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 0.9999999999999998,
+   "rapport_amp_plus": 1.0000000000000007,
+   "calage_moins_rad": -1.805818351102564e-15,
+   "calage_plus_rad": 3.005794124016657e-16,
+   "cond": 18.526270120839563,
+   "ok": true
+  },
+  {
+   "k": 10,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000000013,
+   "rapport_amp_plus": 0.9999999999999987,
+   "calage_moins_rad": -9.654241004166107e-16,
+   "calage_plus_rad": 1.090555134906007e-15,
+   "cond": 52.27486560341669,
+   "ok": true
+  },
+  {
+   "k": 10,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000000013,
+   "rapport_amp_plus": 0.9999999999999989,
+   "calage_moins_rad": -2.3689343643791637e-15,
+   "calage_plus_rad": 7.687279706864688e-16,
+   "cond": 15.518417466658834,
+   "ok": true
+  },
+  {
+   "k": 10,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 0.9999999999999925,
+   "rapport_amp_plus": 1.0000000000000002,
+   "calage_moins_rad": 3.3613228241540877e-15,
+   "calage_plus_rad": -4.916083210167943e-16,
+   "cond": 18.717419161779986,
+   "ok": true
+  },
+  {
+   "k": 100,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 0.9999999999999681,
+   "rapport_amp_plus": 1.000000000000027,
+   "calage_moins_rad": -7.09038387278402e-14,
+   "calage_plus_rad": 5.901875867803408e-14,
+   "cond": 62.500863524488025,
+   "ok": true
+  },
+  {
+   "k": 100,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000000089,
+   "rapport_amp_plus": 0.9999999999999971,
+   "calage_moins_rad": 1.2182776276880221e-14,
+   "calage_plus_rad": -5.052321069915261e-15,
+   "cond": 19.150291700817142,
+   "ok": true
+  },
+  {
+   "k": 100,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000000033,
+   "rapport_amp_plus": 0.9999999999999987,
+   "calage_moins_rad": 3.736414803364177e-15,
+   "calage_plus_rad": -9.601475724581796e-16,
+   "cond": 24.18293040869824,
+   "ok": true
+  },
+  {
+   "k": 1000,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000002816,
+   "rapport_amp_plus": 0.9999999999997699,
+   "calage_moins_rad": -5.0326265776843817e-14,
+   "calage_plus_rad": 3.5546777233397755e-14,
+   "cond": 89.70384566001033,
+   "ok": true
+  },
+  {
+   "k": 1000,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000001625,
+   "rapport_amp_plus": 0.9999999999999422,
+   "calage_moins_rad": -1.0483188523001256e-14,
+   "calage_plus_rad": 6.9644704881015684e-15,
+   "cond": 29.09214756575925,
+   "ok": true
+  },
+  {
+   "k": 1000,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "rapport_amp_moins": 1.0000000000000462,
+   "rapport_amp_plus": 0.9999999999999949,
+   "calage_moins_rad": 6.450057888881055e-14,
+   "calage_plus_rad": -3.9794291804027255e-15,
+   "cond": 39.82915005925471,
+   "ok": true
+  }
+ ],
+ "M2": [
+  {
+   "k": 1,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.0040236894179637,
+     "decalage_calage_rad": 3.152454925124282e-05,
+     "non_explique": 1.0113442538983719e-07
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.006523061379101,
+     "decalage_calage_rad": 3.1200388865051995e-05,
+     "non_explique": 1.8597346074233911e-07
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.009826527701588,
+     "decalage_calage_rad": 6.959266205208317e-05,
+     "non_explique": 2.718561236125794e-07
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.013812530714858,
+     "decalage_calage_rad": 9.836763410834197e-05,
+     "non_explique": 3.845860567786019e-07
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.0096271092878983,
+     "decalage_calage_rad": 4.341325962156108e-05,
+     "non_explique": 3.42597664648725e-06
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.57888239050013,
+     "ecart_freq_a_Tstar": 0.0005000000001302851,
+     "rapport_amplitude": 2.101373718343419,
+     "decalage_calage_rad": -0.0023848135368256603,
+     "non_explique": 5.927745171374621e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.580382390500127,
+     "ecart_freq_a_Tstar": 0.0020000000001267892,
+     "rapport_amplitude": 2.165101300858865,
+     "decalage_calage_rad": -0.015548062802706994,
+     "non_explique": 0.00010390242190871923
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.57938239050013,
+     "ecart_freq_a_Tstar": 0.0010000000001291198,
+     "rapport_amplitude": 2.2504285069110606,
+     "decalage_calage_rad": -0.00834490184587747,
+     "non_explique": 0.00014610288728322818
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.3550302483914596,
+     "decalage_calage_rad": 0.00222093421780189,
+     "non_explique": 0.00019597351074041036
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.57938239050013,
+     "ecart_freq_a_Tstar": 0.0010000000001291198,
+     "rapport_amplitude": 2.2459552809625523,
+     "decalage_calage_rad": -0.008630913315240005,
+     "non_explique": 0.0018435750010064034
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.579882390500128,
+     "ecart_freq_a_Tstar": 0.0015000000001279545,
+     "rapport_amplitude": 2.4160727521380507,
+     "decalage_calage_rad": -0.006667139051282986,
+     "non_explique": 0.0007912048167221242
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.58588239050014,
+     "ecart_freq_a_Tstar": 0.00750000000013884,
+     "rapport_amplitude": 2.6881216505156607,
+     "decalage_calage_rad": -0.05858690690912876,
+     "non_explique": 0.0012622426837124445
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.581882390500123,
+     "ecart_freq_a_Tstar": 0.0035000000001232934,
+     "rapport_amplitude": 3.0651527556626275,
+     "decalage_calage_rad": -0.02956324609256515,
+     "non_explique": 0.0015931315650035138
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.577882390500132,
+     "ecart_freq_a_Tstar": -0.0004999999998673843,
+     "rapport_amplitude": 3.5474517418829996,
+     "decalage_calage_rad": 0.01282773174501067,
+     "non_explique": 0.0019129328530527179
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.580882390500125,
+     "ecart_freq_a_Tstar": 0.002500000000125624,
+     "rapport_amplitude": 3.053791813488763,
+     "decalage_calage_rad": -0.02117349605061511,
+     "non_explique": 0.019744560684382906
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.0040417870447995,
+     "decalage_calage_rad": 1.8902107230006886e-05,
+     "non_explique": 9.494930874875962e-08
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.006626220164949,
+     "decalage_calage_rad": 3.533723932098572e-05,
+     "non_explique": 1.8507509458309812e-07
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.00993245575327,
+     "decalage_calage_rad": 2.7335616615411696e-05,
+     "non_explique": 2.6708168410216615e-07
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.013809568526872,
+     "decalage_calage_rad": 2.6589438333142084e-05,
+     "non_explique": 3.6496834587840254e-07
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.0096984465636303,
+     "decalage_calage_rad": 2.7907767338436e-05,
+     "non_explique": 3.3310266838171287e-06
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.372576977999856,
+     "ecart_freq_a_Tstar": 0.0004999999998531734,
+     "rapport_amplitude": 2.1018584871516546,
+     "decalage_calage_rad": -0.0027312666552497806,
+     "non_explique": 5.561552759603128e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.370576977999846,
+     "ecart_freq_a_Tstar": -0.0015000000001563762,
+     "rapport_amplitude": 2.1680351524454333,
+     "decalage_calage_rad": 0.012984783468123462,
+     "non_explique": 0.00010376431464109714
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.2533339040735165,
+     "decalage_calage_rad": 0.000633804427658169,
+     "non_explique": 0.00014363128980965367
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.354943357579391,
+     "decalage_calage_rad": 0.0006001882522896548,
+     "non_explique": 0.00018597730995906225
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.2478829618449314,
+     "decalage_calage_rad": 0.000652123673839943,
+     "non_explique": 0.0017922079334280472
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.37407697799986,
+     "ecart_freq_a_Tstar": 0.0019999999998603357,
+     "rapport_amplitude": 2.4180503404647107,
+     "decalage_calage_rad": -0.011102165030255963,
+     "non_explique": 0.0007421114856087652
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.36657697799988,
+     "ecart_freq_a_Tstar": -0.005500000000125738,
+     "rapport_amplitude": 2.700926850476524,
+     "decalage_calage_rad": 0.04752661702747849,
+     "non_explique": 0.0012550867858183157
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.37157697799985,
+     "ecart_freq_a_Tstar": -0.0005000000001516014,
+     "rapport_amplitude": 3.078289421865827,
+     "decalage_calage_rad": 0.007051401707946516,
+     "non_explique": 0.0015597530864351894
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.37157697799985,
+     "ecart_freq_a_Tstar": -0.0005000000001516014,
+     "rapport_amplitude": 3.546832584498772,
+     "decalage_calage_rad": 0.007757755552577331,
+     "non_explique": 0.0018154004209700592
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.372576977999856,
+     "ecart_freq_a_Tstar": 0.0004999999998531734,
+     "rapport_amplitude": 3.062012613080899,
+     "decalage_calage_rad": -0.0027718060294755773,
+     "non_explique": 0.01914612396970017
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.004401487560093,
+     "decalage_calage_rad": 2.2777695193977135e-05,
+     "non_explique": 7.818710567875087e-08
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.0067365309243197,
+     "decalage_calage_rad": -7.318071679268764e-07,
+     "non_explique": 1.645976251962722e-07
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.0098897036503893,
+     "decalage_calage_rad": -1.5651457029091075e-05,
+     "non_explique": 2.653027427745869e-07
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.0138130094882336,
+     "decalage_calage_rad": 1.3298740577969222e-06,
+     "non_explique": 3.6967810179699967e-07
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.0104627226717504,
+     "decalage_calage_rad": 1.9653440068013413e-06,
+     "non_explique": 2.679902770919007e-06
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.14452507349893,
+     "ecart_freq_a_Tstar": -0.0025000000010777512,
+     "rapport_amplitude": 2.1111570177006573,
+     "decalage_calage_rad": 0.017158290395637137,
+     "non_explique": 4.481404313005921e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.170726637908908,
+     "decalage_calage_rad": -1.7241313052893283e-05,
+     "non_explique": 9.269762860719677e-05
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.252221742306836,
+     "decalage_calage_rad": -0.0003631853068266065,
+     "non_explique": 0.0001427877744255568
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 2.35503494474872,
+     "decalage_calage_rad": 3.0159067414121767e-05,
+     "non_explique": 0.00018838041659940963
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.14652507349888,
+     "ecart_freq_a_Tstar": -0.000500000001125045,
+     "rapport_amplitude": 2.2676387211133187,
+     "decalage_calage_rad": 0.00514170004620154,
+     "non_explique": 0.0014257049025174773
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.13752507349886,
+     "ecart_freq_a_Tstar": -0.009500000001139597,
+     "rapport_amplitude": 2.457241288997875,
+     "decalage_calage_rad": 0.06518695111644345,
+     "non_explique": 0.0005868686801259182
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.14752507349885,
+     "ecart_freq_a_Tstar": 0.0004999999988513082,
+     "rapport_amplitude": 2.7124936615105657,
+     "decalage_calage_rad": -0.004158816812752298,
+     "non_explique": 0.00111608695368004
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.14752507349885,
+     "ecart_freq_a_Tstar": 0.0004999999988513082,
+     "rapport_amplitude": 3.073254951342228,
+     "decalage_calage_rad": -0.006176105304770639,
+     "non_explique": 0.0015534783249591122
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14702507349887,
+     "ecart_freq_a_Tstar": -1.1368683772161603e-12,
+     "rapport_amplitude": 3.547234399223366,
+     "decalage_calage_rad": 9.553993259774928e-05,
+     "non_explique": 0.0018391173488750967
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.1460250734989,
+     "ecart_freq_a_Tstar": -0.0010000000011132215,
+     "rapport_amplitude": 3.14952383470348,
+     "decalage_calage_rad": 0.01046515538805043,
+     "non_explique": 0.014925563646962847
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.01,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.0044893656283467,
+     "decalage_calage_rad": 3.0031975989670275e-05,
+     "non_explique": 6.20578894938717e-08
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.0072109963349534,
+     "decalage_calage_rad": -6.757263180751594e-07,
+     "non_explique": 1.199383417027633e-07
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.0100715091485615,
+     "decalage_calage_rad": -1.3921372718440776e-05,
+     "non_explique": 2.431350691889378e-07
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.0138288495914227,
+     "decalage_calage_rad": 2.0725928912037614e-06,
+     "non_explique": 3.7093286897604827e-07
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.012015389863557,
+     "decalage_calage_rad": -5.716429331093905e-06,
+     "non_explique": 1.5007021606505688e-06
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.05,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.9205036350013,
+     "ecart_freq_a_Tstar": 0.0010000000013405952,
+     "rapport_amplitude": 2.1131511395593923,
+     "decalage_calage_rad": -0.005967819313732069,
+     "non_explique": 3.589687133775943e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.9180036350008,
+     "ecart_freq_a_Tstar": -0.0014999999991687218,
+     "rapport_amplitude": 2.182908625526904,
+     "decalage_calage_rad": 0.012707250042781114,
+     "non_explique": 6.67143177518481e-05
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.2569456640802743,
+     "decalage_calage_rad": -0.00032278414471442285,
+     "non_explique": 0.00013042796673645718
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.355453439545006,
+     "decalage_calage_rad": 4.6755798546301236e-05,
+     "non_explique": 0.00018896283637015454
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 2.3079754664852192,
+     "decalage_calage_rad": -0.0001301008855138668,
+     "non_explique": 0.0007807218914656078
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.1,
+   "monde": "JUMEAU",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.9230036350018,
+     "ecart_freq_a_Tstar": 0.0035000000018499122,
+     "rapport_amplitude": 2.4656035697222323,
+     "decalage_calage_rad": -0.02082142527520916,
+     "non_explique": 0.00046766184003321776
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.9150036350002,
+     "ecart_freq_a_Tstar": -0.004499999999779902,
+     "rapport_amplitude": 2.765417822042225,
+     "decalage_calage_rad": 0.038153307702300646,
+     "non_explique": 0.0007859568718339149
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.919503635001,
+     "ecart_freq_a_Tstar": 1.1368683772161603e-12,
+     "rapport_amplitude": 3.0944699830339735,
+     "decalage_calage_rad": -0.0010646077396287963,
+     "non_explique": 0.0014086528804636567
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.919003635001,
+     "ecart_freq_a_Tstar": -0.000499999998964995,
+     "rapport_amplitude": 3.549212952425393,
+     "decalage_calage_rad": 0.006029309770152879,
+     "non_explique": 0.001843554969874872
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.9200036350012,
+     "ecart_freq_a_Tstar": 0.0005000000012387318,
+     "rapport_amplitude": 3.3309224779870426,
+     "decalage_calage_rad": -0.005925247569578983,
+     "non_explique": 0.007858990874041627
+    }
+   ]
+  }
+ ],
+ "M3": [
+  {
+   "k": 1,
+   "delta": 0.01,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 2.1583664860869132e-07,
+     "ON_amp_couple_synth": 0.012918853516780427,
+     "ON_rapport_au_couple": 1.670710549727489e-05,
+     "ON_bruit_moyen_Tstar_pm": 2.1999242798231077e-07,
+     "ON_rapport_au_bruit": 0.9811094435761507,
+     "DEUX_amp_reelle_a_Tstar": 4.052747154023597e-05,
+     "DEUX_cond": 211.76605452777756,
+     "DEUX_rapport_au_couple_exact": 0.004445427438620305,
+     "DEUX_bruit_moyen": 4.5800350110613544e-05,
+     "DEUX_rapport_au_bruit": 0.884872527008136
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0493451893634072e-06,
+     "ON_amp_couple_synth": 0.012934965611872016,
+     "ON_rapport_au_couple": 8.112469880865346e-05,
+     "ON_bruit_moyen_Tstar_pm": 1.0861374507241583e-06,
+     "ON_rapport_au_bruit": 0.9661255936472675,
+     "DEUX_amp_reelle_a_Tstar": 0.00015412206753695693,
+     "DEUX_cond": 207.7262546875051,
+     "DEUX_rapport_au_couple_exact": 0.016905532022777923,
+     "DEUX_bruit_moyen": 0.00016178004283709188,
+     "DEUX_rapport_au_bruit": 0.9526642769661872
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 3.1128565237629614e-06,
+     "ON_amp_couple_synth": 0.012956261267079995,
+     "ON_rapport_au_couple": 0.00024025885705718857,
+     "ON_bruit_moyen_Tstar_pm": 3.120982980495918e-06,
+     "ON_rapport_au_bruit": 0.9973961867835418,
+     "DEUX_amp_reelle_a_Tstar": 0.0002270870452030833,
+     "DEUX_cond": 202.99406680040943,
+     "DEUX_rapport_au_couple_exact": 0.02490900476479906,
+     "DEUX_bruit_moyen": 0.00022455374840632937,
+     "DEUX_rapport_au_bruit": 1.0112814718735843
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 4.261267389452957e-06,
+     "ON_amp_couple_synth": 0.012981956866047068,
+     "ON_rapport_au_couple": 0.0003282453819114012,
+     "ON_bruit_moyen_Tstar_pm": 4.697906497880367e-06,
+     "ON_rapport_au_bruit": 0.9070566626593323,
+     "DEUX_amp_reelle_a_Tstar": 0.0011282792103146824,
+     "DEUX_cond": 204.6749285180828,
+     "DEUX_rapport_au_couple_exact": 0.12376008592043873,
+     "DEUX_bruit_moyen": 0.0010718811452895551,
+     "DEUX_rapport_au_bruit": 1.0526159689187293
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 2.3367157070769863e-06,
+     "ON_amp_couple_synth": 0.01295497572475353,
+     "ON_rapport_au_couple": 0.00018037206373240367,
+     "ON_bruit_moyen_Tstar_pm": 1.388597131843855e-06,
+     "ON_rapport_au_bruit": 1.6827888042474692,
+     "DEUX_amp_reelle_a_Tstar": 7.508586976859173e-05,
+     "DEUX_cond": 52.120643842990056,
+     "DEUX_rapport_au_couple_exact": 0.008236111778909785,
+     "DEUX_bruit_moyen": 8.456627179467881e-05,
+     "DEUX_rapport_au_bruit": 0.8878938159990681
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.05,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 2.1583664860869132e-07,
+     "ON_amp_couple_synth": 0.013546743688899479,
+     "ON_rapport_au_couple": 1.5932732881449063e-05,
+     "ON_bruit_moyen_Tstar_pm": 2.1999242798231077e-07,
+     "ON_rapport_au_bruit": 0.9811094435761507,
+     "DEUX_amp_reelle_a_Tstar": 8.777349775508344e-06,
+     "DEUX_cond": 50.687488303468136,
+     "DEUX_rapport_au_couple_exact": 0.0009627880938994176,
+     "DEUX_bruit_moyen": 9.940624200004437e-06,
+     "DEUX_rapport_au_bruit": 0.8829777284513407
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0493451893634072e-06,
+     "ON_amp_couple_synth": 0.013958199218515282,
+     "ON_rapport_au_couple": 7.51776911144434e-05,
+     "ON_bruit_moyen_Tstar_pm": 1.0861374507241583e-06,
+     "ON_rapport_au_bruit": 0.9661255936472675,
+     "DEUX_amp_reelle_a_Tstar": 3.4978297873580046e-05,
+     "DEUX_cond": 55.2516394498682,
+     "DEUX_rapport_au_couple_exact": 0.00383677187293129,
+     "DEUX_bruit_moyen": 3.677221467172097e-05,
+     "DEUX_rapport_au_bruit": 0.9512154268064658
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 3.1128565237629614e-06,
+     "ON_amp_couple_synth": 0.014508283613389433,
+     "ON_rapport_au_couple": 0.00021455718723958239,
+     "ON_bruit_moyen_Tstar_pm": 3.120982980495918e-06,
+     "ON_rapport_au_bruit": 0.9973961867835418,
+     "DEUX_amp_reelle_a_Tstar": 5.620630862490966e-05,
+     "DEUX_cond": 61.14827977608768,
+     "DEUX_rapport_au_couple_exact": 0.006165273816146297,
+     "DEUX_bruit_moyen": 5.503841874341909e-05,
+     "DEUX_rapport_au_bruit": 1.0212195391538246
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 4.261267389452957e-06,
+     "ON_amp_couple_synth": 0.015181602376861458,
+     "ON_rapport_au_couple": 0.00028068627300815286,
+     "ON_bruit_moyen_Tstar_pm": 4.697906497880367e-06,
+     "ON_rapport_au_bruit": 0.9070566626593323,
+     "DEUX_amp_reelle_a_Tstar": 0.00029328625641010194,
+     "DEUX_cond": 70.63073771557896,
+     "DEUX_rapport_au_couple_exact": 0.03217058941457351,
+     "DEUX_bruit_moyen": 0.00027814201777694603,
+     "DEUX_rapport_au_bruit": 1.0544478635561663
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 2.3367157070769863e-06,
+     "ON_amp_couple_synth": 0.014479054405253782,
+     "ON_rapport_au_couple": 0.0001613859332021779,
+     "ON_bruit_moyen_Tstar_pm": 1.388597131843855e-06,
+     "ON_rapport_au_bruit": 1.6827888042474692,
+     "DEUX_amp_reelle_a_Tstar": 1.6894569098574968e-05,
+     "DEUX_cond": 15.422990828731882,
+     "DEUX_rapport_au_couple_exact": 0.0018531664335692888,
+     "DEUX_bruit_moyen": 1.9735049255653667e-05,
+     "DEUX_rapport_au_bruit": 0.8560692643690787
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.1,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 2.1583664860869132e-07,
+     "ON_amp_couple_synth": 0.015576228994877645,
+     "ON_rapport_au_couple": 1.3856797346756443e-05,
+     "ON_bruit_moyen_Tstar_pm": 2.1999242798231077e-07,
+     "ON_rapport_au_bruit": 0.9811094435761507,
+     "DEUX_amp_reelle_a_Tstar": 5.400460744924574e-06,
+     "DEUX_cond": 40.197732626954874,
+     "DEUX_rapport_au_couple_exact": 0.000592390927828004,
+     "DEUX_bruit_moyen": 6.1453609098000235e-06,
+     "DEUX_rapport_au_bruit": 0.8787865878328552
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0493451893634072e-06,
+     "ON_amp_couple_synth": 0.01733321052895097,
+     "ON_rapport_au_couple": 6.053957445510326e-05,
+     "ON_bruit_moyen_Tstar_pm": 1.0861374507241583e-06,
+     "ON_rapport_au_bruit": 0.9661255936472675,
+     "DEUX_amp_reelle_a_Tstar": 2.3696123229254097e-05,
+     "DEUX_cond": 54.04792838998102,
+     "DEUX_rapport_au_couple_exact": 0.0025992908917812363,
+     "DEUX_bruit_moyen": 2.498322855281403e-05,
+     "DEUX_rapport_au_bruit": 0.9484812252812315
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 3.1128565237629614e-06,
+     "ON_amp_couple_synth": 0.01976406704068785,
+     "ON_rapport_au_couple": 0.00015750080777173,
+     "ON_bruit_moyen_Tstar_pm": 3.120982980495918e-06,
+     "ON_rapport_au_bruit": 0.9973961867835418,
+     "DEUX_amp_reelle_a_Tstar": 4.4361432960883573e-05,
+     "DEUX_cond": 74.16467104530945,
+     "DEUX_rapport_au_couple_exact": 0.004866123775860287,
+     "DEUX_bruit_moyen": 4.274880416734822e-05,
+     "DEUX_rapport_au_bruit": 1.0377233661840555
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 4.261267389452957e-06,
+     "ON_amp_couple_synth": 0.022867537294061935,
+     "ON_rapport_au_couple": 0.00018634570634589018,
+     "ON_bruit_moyen_Tstar_pm": 4.697906497880367e-06,
+     "ON_rapport_au_bruit": 0.9070566626593323,
+     "DEUX_amp_reelle_a_Tstar": 0.0002491998993250196,
+     "DEUX_cond": 105.54952256119847,
+     "DEUX_rapport_au_couple_exact": 0.027335400912696636,
+     "DEUX_bruit_moyen": 0.00023572453133480155,
+     "DEUX_rapport_au_bruit": 1.0571657430557317
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 2.3367157070769863e-06,
+     "ON_amp_couple_synth": 0.01968780597264634,
+     "ON_rapport_au_couple": 0.000118688477036169,
+     "ON_bruit_moyen_Tstar_pm": 1.388597131843855e-06,
+     "ON_rapport_au_bruit": 1.6827888042474692,
+     "DEUX_amp_reelle_a_Tstar": 1.117177099360245e-05,
+     "DEUX_cond": 18.526270120839563,
+     "DEUX_rapport_au_couple_exact": 0.0012254613257955585,
+     "DEUX_bruit_moyen": 1.3982931775031312e-05,
+     "DEUX_rapport_au_bruit": 0.7989576988104437
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.01,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 4.690736736572045e-08,
+     "ON_amp_couple_synth": 0.0015180179131194173,
+     "ON_rapport_au_couple": 3.0900404376210026e-05,
+     "ON_bruit_moyen_Tstar_pm": 5.1501594984152735e-08,
+     "ON_rapport_au_bruit": 0.910794459475557,
+     "DEUX_amp_reelle_a_Tstar": 1.020645472904421e-05,
+     "DEUX_cond": 213.99635277958944,
+     "DEUX_rapport_au_couple_exact": 0.009527738056139257,
+     "DEUX_bruit_moyen": 1.0628386499953286e-05,
+     "DEUX_rapport_au_bruit": 0.9603014276051279
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 2.575978986741739e-07,
+     "ON_amp_couple_synth": 0.001519975564799648,
+     "ON_rapport_au_couple": 0.00016947502620420646,
+     "ON_bruit_moyen_Tstar_pm": 2.409986979416388e-07,
+     "ON_rapport_au_bruit": 1.0688767237097472,
+     "DEUX_amp_reelle_a_Tstar": 4.277368116650372e-05,
+     "DEUX_cond": 208.11989592301072,
+     "DEUX_rapport_au_couple_exact": 0.039929284033519495,
+     "DEUX_bruit_moyen": 4.383571904592487e-05,
+     "DEUX_rapport_au_bruit": 0.9757723175862931
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2215467295612289e-06,
+     "ON_amp_couple_synth": 0.0015224799660952897,
+     "ON_rapport_au_couple": 0.0008023401008646009,
+     "ON_bruit_moyen_Tstar_pm": 1.1459586584391045e-06,
+     "ON_rapport_au_bruit": 1.0659605567491255,
+     "DEUX_amp_reelle_a_Tstar": 0.00011633704617929737,
+     "DEUX_cond": 195.7515509148643,
+     "DEUX_rapport_au_couple_exact": 0.10860077584698417,
+     "DEUX_bruit_moyen": 0.00012366151075826506,
+     "DEUX_rapport_au_bruit": 0.9407700542063921
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 1.6237743402226154e-06,
+     "ON_amp_couple_synth": 0.0015254167943986902,
+     "ON_rapport_au_couple": 0.001064479128710981,
+     "ON_bruit_moyen_Tstar_pm": 1.7113596085525664e-06,
+     "ON_rapport_au_bruit": 0.9488212366984465,
+     "DEUX_amp_reelle_a_Tstar": 0.00027918857846111135,
+     "DEUX_cond": 200.7807266428701,
+     "DEUX_rapport_au_couple_exact": 0.2606228817410776,
+     "DEUX_bruit_moyen": 0.00023552654887076723,
+     "DEUX_rapport_au_bruit": 1.1853805008381513
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.421952021149635e-07,
+     "ON_amp_couple_synth": 0.001522302709241656,
+     "ON_rapport_au_couple": 0.0004875477115091599,
+     "ON_bruit_moyen_Tstar_pm": 6.044547836983485e-07,
+     "ON_rapport_au_bruit": 1.2278754708066866,
+     "DEUX_amp_reelle_a_Tstar": 2.7352996833215925e-05,
+     "DEUX_cond": 52.27486560341669,
+     "DEUX_rapport_au_couple_exact": 0.025534056221860415,
+     "DEUX_bruit_moyen": 2.895833365097026e-05,
+     "DEUX_rapport_au_bruit": 0.944563909059714
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.05,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 4.690736736572045e-08,
+     "ON_amp_couple_synth": 0.001592130647752056,
+     "ON_rapport_au_couple": 2.94620089324638e-05,
+     "ON_bruit_moyen_Tstar_pm": 5.1501594984152735e-08,
+     "ON_rapport_au_bruit": 0.910794459475557,
+     "DEUX_amp_reelle_a_Tstar": 2.247805986468549e-06,
+     "DEUX_cond": 51.333002875972326,
+     "DEUX_rapport_au_couple_exact": 0.0020983315585863774,
+     "DEUX_bruit_moyen": 2.329162091284837e-06,
+     "DEUX_rapport_au_bruit": 0.9650706556144363
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 2.575978986741739e-07,
+     "ON_amp_couple_synth": 0.001642136626133046,
+     "ON_rapport_au_couple": 0.0001568675191666441,
+     "ON_bruit_moyen_Tstar_pm": 2.409986979416388e-07,
+     "ON_rapport_au_bruit": 1.0688767237097472,
+     "DEUX_amp_reelle_a_Tstar": 9.741002653077072e-06,
+     "DEUX_cond": 55.35678510473658,
+     "DEUX_rapport_au_couple_exact": 0.009093246215318432,
+     "DEUX_bruit_moyen": 9.986742804120497e-06,
+     "DEUX_rapport_au_bruit": 0.9753933633955174
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2215467295612289e-06,
+     "ON_amp_couple_synth": 0.0017068512506752337,
+     "ON_rapport_au_couple": 0.0007156726334986617,
+     "ON_bruit_moyen_Tstar_pm": 1.1459586584391045e-06,
+     "ON_rapport_au_bruit": 1.0659605567491255,
+     "DEUX_amp_reelle_a_Tstar": 2.7875070897582323e-05,
+     "DEUX_cond": 58.99207307986501,
+     "DEUX_rapport_au_couple_exact": 0.026021436598326314,
+     "DEUX_bruit_moyen": 2.9704284339303078e-05,
+     "DEUX_rapport_au_bruit": 0.9384192050942483
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 1.6237743402226154e-06,
+     "ON_amp_couple_synth": 0.0017838181939601359,
+     "ON_rapport_au_couple": 0.0009102801763770456,
+     "ON_bruit_moyen_Tstar_pm": 1.7113596085525664e-06,
+     "ON_rapport_au_bruit": 0.9488212366984465,
+     "DEUX_amp_reelle_a_Tstar": 7.214188516427689e-05,
+     "DEUX_cond": 69.2741899864471,
+     "DEUX_rapport_au_couple_exact": 0.06734459968849034,
+     "DEUX_bruit_moyen": 6.063377020510119e-05,
+     "DEUX_rapport_au_bruit": 1.1897971199918476
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.421952021149635e-07,
+     "ON_amp_couple_synth": 0.001702722280910294,
+     "ON_rapport_au_couple": 0.00043588740832015057,
+     "ON_bruit_moyen_Tstar_pm": 6.044547836983485e-07,
+     "ON_rapport_au_bruit": 1.2278754708066866,
+     "DEUX_amp_reelle_a_Tstar": 6.245474312826162e-06,
+     "DEUX_cond": 15.518417466658834,
+     "DEUX_rapport_au_couple_exact": 0.005830163247110414,
+     "DEUX_bruit_moyen": 6.693956475799637e-06,
+     "DEUX_rapport_au_bruit": 0.9330019302344058
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.1,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 4.690736736572045e-08,
+     "ON_amp_couple_synth": 0.0018317043118707041,
+     "ON_rapport_au_couple": 2.5608591442258686e-05,
+     "ON_bruit_moyen_Tstar_pm": 5.1501594984152735e-08,
+     "ON_rapport_au_bruit": 0.910794459475557,
+     "DEUX_amp_reelle_a_Tstar": 1.4340154581461523e-06,
+     "DEUX_cond": 40.895167394551464,
+     "DEUX_rapport_au_couple_exact": 0.0013386602027537571,
+     "DEUX_bruit_moyen": 1.4705302068943688e-06,
+     "DEUX_rapport_au_bruit": 0.9751689910366871
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 2.575978986741739e-07,
+     "ON_amp_couple_synth": 0.002045409359551894,
+     "ON_rapport_au_couple": 0.00012593953257875387,
+     "ON_bruit_moyen_Tstar_pm": 2.409986979416388e-07,
+     "ON_rapport_au_bruit": 1.0688767237097472,
+     "DEUX_amp_reelle_a_Tstar": 6.642799632298825e-06,
+     "DEUX_cond": 54.14397436725647,
+     "DEUX_rapport_au_couple_exact": 0.0062010848293933985,
+     "DEUX_bruit_moyen": 6.815301423098674e-06,
+     "DEUX_rapport_au_bruit": 0.9746890445351105
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2215467295612289e-06,
+     "ON_amp_couple_synth": 0.0023317047111846823,
+     "ON_rapport_au_couple": 0.00052388568917056,
+     "ON_bruit_moyen_Tstar_pm": 1.1459586584391045e-06,
+     "ON_rapport_au_bruit": 1.0659605567491255,
+     "DEUX_amp_reelle_a_Tstar": 2.082247441246491e-05,
+     "DEUX_cond": 71.64843934989463,
+     "DEUX_rapport_au_couple_exact": 0.01943787820450699,
+     "DEUX_bruit_moyen": 2.2281515164560085e-05,
+     "DEUX_rapport_au_bruit": 0.934517884384458
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 1.6237743402226154e-06,
+     "ON_amp_couple_synth": 0.0026866172680845993,
+     "ON_rapport_au_couple": 0.0006043936214927523,
+     "ON_bruit_moyen_Tstar_pm": 1.7113596085525664e-06,
+     "ON_rapport_au_bruit": 0.9488212366984465,
+     "DEUX_amp_reelle_a_Tstar": 6.076291998184297e-05,
+     "DEUX_cond": 103.45917509044132,
+     "DEUX_rapport_au_couple_exact": 0.05672247277442815,
+     "DEUX_bruit_moyen": 5.0777509371912215e-05,
+     "DEUX_rapport_au_bruit": 1.1966502637377134
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.421952021149635e-07,
+     "ON_amp_couple_synth": 0.002319439876209563,
+     "ON_rapport_au_couple": 0.0003199889808430221,
+     "ON_bruit_moyen_Tstar_pm": 6.044547836983485e-07,
+     "ON_rapport_au_bruit": 1.2278754708066866,
+     "DEUX_amp_reelle_a_Tstar": 4.254375868737312e-06,
+     "DEUX_cond": 18.717419161779986,
+     "DEUX_rapport_au_couple_exact": 0.003971479966050785,
+     "DEUX_bruit_moyen": 4.657650088191379e-06,
+     "DEUX_rapport_au_bruit": 0.9134168063684098
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.01,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 1.1570513781232229e-07,
+     "ON_amp_couple_synth": 7.128032930227826e-05,
+     "ON_rapport_au_couple": 0.001623240786692383,
+     "ON_bruit_moyen_Tstar_pm": 1.1286838244262649e-07,
+     "ON_rapport_au_bruit": 1.025133304015744,
+     "DEUX_amp_reelle_a_Tstar": 6.380559710137035e-06,
+     "DEUX_cond": 299.5824208366609,
+     "DEUX_rapport_au_couple_exact": 0.12686995888845579,
+     "DEUX_bruit_moyen": 8.492925126236325e-06,
+     "DEUX_rapport_au_bruit": 0.75127940200794
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 4.9252262369287116e-08,
+     "ON_amp_couple_synth": 7.136336788560318e-05,
+     "ON_rapport_au_couple": 0.0006901616869909982,
+     "ON_bruit_moyen_Tstar_pm": 4.783160343803553e-08,
+     "ON_rapport_au_bruit": 1.0297012608638973,
+     "DEUX_amp_reelle_a_Tstar": 7.491913365129162e-06,
+     "DEUX_cond": 206.46077900880672,
+     "DEUX_rapport_au_couple_exact": 0.1489679250426442,
+     "DEUX_bruit_moyen": 9.027583987613964e-06,
+     "DEUX_rapport_au_bruit": 0.829891294881136
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 2.795187275602167e-07,
+     "ON_amp_couple_synth": 7.147550070513255e-05,
+     "ON_rapport_au_couple": 0.003910692822053149,
+     "ON_bruit_moyen_Tstar_pm": 2.550862098566539e-07,
+     "ON_rapport_au_bruit": 1.0957814133397985,
+     "DEUX_amp_reelle_a_Tstar": 2.509395043407117e-05,
+     "DEUX_cond": 198.68905278430097,
+     "DEUX_rapport_au_couple_exact": 0.49896382207058465,
+     "DEUX_bruit_moyen": 2.9684791910179646e-05,
+     "DEUX_rapport_au_bruit": 0.8453470218016194
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.817124730347039e-07,
+     "ON_amp_couple_synth": 7.161502092291527e-05,
+     "ON_rapport_au_couple": 0.008122771808736126,
+     "ON_bruit_moyen_Tstar_pm": 5.564141376102518e-07,
+     "ON_rapport_au_bruit": 1.0454667372994981,
+     "DEUX_amp_reelle_a_Tstar": 3.4831148301277934e-05,
+     "DEUX_cond": 197.53794793561076,
+     "DEUX_rapport_au_couple_exact": 0.6925766004509237,
+     "DEUX_bruit_moyen": 4.125672623272209e-05,
+     "DEUX_rapport_au_bruit": 0.8442538097861043
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 1.4948095527378443e-07,
+     "ON_amp_couple_synth": 7.14958783514207e-05,
+     "ON_rapport_au_couple": 0.002090763254058464,
+     "ON_bruit_moyen_Tstar_pm": 2.0515801842637328e-07,
+     "ON_rapport_au_bruit": 0.7286137603606747,
+     "DEUX_amp_reelle_a_Tstar": 1.083871180180317e-05,
+     "DEUX_cond": 62.500863524488025,
+     "DEUX_rapport_au_couple_exact": 0.21551509321571036,
+     "DEUX_bruit_moyen": 1.024383966279997e-05,
+     "DEUX_rapport_au_bruit": 1.0580712075339729
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.05,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 1.1570513781232229e-07,
+     "ON_amp_couple_synth": 7.507206480467618e-05,
+     "ON_rapport_au_couple": 0.0015412542350255844,
+     "ON_bruit_moyen_Tstar_pm": 1.1286838244262649e-07,
+     "ON_rapport_au_bruit": 1.025133304015744,
+     "DEUX_amp_reelle_a_Tstar": 1.3619106353257987e-06,
+     "DEUX_cond": 72.94643283334575,
+     "DEUX_rapport_au_couple_exact": 0.02707999948839456,
+     "DEUX_bruit_moyen": 1.836779661270875e-06,
+     "DEUX_rapport_au_bruit": 0.7414665264659385
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 4.9252262369287116e-08,
+     "ON_amp_couple_synth": 7.719516800185968e-05,
+     "ON_rapport_au_couple": 0.0006380226074266798,
+     "ON_bruit_moyen_Tstar_pm": 4.783160343803553e-08,
+     "ON_rapport_au_bruit": 1.0297012608638973,
+     "DEUX_amp_reelle_a_Tstar": 1.713870859361454e-06,
+     "DEUX_cond": 55.204991000414715,
+     "DEUX_rapport_au_couple_exact": 0.03407831673447491,
+     "DEUX_bruit_moyen": 2.0837543963216426e-06,
+     "DEUX_rapport_au_bruit": 0.8224917784873653
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 2.795187275602167e-07,
+     "ON_amp_couple_synth": 8.009328891928519e-05,
+     "ON_rapport_au_couple": 0.0034899144651420726,
+     "ON_bruit_moyen_Tstar_pm": 2.550862098566539e-07,
+     "ON_rapport_au_bruit": 1.0957814133397985,
+     "DEUX_amp_reelle_a_Tstar": 5.9890252481464485e-06,
+     "DEUX_cond": 59.838436329409184,
+     "DEUX_rapport_au_couple_exact": 0.11908475963769112,
+     "DEUX_bruit_moyen": 7.158788570416277e-06,
+     "DEUX_rapport_au_bruit": 0.8365975875996842
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.817124730347039e-07,
+     "ON_amp_couple_synth": 8.374952195051932e-05,
+     "ON_rapport_au_couple": 0.0069458602208904525,
+     "ON_bruit_moyen_Tstar_pm": 5.564141376102518e-07,
+     "ON_rapport_au_bruit": 1.0454667372994981,
+     "DEUX_amp_reelle_a_Tstar": 8.761940865343071e-06,
+     "DEUX_cond": 68.15973169043185,
+     "DEUX_rapport_au_couple_exact": 0.1742209422529936,
+     "DEUX_bruit_moyen": 1.0546605291744299e-05,
+     "DEUX_rapport_au_bruit": 0.8307830456309736
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 1.4948095527378443e-07,
+     "ON_amp_couple_synth": 8.064141641836802e-05,
+     "ON_rapport_au_couple": 0.0018536499222468585,
+     "ON_bruit_moyen_Tstar_pm": 2.0515801842637328e-07,
+     "ON_rapport_au_bruit": 0.7286137603606747,
+     "DEUX_amp_reelle_a_Tstar": 2.5782995578850515e-06,
+     "DEUX_cond": 19.150291700817142,
+     "DEUX_rapport_au_couple_exact": 0.05126646998520029,
+     "DEUX_bruit_moyen": 2.4014610427542546e-06,
+     "DEUX_rapport_au_bruit": 1.0736378862627642
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.1,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 1.1570513781232229e-07,
+     "ON_amp_couple_synth": 8.736256328957209e-05,
+     "ON_rapport_au_couple": 0.0013244247130067127,
+     "ON_bruit_moyen_Tstar_pm": 1.1286838244262649e-07,
+     "ON_rapport_au_bruit": 1.025133304015744,
+     "DEUX_amp_reelle_a_Tstar": 8.09680752194064e-07,
+     "DEUX_cond": 59.94434960498483,
+     "DEUX_rapport_au_couple_exact": 0.0160995565421985,
+     "DEUX_bruit_moyen": 1.1265279146799737e-06,
+     "DEUX_rapport_au_bruit": 0.7187400699467619
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 4.9252262369287116e-08,
+     "ON_amp_couple_synth": 9.64613347879579e-05,
+     "ON_rapport_au_couple": 0.0005105907198729298,
+     "ON_bruit_moyen_Tstar_pm": 4.783160343803553e-08,
+     "ON_rapport_au_bruit": 1.0297012608638973,
+     "DEUX_amp_reelle_a_Tstar": 1.1788208105203166e-06,
+     "DEUX_cond": 54.50659100102017,
+     "DEUX_rapport_au_couple_exact": 0.023439475670706495,
+     "DEUX_bruit_moyen": 1.4573953599971704e-06,
+     "DEUX_rapport_au_bruit": 0.8088545105033169
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 2.795187275602167e-07,
+     "ON_amp_couple_synth": 0.00010928987785276325,
+     "ON_rapport_au_couple": 0.002557590264093697,
+     "ON_bruit_moyen_Tstar_pm": 2.550862098566539e-07,
+     "ON_rapport_au_bruit": 1.0957814133397985,
+     "DEUX_amp_reelle_a_Tstar": 4.442235377189131e-06,
+     "DEUX_cond": 72.5487369859751,
+     "DEUX_rapport_au_couple_exact": 0.08832866464345625,
+     "DEUX_bruit_moyen": 5.408064092907319e-06,
+     "DEUX_rapport_au_bruit": 0.8214095285991759
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.817124730347039e-07,
+     "ON_amp_couple_synth": 0.00012614640213463686,
+     "ON_rapport_au_couple": 0.0046114075644728926,
+     "ON_bruit_moyen_Tstar_pm": 5.564141376102518e-07,
+     "ON_rapport_au_bruit": 1.0454667372994981,
+     "DEUX_amp_reelle_a_Tstar": 7.072041037918893e-06,
+     "DEUX_cond": 101.80572837253568,
+     "DEUX_rapport_au_couple_exact": 0.14061928019184802,
+     "DEUX_bruit_moyen": 8.740197865035992e-06,
+     "DEUX_rapport_au_bruit": 0.8091396953620077
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 1.4948095527378443e-07,
+     "ON_amp_couple_synth": 0.0001120025771731765,
+     "ON_rapport_au_couple": 0.001334620676117653,
+     "ON_bruit_moyen_Tstar_pm": 2.0515801842637328e-07,
+     "ON_rapport_au_bruit": 0.7286137603606747,
+     "DEUX_amp_reelle_a_Tstar": 1.891579419890855e-06,
+     "DEUX_cond": 24.18293040869824,
+     "DEUX_rapport_au_couple_exact": 0.037611848549034974,
+     "DEUX_bruit_moyen": 1.7163656684984016e-06,
+     "DEUX_rapport_au_bruit": 1.102084162255321
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.01,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 8.356254684781966e-08,
+     "ON_amp_couple_synth": 1.988410435790228e-06,
+     "ON_rapport_au_couple": 0.04202479797115452,
+     "ON_bruit_moyen_Tstar_pm": 7.760541856823152e-08,
+     "ON_rapport_au_bruit": 1.0767617569686911,
+     "DEUX_amp_reelle_a_Tstar": 6.264578763485197e-06,
+     "DEUX_cond": 295.4374307375875,
+     "DEUX_rapport_au_couple_exact": 4.465546323185018,
+     "DEUX_bruit_moyen": 7.845177274284928e-06,
+     "DEUX_rapport_au_bruit": 0.7985260937339623
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0321882660435258e-07,
+     "ON_amp_couple_synth": 1.991110235046513e-06,
+     "ON_rapport_au_couple": 0.05183983527759896,
+     "ON_bruit_moyen_Tstar_pm": 1.0793785861045766e-07,
+     "ON_rapport_au_bruit": 0.9562801035071871,
+     "DEUX_amp_reelle_a_Tstar": 1.687973682579571e-05,
+     "DEUX_cond": 266.1046003199504,
+     "DEUX_rapport_au_couple_exact": 12.032292922569603,
+     "DEUX_bruit_moyen": 1.521422240071459e-05,
+     "DEUX_rapport_au_bruit": 1.1094708872536851
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2574030501852157e-07,
+     "ON_amp_couple_synth": 1.9939478023730478e-06,
+     "ON_rapport_au_couple": 0.06306098126985814,
+     "ON_bruit_moyen_Tstar_pm": 1.2232029359179045e-07,
+     "ON_rapport_au_bruit": 1.0279594769298417,
+     "DEUX_amp_reelle_a_Tstar": 6.951863304231894e-06,
+     "DEUX_cond": 205.86215202053762,
+     "DEUX_rapport_au_couple_exact": 4.955459702804795,
+     "DEUX_bruit_moyen": 7.1719586558022035e-06,
+     "DEUX_rapport_au_bruit": 0.9693116814899303
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.2846296671151907e-08,
+     "ON_amp_couple_synth": 1.9976750034625664e-06,
+     "ON_rapport_au_couple": 0.026453900949630706,
+     "ON_bruit_moyen_Tstar_pm": 5.8861083200739036e-08,
+     "ON_rapport_au_bruit": 0.8978138660976662,
+     "DEUX_amp_reelle_a_Tstar": 9.54711732591704e-06,
+     "DEUX_cond": 198.42865666271769,
+     "DEUX_rapport_au_couple_exact": 6.805420808221523,
+     "DEUX_bruit_moyen": 9.311922821958226e-06,
+     "DEUX_rapport_au_bruit": 1.0252573510815841
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.726315628256077e-08,
+     "ON_amp_couple_synth": 1.995876090328053e-06,
+     "ON_rapport_au_couple": 0.038711399298270756,
+     "ON_bruit_moyen_Tstar_pm": 5.9076005407069275e-08,
+     "ON_rapport_au_bruit": 1.3078602006037996,
+     "DEUX_amp_reelle_a_Tstar": 6.539108955876583e-07,
+     "DEUX_cond": 89.70384566001033,
+     "DEUX_rapport_au_couple_exact": 0.4661238218445762,
+     "DEUX_bruit_moyen": 2.6338962164360574e-06,
+     "DEUX_rapport_au_bruit": 0.2482675253136851
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.05,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 8.356254684781966e-08,
+     "ON_amp_couple_synth": 2.096307063250932e-06,
+     "ON_rapport_au_couple": 0.03986178757525708,
+     "ON_bruit_moyen_Tstar_pm": 7.760541856823152e-08,
+     "ON_rapport_au_bruit": 1.0767617569686911,
+     "DEUX_amp_reelle_a_Tstar": 1.3698050231132838e-06,
+     "DEUX_cond": 72.19888397060724,
+     "DEUX_rapport_au_couple_exact": 0.9764308220337945,
+     "DEUX_bruit_moyen": 1.73381481540514e-06,
+     "DEUX_rapport_au_bruit": 0.7900526693753057
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0321882660435258e-07,
+     "ON_amp_couple_synth": 2.1654023354521146e-06,
+     "ON_rapport_au_couple": 0.047667274073943174,
+     "ON_bruit_moyen_Tstar_pm": 1.0793785861045766e-07,
+     "ON_rapport_au_bruit": 0.9562801035071871,
+     "DEUX_amp_reelle_a_Tstar": 3.887436363791186e-06,
+     "DEUX_cond": 72.49313329925435,
+     "DEUX_rapport_au_couple_exact": 2.7710605671992607,
+     "DEUX_bruit_moyen": 3.498213160737102e-06,
+     "DEUX_rapport_au_bruit": 1.1112634322638222
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2574030501852157e-07,
+     "ON_amp_couple_synth": 2.2388416663218486e-06,
+     "ON_rapport_au_couple": 0.056163107427376936,
+     "ON_bruit_moyen_Tstar_pm": 1.2232029359179045e-07,
+     "ON_rapport_au_bruit": 1.0279594769298417,
+     "DEUX_amp_reelle_a_Tstar": 1.6365542691611583e-06,
+     "DEUX_cond": 62.412852138531214,
+     "DEUX_rapport_au_couple_exact": 1.1665762669697783,
+     "DEUX_bruit_moyen": 1.6984109910889008e-06,
+     "DEUX_rapport_au_bruit": 0.9635796504778361
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.2846296671151907e-08,
+     "ON_amp_couple_synth": 2.336559265676248e-06,
+     "ON_rapport_au_couple": 0.02261714369819638,
+     "ON_bruit_moyen_Tstar_pm": 5.8861083200739036e-08,
+     "ON_rapport_au_bruit": 0.8978138660976662,
+     "DEUX_amp_reelle_a_Tstar": 2.483353389002761e-06,
+     "DEUX_cond": 68.48866332268017,
+     "DEUX_rapport_au_couple_exact": 1.7701955753624368,
+     "DEUX_bruit_moyen": 2.43007162442825e-06,
+     "DEUX_rapport_au_bruit": 1.0219260058176463
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.726315628256077e-08,
+     "ON_amp_couple_synth": 2.289462135244383e-06,
+     "ON_rapport_au_couple": 0.033747295966663156,
+     "ON_bruit_moyen_Tstar_pm": 5.9076005407069275e-08,
+     "ON_rapport_au_bruit": 1.3078602006037996,
+     "DEUX_amp_reelle_a_Tstar": 1.6339582248122997e-07,
+     "DEUX_cond": 29.09214756575925,
+     "DEUX_rapport_au_couple_exact": 0.1164725742497448,
+     "DEUX_bruit_moyen": 6.600563266255921e-07,
+     "DEUX_rapport_au_bruit": 0.24754830139506262
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.1,
+   "monde": "REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "ON_amp_reelle_a_Tstar": 8.356254684781966e-08,
+     "ON_amp_couple_synth": 2.446251835790528e-06,
+     "ON_rapport_au_couple": 0.03415942121135524,
+     "ON_bruit_moyen_Tstar_pm": 7.760541856823152e-08,
+     "ON_rapport_au_bruit": 1.0767617569686911,
+     "DEUX_amp_reelle_a_Tstar": 8.615260676902118e-07,
+     "DEUX_cond": 59.77405878680129,
+     "DEUX_rapport_au_couple_exact": 0.6141170425084574,
+     "DEUX_bruit_moyen": 1.114831438903496e-06,
+     "DEUX_rapport_au_bruit": 0.7727859455933309
+    },
+    {
+     "portee": "bloc1",
+     "ON_amp_reelle_a_Tstar": 1.0321882660435258e-07,
+     "ON_amp_couple_synth": 2.7432429155203393e-06,
+     "ON_rapport_au_couple": 0.03762657182868328,
+     "ON_bruit_moyen_Tstar_pm": 1.0793785861045766e-07,
+     "ON_rapport_au_bruit": 0.9562801035071871,
+     "DEUX_amp_reelle_a_Tstar": 2.707903870036096e-06,
+     "DEUX_cond": 73.99986184015987,
+     "DEUX_rapport_au_couple_exact": 1.9302607064720245,
+     "DEUX_bruit_moyen": 2.4294639618937454e-06,
+     "DEUX_rapport_au_bruit": 1.1146096062792836
+    },
+    {
+     "portee": "bloc2",
+     "ON_amp_reelle_a_Tstar": 1.2574030501852157e-07,
+     "ON_amp_couple_synth": 3.0696478180488016e-06,
+     "ON_rapport_au_couple": 0.04096245317759203,
+     "ON_bruit_moyen_Tstar_pm": 1.2232029359179045e-07,
+     "ON_rapport_au_bruit": 1.0279594769298417,
+     "DEUX_amp_reelle_a_Tstar": 1.1837233142877882e-06,
+     "DEUX_cond": 76.47332503407637,
+     "DEUX_rapport_au_couple_exact": 0.8437871913355975,
+     "DEUX_bruit_moyen": 1.242134757169957e-06,
+     "DEUX_rapport_au_bruit": 0.9529749549756971
+    },
+    {
+     "portee": "bloc3",
+     "ON_amp_reelle_a_Tstar": 5.2846296671151907e-08,
+     "ON_amp_couple_synth": 3.5207396884390167e-06,
+     "ON_rapport_au_couple": 0.01500999828095279,
+     "ON_bruit_moyen_Tstar_pm": 5.8861083200739036e-08,
+     "ON_rapport_au_bruit": 0.8978138660976662,
+     "DEUX_amp_reelle_a_Tstar": 2.1128246989825162e-06,
+     "DEUX_cond": 102.3398894547183,
+     "DEUX_rapport_au_couple_exact": 1.5060735874849098,
+     "DEUX_bruit_moyen": 2.0779227485329866e-06,
+     "DEUX_rapport_au_bruit": 1.0167965582330578
+    },
+    {
+     "portee": "global",
+     "ON_amp_reelle_a_Tstar": 7.726315628256077e-08,
+     "ON_amp_couple_synth": 3.3041942179322933e-06,
+     "ON_rapport_au_couple": 0.023383357994891323,
+     "ON_bruit_moyen_Tstar_pm": 5.9076005407069275e-08,
+     "ON_rapport_au_bruit": 1.3078602006037996,
+     "DEUX_amp_reelle_a_Tstar": 1.455703698112677e-07,
+     "DEUX_cond": 39.82915005925471,
+     "DEUX_rapport_au_couple_exact": 0.1037661521084742,
+     "DEUX_bruit_moyen": 5.303018325451379e-07,
+     "DEUX_rapport_au_bruit": 0.2745047459342452
+    }
+   ]
+  }
+ ],
+ "M4": [
+  {
+   "k": 1,
+   "delta": 0.01,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.0040078276798505,
+     "decalage_calage_rad": 1.6811197266652586e-05,
+     "non_explique": 2.021055230949642e-07
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.0063690620270482,
+     "decalage_calage_rad": 4.917196833898585e-06,
+     "non_explique": 1.5192517914153214e-05
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.57888239050013,
+     "ecart_freq_a_Tstar": 0.0005000000001302851,
+     "rapport_amplitude": 2.0093092610062264,
+     "decalage_calage_rad": -0.004997352140497928,
+     "non_explique": 0.0006853479443470478
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.577382390500134,
+     "ecart_freq_a_Tstar": -0.000999999999866219,
+     "rapport_amplitude": 2.0137790284496386,
+     "decalage_calage_rad": 0.011524693360626174,
+     "non_explique": 0.0061488523637426296
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.57838239050013,
+     "ecart_freq_a_Tstar": 1.3145040611561853e-13,
+     "rapport_amplitude": 2.0093958528037574,
+     "decalage_calage_rad": -9.549030865635182e-05,
+     "non_explique": 0.0023461015364735216
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -1.5861738113187585e-05,
+     "d_calage_rad": -1.4713351984590235e-05,
+     "d_non_explique": 1.0097109770512702e-07
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.00015399935205273607,
+     "d_calage_rad": -2.6283192031153405e-05,
+     "d_non_explique": 1.5006544453410875e-05
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.0004999999999988347,
+     "d_rapport_amplitude": -0.0005172666953616734,
+     "d_calage_rad": -0.005066944802550011,
+     "d_non_explique": 0.0006850760882234352
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.0009999999999976694,
+     "d_rapport_amplitude": -3.350226521936506e-05,
+     "d_calage_rad": 0.011426325726517833,
+     "d_non_explique": 0.006148467777685851
+    },
+    {
+     "portee": "global",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.00023125648414090705,
+     "d_calage_rad": -0.0001389035682779129,
+     "d_non_explique": 0.0023426755598270343
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.05,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.57888239050013,
+     "ecart_freq_a_Tstar": 0.0005000000001302851,
+     "rapport_amplitude": 2.1013578201777396,
+     "decalage_calage_rad": -0.0023988383044890277,
+     "non_explique": 5.932989304635594e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.580382390500127,
+     "ecart_freq_a_Tstar": 0.0020000000001267892,
+     "rapport_amplitude": 2.1649471581042254,
+     "decalage_calage_rad": -0.01557228541182552,
+     "non_explique": 0.00011546282711227818
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.579882390500128,
+     "ecart_freq_a_Tstar": 0.0015000000001279545,
+     "rapport_amplitude": 2.249903020885556,
+     "decalage_calage_rad": -0.013405090960492144,
+     "non_explique": 0.0006918942078476542
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.577382390500134,
+     "ecart_freq_a_Tstar": -0.000999999999866219,
+     "rapport_amplitude": 2.355024009889259,
+     "decalage_calage_rad": 0.013699938313110907,
+     "non_explique": 0.0046930685956809715
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.57888239050013,
+     "ecart_freq_a_Tstar": 0.0005000000001302851,
+     "rapport_amplitude": 2.2457710789547347,
+     "decalage_calage_rad": -0.003931361618971076,
+     "non_explique": 0.003709432789724132
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -1.5898165679484322e-05,
+     "d_calage_rad": -1.4024767663367405e-05,
+     "d_non_explique": 5.244133260973172e-08
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.00015414275463943028,
+     "d_calage_rad": -2.4222609118525546e-05,
+     "d_non_explique": 1.1560405203558943e-05
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.0004999999999988347,
+     "d_rapport_amplitude": -0.0005254860255043958,
+     "d_calage_rad": -0.005060189114614673,
+     "d_non_explique": 0.000545791320564426
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.0009999999999976694,
+     "d_rapport_amplitude": -6.2385022006061774e-06,
+     "d_calage_rad": 0.011479004095309017,
+     "d_non_explique": 0.004497095084940561
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0004999999999988347,
+     "d_rapport_amplitude": -0.0001842020078175466,
+     "d_calage_rad": 0.004699551696268928,
+     "d_non_explique": 0.0018658577887177286
+    }
+   ]
+  },
+  {
+   "k": 1,
+   "delta": 0.1,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 17.579882390500128,
+     "ecart_freq_a_Tstar": 0.0015000000001279545,
+     "rapport_amplitude": 2.4160567649503735,
+     "decalage_calage_rad": -0.006679321257327241,
+     "non_explique": 0.0007911439209508098
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 17.58588239050014,
+     "ecart_freq_a_Tstar": 0.00750000000013884,
+     "rapport_amplitude": 2.687967125537141,
+     "decalage_calage_rad": -0.05860612727316546,
+     "non_explique": 0.0012668581525868694
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 17.582382390500122,
+     "ecart_freq_a_Tstar": 0.004000000000122128,
+     "rapport_amplitude": 3.06459952750553,
+     "decalage_calage_rad": -0.034609255791765416,
+     "non_explique": 0.0018859597706362141
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 17.577382390500134,
+     "ecart_freq_a_Tstar": -0.000999999999866219,
+     "rapport_amplitude": 3.54739389258265,
+     "decalage_calage_rad": 0.018531761263211967,
+     "non_explique": 0.003885837828736638
+    },
+    {
+     "portee": "global",
+     "freq_lue": 17.580882390500125,
+     "ecart_freq_a_Tstar": 0.002500000000125624,
+     "rapport_amplitude": 3.0535581941061407,
+     "decalage_calage_rad": -0.021264479815360737,
+     "non_explique": 0.02071405597144249
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -1.5987187677257708e-05,
+     "d_calage_rad": -1.2182206044254913e-05,
+     "d_non_explique": -6.089577131440649e-08
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.0001545249785195324,
+     "d_calage_rad": -1.9220364036703907e-05,
+     "d_non_explique": 4.615468874424877e-06
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.0004999999999988347,
+     "d_rapport_amplitude": -0.0005532281570972408,
+     "d_calage_rad": -0.005046009699200264,
+     "d_non_explique": 0.0002928282056327003
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.0004999999999988347,
+     "d_rapport_amplitude": -5.784930034957725e-05,
+     "d_calage_rad": 0.005704029518201297,
+     "d_non_explique": 0.00197290497568392
+    },
+    {
+     "portee": "global",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.00023361938262222992,
+     "d_calage_rad": -9.098376474562728e-05,
+     "d_non_explique": 0.0009694952870595852
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.01,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.004103703805393,
+     "decalage_calage_rad": 1.9427174183429496e-05,
+     "non_explique": 1.0162179225892132e-06
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.006292430040188,
+     "decalage_calage_rad": 2.9080721881484934e-06,
+     "non_explique": 0.00012827324804554063
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.37107697799985,
+     "ecart_freq_a_Tstar": -0.0010000000001539888,
+     "rapport_amplitude": 2.009110751770995,
+     "decalage_calage_rad": 0.009259253860180111,
+     "non_explique": 0.005858311872574018
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.37357697799986,
+     "ecart_freq_a_Tstar": 0.0014999999998579483,
+     "rapport_amplitude": 2.011832455244391,
+     "decalage_calage_rad": -0.017101139358261207,
+     "non_explique": 0.051209907977506464
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.0087204485493544,
+     "decalage_calage_rad": -1.8496766624461169e-06,
+     "non_explique": 0.01998830544881225
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": 6.191676059330575e-05,
+     "d_calage_rad": 5.250669534226094e-07,
+     "d_non_explique": 9.212686138404536e-07
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.0003337901247610908,
+     "d_calage_rad": -3.242916713283724e-05,
+     "d_non_explique": 0.00012808817295095754
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.0010000000000047748,
+     "d_rapport_amplitude": -0.0008217039822748795,
+     "d_calage_rad": 0.0092319182435647,
+     "d_non_explique": 0.005858044790889916
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": 0.0015000000000071623,
+     "d_rapport_amplitude": -0.001977113282480847,
+     "d_calage_rad": -0.017127728796594348,
+     "d_non_explique": 0.051209543009160585
+    },
+    {
+     "portee": "global",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.0009779980142758937,
+     "d_calage_rad": -2.9757444000882115e-05,
+     "d_non_explique": 0.019984974422128432
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.05,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.372576977999856,
+     "ecart_freq_a_Tstar": 0.0004999999998531734,
+     "rapport_amplitude": 2.1019204234633087,
+     "decalage_calage_rad": -0.002730772845792125,
+     "non_explique": 5.6015072446680136e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.370576977999846,
+     "ecart_freq_a_Tstar": -0.0015000000001563762,
+     "rapport_amplitude": 2.16770138144125,
+     "decalage_calage_rad": 0.012954754965420713,
+     "non_explique": 0.00020995732298245695
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.37107697799985,
+     "ecart_freq_a_Tstar": -0.0010000000001539888,
+     "rapport_amplitude": 2.2525180902805455,
+     "decalage_calage_rad": 0.009944693822227511,
+     "non_explique": 0.004808242760399817
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.37307697799986,
+     "ecart_freq_a_Tstar": 0.0009999999998555609,
+     "rapport_amplitude": 2.3529817351270976,
+     "decalage_calage_rad": -0.010733180849792136,
+     "non_explique": 0.038111921768115065
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.37207697799985,
+     "ecart_freq_a_Tstar": -1.4921397450962104e-13,
+     "rapport_amplitude": 2.2469049265986376,
+     "decalage_calage_rad": 0.0006257923896450345,
+     "non_explique": 0.01774014101482757
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": 6.193631165407609e-05,
+     "d_calage_rad": 4.938094576556993e-07,
+     "d_non_explique": 3.995448506488586e-07
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.0003337710041835251,
+     "d_calage_rad": -3.002850270274887e-05,
+     "d_non_explique": 0.00010619300834135981
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.0010000000000047748,
+     "d_rapport_amplitude": -0.0008158137929710207,
+     "d_calage_rad": 0.009310889394569342,
+     "d_non_explique": 0.004664611470590163
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": 0.0010000000000047748,
+     "d_rapport_amplitude": -0.0019616224522933656,
+     "d_calage_rad": -0.01133336910208179,
+     "d_non_explique": 0.037925944458156
+    },
+    {
+     "portee": "global",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.000978035246293807,
+     "d_calage_rad": -2.633128419490859e-05,
+     "d_non_explique": 0.015947933081399523
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "delta": 0.1,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 51.37407697799986,
+     "ecart_freq_a_Tstar": 0.0019999999998603357,
+     "rapport_amplitude": 2.4181123352965246,
+     "decalage_calage_rad": -0.011101750570205187,
+     "non_explique": 0.0007412720013550977
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 51.366076977999874,
+     "ecart_freq_a_Tstar": -0.006000000000128125,
+     "rapport_amplitude": 2.7006502519602167,
+     "decalage_calage_rad": 0.051557822905889845,
+     "non_explique": 0.0013156445740982736
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 51.370576977999846,
+     "ecart_freq_a_Tstar": -0.0015000000001563762,
+     "rapport_amplitude": 3.0774943918521225,
+     "decalage_calage_rad": 0.016537976150649634,
+     "non_explique": 0.004057614950516153
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 51.372576977999856,
+     "ecart_freq_a_Tstar": 0.0004999999998531734,
+     "rapport_amplitude": 3.5448440639494807,
+     "decalage_calage_rad": -0.003729445079012586,
+     "non_explique": 0.018798046285591563
+    },
+    {
+     "portee": "global",
+     "freq_lue": 51.372576977999856,
+     "ecart_freq_a_Tstar": 0.0004999999998531734,
+     "rapport_amplitude": 3.061034907498591,
+     "decalage_calage_rad": -0.0027903953114315925,
+     "non_explique": 0.02745080279508616
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": 6.19948318139052e-05,
+     "d_calage_rad": 4.1446005077591663e-07,
+     "d_non_explique": -8.394842536674219e-07
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.0005000000000023874,
+     "d_rapport_amplitude": -0.00027659851630712495,
+     "d_calage_rad": 0.004031205878411354,
+     "d_non_explique": 6.055778827995795e-05
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.0010000000000047748,
+     "d_rapport_amplitude": -0.0007950300137045119,
+     "d_calage_rad": 0.009486574442703118,
+     "d_non_explique": 0.0024978618640809636
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": 0.0010000000000047748,
+     "d_rapport_amplitude": -0.0019885205492911062,
+     "d_calage_rad": -0.011487200631589917,
+     "d_non_explique": 0.016982645864621504
+    },
+    {
+     "portee": "global",
+     "d_freq": 0.0,
+     "d_rapport_amplitude": -0.0009777055823079195,
+     "d_calage_rad": -1.858928195601524e-05,
+     "d_non_explique": 0.008304678825385992
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.01,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.14752507349885,
+     "ecart_freq_a_Tstar": 0.0004999999988513082,
+     "rapport_amplitude": 2.0074989846617735,
+     "decalage_calage_rad": -0.002841077915780368,
+     "non_explique": 5.444124648834592e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.1455250734989,
+     "ecart_freq_a_Tstar": -0.001500000001101398,
+     "rapport_amplitude": 2.007950580107376,
+     "decalage_calage_rad": 0.0119478568937593,
+     "non_explique": 0.0032605550908386682
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.15202507349875,
+     "ecart_freq_a_Tstar": 0.004999999998744897,
+     "rapport_amplitude": 2.0076509373259857,
+     "decalage_calage_rad": -0.04596118460121789,
+     "non_explique": 0.11404650347486534
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14102507349878,
+     "ecart_freq_a_Tstar": -0.006000000001222361,
+     "rapport_amplitude": 2.0141666073633924,
+     "decalage_calage_rad": 0.062335353922403046,
+     "non_explique": 0.5307791240801905
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.1450250734989,
+     "ecart_freq_a_Tstar": -0.0020000000010895747,
+     "rapport_amplitude": 2.0102793334881826,
+     "decalage_calage_rad": 0.018183756259915546,
+     "non_explique": 0.33241878866727337
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0004999999999881766,
+     "d_rapport_amplitude": 0.003097497101680613,
+     "d_calage_rad": -0.0028638556109743456,
+     "d_non_explique": 5.436305938266717e-05
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.0014999999999645297,
+     "d_rapport_amplitude": 0.0012140491830563427,
+     "d_calage_rad": 0.011948588700927227,
+     "d_non_explique": 0.003260390493213472
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.004999999999881766,
+     "d_rapport_amplitude": -0.0022387663244036737,
+     "d_calage_rad": -0.045945533144188797,
+     "d_non_explique": 0.11404623817212256
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.0060000000000854925,
+     "d_rapport_amplitude": 0.00035359787515876206,
+     "d_calage_rad": 0.06233402404834525,
+     "d_non_explique": 0.5307787544020887
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0019999999999527063,
+     "d_rapport_amplitude": -0.00018338918356786138,
+     "d_calage_rad": 0.018181790915908744,
+     "d_non_explique": 0.33241610876450245
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.05,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.1450250734989,
+     "ecart_freq_a_Tstar": -0.0020000000010895747,
+     "rapport_amplitude": 2.1142533761075164,
+     "decalage_calage_rad": 0.014269524848441602,
+     "non_explique": 9.952142054370228e-05
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.1460250734989,
+     "ecart_freq_a_Tstar": -0.0010000000011132215,
+     "rapport_amplitude": 2.171942278870179,
+     "decalage_calage_rad": 0.007868958898535044,
+     "non_explique": 0.0028839906183797392
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.15152507349876,
+     "ecart_freq_a_Tstar": 0.004499999998756721,
+     "rapport_amplitude": 2.2499801376448527,
+     "decalage_calage_rad": -0.04176921582653888,
+     "non_explique": 0.09307788457021748
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14202507349876,
+     "ecart_freq_a_Tstar": -0.005000000001246008,
+     "rapport_amplitude": 2.355376156484076,
+     "decalage_calage_rad": 0.05183199278161075,
+     "non_explique": 0.45278019011036696
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.1450250734989,
+     "ecart_freq_a_Tstar": -0.0020000000010895747,
+     "rapport_amplitude": 2.2674542810702825,
+     "decalage_calage_rad": 0.01858430629182278,
+     "non_explique": 0.2820341712723513
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0004999999999881766,
+     "d_rapport_amplitude": 0.0030963584068590677,
+     "d_calage_rad": -0.002888765547195535,
+     "d_non_explique": 5.4707377413643066e-05
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.0009999999999763531,
+     "d_rapport_amplitude": 0.001215640961270914,
+     "d_calage_rad": 0.007886200211587938,
+     "d_non_explique": 0.0027912929897725425
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.004499999999893589,
+     "d_rapport_amplitude": -0.0022416046619833097,
+     "d_calage_rad": -0.04140603051971227,
+     "d_non_explique": 0.09293509679579193
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.005000000000109139,
+     "d_rapport_amplitude": 0.00034121173535606175,
+     "d_calage_rad": 0.051801833714196624,
+     "d_non_explique": 0.45259180969376755
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0014999999999645297,
+     "d_rapport_amplitude": -0.00018444004303619366,
+     "d_calage_rad": 0.013442606245621238,
+     "d_non_explique": 0.28060846636983383
+    }
+   ]
+  },
+  {
+   "k": 100,
+   "delta": 0.1,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 237.13802507349885,
+     "ecart_freq_a_Tstar": -0.00900000000115142,
+     "rapport_amplitude": 2.4603337146792574,
+     "decalage_calage_rad": 0.062232204574430516,
+     "non_explique": 0.0006402464844860178
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 237.14652507349888,
+     "ecart_freq_a_Tstar": -0.000500000001125045,
+     "rapport_amplitude": 2.7137079499406958,
+     "decalage_calage_rad": 0.0037999495226876006,
+     "non_explique": 0.0029104171031829607
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 237.15052507349878,
+     "ecart_freq_a_Tstar": 0.0034999999987803676,
+     "rapport_amplitude": 3.070988532701688,
+     "decalage_calage_rad": -0.03360316373270118,
+     "non_explique": 0.0535363101191233
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 237.14402507349894,
+     "ecart_freq_a_Tstar": -0.003000000001065928,
+     "rapport_amplitude": 3.547550822079873,
+     "decalage_calage_rad": 0.03077788694027616,
+     "non_explique": 0.2682401647921442
+    },
+    {
+     "portee": "global",
+     "freq_lue": 237.1450250734989,
+     "ecart_freq_a_Tstar": -0.0020000000010895747,
+     "rapport_amplitude": 3.1493403936231137,
+     "decalage_calage_rad": 0.01947181411797154,
+     "non_explique": 0.17901374947424709
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.0004999999999881766,
+     "d_rapport_amplitude": 0.003092425681382238,
+     "d_calage_rad": -0.0029547465420129287,
+     "d_non_explique": 5.3377804360099645e-05
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.0009999999999763531,
+     "d_rapport_amplitude": 0.0012142884301300505,
+     "d_calage_rad": 0.007958766335439899,
+     "d_non_explique": 0.0017943301495029207
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": 0.0029999999999290594,
+     "d_rapport_amplitude": -0.002266418640540113,
+     "d_calage_rad": -0.02742705842793054,
+     "d_non_explique": 0.051982831794164186
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.0029999999999290594,
+     "d_rapport_amplitude": 0.0003164228565069038,
+     "d_calage_rad": 0.030682347007678412,
+     "d_non_explique": 0.2664010474432691
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0009999999999763531,
+     "d_rapport_amplitude": -0.0001834410803662756,
+     "d_calage_rad": 0.00900665872992111,
+     "d_non_explique": 0.16408818582728424
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.01,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.9635036350019,
+     "ecart_freq_a_Tstar": 0.044000000001915396,
+     "rapport_amplitude": 1.9166619362254442,
+     "decalage_calage_rad": -0.289686119721227,
+     "non_explique": 0.08550792582594702
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.798003635001,
+     "ecart_freq_a_Tstar": -0.12149999999905958,
+     "rapport_amplitude": 2.0608793318654275,
+     "decalage_calage_rad": 0.9860206252975069,
+     "non_explique": 0.3558410794650926
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.878503635001,
+     "ecart_freq_a_Tstar": -0.04099999999903048,
+     "rapport_amplitude": 1.9062305002107929,
+     "decalage_calage_rad": 0.37336346655094016,
+     "non_explique": 0.8666811083529733
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.8525036350018,
+     "ecart_freq_a_Tstar": -0.06699999999818829,
+     "rapport_amplitude": 1.9774654948695904,
+     "decalage_calage_rad": 0.7682127664504275,
+     "non_explique": 0.9772250017235968
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.9155036350003,
+     "ecart_freq_a_Tstar": -0.003999999999678039,
+     "rapport_amplitude": 1.9557970645774272,
+     "decalage_calage_rad": 0.01651941037316191,
+     "non_explique": 0.9645901960815771
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.04400000000077853,
+     "d_rapport_amplitude": -0.08782742940290245,
+     "d_calage_rad": -0.28971615169721665,
+     "d_non_explique": 0.08550786376805752
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.12150000000019645,
+     "d_rapport_amplitude": 0.05366833553047412,
+     "d_calage_rad": 0.986021301023825,
+     "d_non_explique": 0.3558409595267509
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.04100000000016735,
+     "d_rapport_amplitude": -0.1038410089377686,
+     "d_calage_rad": 0.3733773879236586,
+     "d_non_explique": 0.8666808652179041
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.06699999999932515,
+     "d_rapport_amplitude": -0.036363354721832275,
+     "d_calage_rad": 0.7682106938575363,
+     "d_non_explique": 0.9772246307907279
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.004000000000814907,
+     "d_rapport_amplitude": -0.05621832528612969,
+     "d_calage_rad": 0.016525126802493004,
+     "d_non_explique": 0.9645886953794165
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.05,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.9625036350017,
+     "ecart_freq_a_Tstar": 0.04300000000171167,
+     "rapport_amplitude": 2.025321571890258,
+     "decalage_calage_rad": -0.2826102818699088,
+     "non_explique": 0.0772359183023914
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.8065036350006,
+     "ecart_freq_a_Tstar": -0.11299999999937427,
+     "rapport_amplitude": 2.23626676969293,
+     "decalage_calage_rad": 0.9177875456042811,
+     "non_explique": 0.31944025048970415
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.884003635002,
+     "ecart_freq_a_Tstar": -0.03549999999790998,
+     "rapport_amplitude": 2.1529361699519076,
+     "decalage_calage_rad": 0.3224545642328397,
+     "non_explique": 0.8359748331059822
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.8625036350018,
+     "ecart_freq_a_Tstar": -0.05699999999819738,
+     "rapport_amplitude": 2.318855054120816,
+     "decalage_calage_rad": 0.6539446075420007,
+     "non_explique": 0.9689477754712507
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.9165036350005,
+     "ecart_freq_a_Tstar": -0.002999999999474312,
+     "rapport_amplitude": 2.2516674879805345,
+     "decalage_calage_rad": 0.00913116857054582,
+     "non_explique": 0.9536039112304955
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.042000000000371074,
+     "d_rapport_amplitude": -0.08782956766913408,
+     "d_calage_rad": -0.27664246255617664,
+     "d_non_explique": 0.07720002143105364
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.11150000000020555,
+     "d_rapport_amplitude": 0.05335814416602602,
+     "d_calage_rad": 0.9050802955615,
+     "d_non_explique": 0.3193735361719523
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.03549999999904685,
+     "d_rapport_amplitude": -0.10400949412836669,
+     "d_calage_rad": 0.3227773483775541,
+     "d_non_explique": 0.8358444051392457
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.05699999999933425,
+     "d_rapport_amplitude": -0.03659838542419003,
+     "d_calage_rad": 0.6538978517434544,
+     "d_non_explique": 0.9687588126348805
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0030000000006111804,
+     "d_rapport_amplitude": -0.05630797850468472,
+     "d_calage_rad": 0.009261269456059687,
+     "d_non_explique": 0.9528231893390299
+    }
+   ]
+  },
+  {
+   "k": 1000,
+   "delta": 0.1,
+   "monde": "SYNTHETIQUE_SUR_REEL",
+   "lectures": [
+    {
+     "portee": "bloc0",
+     "freq_lue": 1419.959003635001,
+     "ecart_freq_a_Tstar": 0.039500000000998625,
+     "rapport_amplitude": 2.3778457929660823,
+     "decalage_calage_rad": -0.25810219619376845,
+     "non_explique": 0.057500699029039315
+    },
+    {
+     "portee": "bloc1",
+     "freq_lue": 1419.8270036350007,
+     "ecart_freq_a_Tstar": -0.0924999999992906,
+     "rapport_amplitude": 2.8180479821287725,
+     "decalage_calage_rad": 0.7530791997271858,
+     "non_explique": 0.22874124161725362
+    },
+    {
+     "portee": "bloc2",
+     "freq_lue": 1419.8950036350002,
+     "ecart_freq_a_Tstar": -0.024499999999761712,
+     "rapport_amplitude": 2.9901030210523576,
+     "decalage_calage_rad": 0.2210564756439181,
+     "non_explique": 0.7255441059351608
+    },
+    {
+     "portee": "bloc3",
+     "freq_lue": 1419.8820036350016,
+     "ecart_freq_a_Tstar": -0.037499999998317435,
+     "rapport_amplitude": 3.512160879413605,
+     "decalage_calage_rad": 0.4308618007845976,
+     "non_explique": 0.9315247257444006
+    },
+    {
+     "portee": "global",
+     "freq_lue": 1419.918503635001,
+     "ecart_freq_a_Tstar": -0.0009999999990668584,
+     "rapport_amplitude": 3.2744353504696284,
+     "decalage_calage_rad": -0.005625864396521662,
+     "non_explique": 0.9067814108145609
+    }
+   ],
+   "ecart_a_M2": [
+    {
+     "portee": "bloc0",
+     "d_freq": 0.03599999999914871,
+     "d_rapport_amplitude": -0.08775777675614993,
+     "d_calage_rad": -0.2372807709185593,
+     "d_non_explique": 0.0570330371890061
+    },
+    {
+     "portee": "bloc1",
+     "d_freq": -0.08799999999951069,
+     "d_rapport_amplitude": 0.052630160086547306,
+     "d_calage_rad": 0.7149258920248852,
+     "d_non_explique": 0.2279552847454197
+    },
+    {
+     "portee": "bloc2",
+     "d_freq": -0.02450000000089858,
+     "d_rapport_amplitude": -0.10436696198161588,
+     "d_calage_rad": 0.22212108338354689,
+     "d_non_explique": 0.7241354530546972
+    },
+    {
+     "portee": "bloc3",
+     "d_freq": -0.03699999999935244,
+     "d_rapport_amplitude": -0.03705207301178781,
+     "d_calage_rad": 0.42483249101444476,
+     "d_non_explique": 0.9296811707745257
+    },
+    {
+     "portee": "global",
+     "d_freq": -0.0015000000003055902,
+     "d_rapport_amplitude": -0.05648712751741414,
+     "d_calage_rad": 0.0002993831730573205,
+     "d_non_explique": 0.8989224199405192
+    }
+   ]
+  }
+ ],
+ "T_etoiles": [
+  {
+   "k": 1,
+   "T": 17.5783823905,
+   "espacement": 6.887314496999998,
+   "dist_plus_proche": 3.443657248499999
+  },
+  {
+   "k": 10,
+   "T": 51.372076978,
+   "espacement": 3.1964889999999997,
+   "dist_plus_proche": 1.5982444999999998
+  },
+  {
+   "k": 100,
+   "T": 237.1470250735,
+   "espacement": 1.2455908150000141,
+   "dist_plus_proche": 0.6227954075000071
+  },
+  {
+   "k": 1000,
+   "T": 1419.919503635,
+   "espacement": 0.9940453780000098,
+   "dist_plus_proche": 0.4970226890000049
+  }
+ ],
+ "duree_s": 31.3
+}

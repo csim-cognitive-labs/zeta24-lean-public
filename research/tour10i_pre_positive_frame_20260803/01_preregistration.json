@@ -1,0 +1,95 @@
+{
+  "campaign": "tour10i_pre_positive_frame_20260803",
+  "terminal_target": "FINITE_HEIGHT_POSITIVE_FRAME_PRIME_ZERO_BRIDGE",
+  "starting_main_sha": "b06f06ce548cc3237b1f8ec92b38d046e638ae91",
+  "historical_sha": "773b7cb539b3d12d4c450201fa0e74e491782398",
+  "python": "PYTHONPATH=. ./venv/bin/python",
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "stage_dps": {
+    "stage0": 80,
+    "stage1": 100,
+    "stage2": 150
+  },
+  "canonical_inputs": {
+    "zero_manifest": "validation/riemann_zeta_alignment_p4/ZETA_ZERO_MANIFEST.json",
+    "zero_provenance": "validation/riemann_zeta_alignment_p4/ZETA_ZERO_PROVENANCE.md",
+    "prime_census": "validation/p4_autoresearch_prime/p4_structured_family_scale_campaign_009/prime_gap_census_N1000000.json"
+  },
+  "windows": {
+    "primary": {
+      "name": "fejer_triangular",
+      "reason": "positive compact window; its Fourier transform is a squared sinc envelope with stronger tail suppression than a rectangular window"
+    },
+    "control_1": {
+      "name": "hann",
+      "reason": "historical smooth-window control"
+    },
+    "control_2": {
+      "name": "rectangular",
+      "reason": "sharp-window negative/control baseline"
+    }
+  },
+  "stage0": {
+    "zero_counts": [10],
+    "prime_limit": 20000,
+    "deltas": ["0", "0.01", "0.05"],
+    "A_L_grid": [
+      {"A": "4.0", "L": "4.0"},
+      {"A": "5.0", "L": "6.0"}
+    ],
+    "cluster_sizes": [1, 2, 3],
+    "scale_factors": [3, 4, 5]
+  },
+  "stage1": {
+    "zero_counts": [25, 50, 100],
+    "prime_limit": 1000000,
+    "deltas": ["0", "0.005", "0.01", "0.02", "0.05", "0.10"],
+    "A_L_grid": [
+      {"A": "4.0", "L": "4.0"},
+      {"A": "5.0", "L": "6.0"},
+      {"A": "6.0", "L": "8.0"}
+    ],
+    "cluster_sizes": [1, 2, 3, 5, 10],
+    "scale_factors": [3, 4, 5]
+  },
+  "normalization": {
+    "zero_mode": "phi_rho(U) = -multiplicity * exp(rho * U) / (rho * (rho + 1))",
+    "source": "Lean nontrivialZeroResidueTerm and Perron.f",
+    "individual_complex_rows": true,
+    "two_re_projection_forbidden": true
+  },
+  "gram": {
+    "definition": "G_{rho,sigma}=integral_A^{A+L} w_{A,L}(U) phi_rho(U) conjugate(phi_sigma(U)) dU",
+    "quadrature": "closed form for exponential integrals where possible; mpmath fallback",
+    "psd_is_not_the_question": true
+  },
+  "controls": [
+    "C0_real_prime_order",
+    "C1_permute_gaps_multiset",
+    "C2_permute_grammar_labels_counts",
+    "C3_block_permutation_local_distribution",
+    "C4_permute_mode_phases",
+    "C5_permute_zero_heights_keep_amplitudes",
+    "C6_synthetic_orbit_missing_reflection_partner",
+    "C7_scale_factor_3",
+    "C8_scale_factor_5",
+    "C9_artificial_near_collision_frequencies"
+  ],
+  "stop_rules": [
+    "STOP_U1_FRAME",
+    "STOP_POSITIVE_DEFECT",
+    "STOP_U2_PRIME",
+    "STOP_SCALE_FOUR",
+    "STOP_CIRCULAR"
+  ],
+  "forbidden_claims": {
+    "riemann_hypothesis_proved": false,
+    "synthetic_points_are_zeta_zeros": false,
+    "k3_finite_height_unsmoothing_started": false
+  }
+}

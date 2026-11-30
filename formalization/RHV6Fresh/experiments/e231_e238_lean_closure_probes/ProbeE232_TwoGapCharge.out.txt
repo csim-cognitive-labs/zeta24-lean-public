@@ -1,0 +1,48 @@
+experiments/e231_e238_lean_closure_probes/ProbeE232_TwoGapCharge.lean:26:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hCharge :
+  (1 / 2 - rZeroRadialPosition p.zLaterMember) * Real.log (↑3 ^ 2 / (↑2 * ↑5)) = 0 ↔
+    1 / 2 - rZeroRadialPosition p.zLaterMember = 0
+hNe : ∀ {p q r : ℕ}, Nat.Prime p → Nat.Prime q → Nat.Prime r → p ≠ q → q ≠ r → Real.log (↑q ^ 2 / (↑p * ↑r)) ≠ 0
+hProduct :
+  ∀ (a e l b : TrueZero) {M₁ M₂ M₃ d : ℝ},
+    0 < M₁ →
+      0 < M₂ →
+        0 < M₃ →
+          rZeroRadialPosition ↑e = 1 / 2 - d →
+            rZeroRadialPosition ↑l = 1 / 2 + d →
+              energyRatio a e M₁ * energyRatio e l M₂ * energyRatio l b M₃ =
+                M₁ ^ (1 / 2 - rZeroRadialPosition ↑a) * M₃ ^ (rZeroRadialPosition ↑b - 1 / 2) *
+                    (‖zeroPoint a‖ / ‖zeroPoint b‖) *
+                  (M₂ ^ 2 / (M₁ * M₃)) ^ d
+⊢ (1 / 2 - rZeroRadialPosition p.zLaterMember) * Real.log (↑3 ^ 2 / (↑2 * ↑5)) = 0
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hCharge :
+  (1 / 2 - rZeroRadialPosition p.zLaterMember) * Real.log (↑3 ^ 2 / (↑2 * ↑5)) = 0 ↔
+    1 / 2 - rZeroRadialPosition p.zLaterMember = 0
+hNe : ∀ {p q r : ℕ}, Nat.Prime p → Nat.Prime q → Nat.Prime r → p ≠ q → q ≠ r → Real.log (↑q ^ 2 / (↑p * ↑r)) ≠ 0
+hProduct :
+  ∀ (a e l b : TrueZero) {M₁ M₂ M₃ d : ℝ},
+    0 < M₁ →
+      0 < M₂ →
+        0 < M₃ →
+          rZeroRadialPosition ↑e = 1 / 2 - d →
+            rZeroRadialPosition ↑l = 1 / 2 + d →
+              energyRatio a e M₁ * energyRatio e l M₂ * energyRatio l b M₃ =
+                M₁ ^ (1 / 2 - rZeroRadialPosition ↑a) * M₃ ^ (rZeroRadialPosition ↑b - 1 / 2) *
+                    (‖zeroPoint a‖ / ‖zeroPoint b‖) *
+                  (M₂ ^ 2 / (M₁ * M₃)) ^ d
+⊢ (1 / 2 - rZeroRadialPosition p.zLaterMember) * Real.log (↑3 ^ 2 / (↑2 * ↑5)) = 0
+EXIT=1

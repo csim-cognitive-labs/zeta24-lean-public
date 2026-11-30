@@ -1,0 +1,10 @@
+{
+  "dwell_character_variation": "propext, Classical.choice, Quot.sound",
+  "prime_orientation_mass_bound": "propext,\n Classical.choice,\n Quot.sound",
+  "prime_dwell_character_mass_bound": "propext,\n Classical.choice,\n Quot.sound",
+  "passage_magnitude_radial_ledger": "propext,\n Classical.choice,\n Quot.sound",
+  "occurrence_expected_cells_separated": "propext,\n Classical.choice,\n Quot.sound",
+  "cell_separation_with_exact_synchronization": "propext,\n Classical.choice,\n Quot.sound",
+  "chain_states_match": "propext, Classical.choice, Quot.sound",
+  "spectral_dwell_character_variation": "propext,\n Classical.choice,\n Quot.sound"
+}

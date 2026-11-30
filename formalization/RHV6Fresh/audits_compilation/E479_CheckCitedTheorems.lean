@@ -1,0 +1,44 @@
+import RHV6Fresh.Terminal.GrammarWeightedG4
+import RHV6Fresh.Terminal.GrammarDwellDecomposition
+import RHV6Fresh.Terminal.GrammarContactStability
+import RHV6Fresh.Terminal.TangentialInversion
+import RHV6Fresh.Terminal.ContactRealValue
+import RHV6Fresh.Terminal.ContactsFromGapsInversion
+import RHV6Fresh.Terminal.PairWordInversion
+import RHV6Fresh.Terminal.TowerMeetings
+import RHV6Fresh.Terminal.TransportAtSharedPrime
+import RHV6Fresh.Terminal.PairBreakAtPrime
+import RHV6Fresh.Terminal.PairBreakOfZero
+import RHV6Fresh.Terminal.PairMeetingImposition
+import RHV6Fresh.Terminal.MeetingRegimeFinite
+import RHV6Fresh.Terminal.BreakMechanismOnLine
+import RHV6Fresh.Terminal.TentBreakObligation
+import RHV6Fresh.Terminal.CellAreaTent
+
+#print axioms RHV6Fresh.AstraGrammarG4.weighted_orientation_identity
+#print axioms RHV6Fresh.AstraGrammarG4.weighted_orientation_variation_bound
+#print axioms RHV6Fresh.dwell_decomposition
+#print axioms RHV6Fresh.G4.weighted_orientation_identity
+#print axioms RHV6Fresh.reconstructedBalance_abs_le_one
+#print axioms RHV6Fresh.inversion_height
+#print axioms RHV6Fresh.inversion_radial
+#print axioms RHV6Fresh.two_contacts_height_quantized
+#print axioms RHV6Fresh.contactRealValue_alternates
+#print axioms RHV6Fresh.radial_of_contact_tangent
+#print axioms RHV6Fresh.tower_of_two_contacts
+#print axioms RHV6Fresh.tower_eq_of_same_word
+#print axioms RHV6Fresh.zero_pair_words_eq_iff
+#print axioms RHV6Fresh.arrival_pair_words_dichotomy
+#print axioms RHV6Fresh.towerMeeting_iff_same_radial
+#print axioms RHV6Fresh.vonMangoldt_eq_slope_jump
+#print axioms RHV6Fresh.OffCarrier.pair_transport_exp_vonMangoldt
+#print axioms RHV6Fresh.break_amplitude_exact
+#print axioms RHV6Fresh.pair_break_ratio_unbounded
+#print axioms RHV6Fresh.zero_pair_term_ratio_unbounded
+#print axioms RHV6Fresh.pair_same_word_iff
+#print axioms RHV6Fresh.pair_value_sum_of_shifted_word
+#print axioms RHV6Fresh.two_consecutive_contacts_finite
+#print axioms RHV6Fresh.line_break_amplitude_exact
+#print axioms RHV6Fresh.break_amplitude_reads_tent
+#print axioms RHV6Fresh.pair_breakTentWeight_eq_iff
+#print axioms RHV6Fresh.localGrammarTerm_eq_tent_sum

@@ -1,0 +1,52 @@
+{
+  "status": "experimental_non_probative",
+  "tour": "10BD",
+  "object": "Riemann-J truncated reconstruction with J0 background, Mobius inversion, and cumulative addition of the first five conjugate zero pairs",
+  "rungs": [200, 1000, 5000, 10000, 20000, 50000],
+  "gammas": [
+    "14.134725141734693790457251983562470270784257115699",
+    "21.022039638771554992628479593896902777334340524903",
+    "25.010857580145688763213790992562821818659549672558",
+    "30.424876125859513210311897530584091320181560023715",
+    "32.935061587739189690662368964074903488812715603517"
+  ],
+  "principal_findings": {
+    "first_mismatch_is_not_terminal": true,
+    "each_pair_is_a_global_function_of_x_not_a_single_prime_assignment": true,
+    "five_pair_cumulative_improves_over_J0_at_every_tested_rung": true,
+    "plus_minus_one_property_persists_to_50000": false,
+    "canonical_height_order_uniformly_best_among_120_permutations": false,
+    "one_grammar_family_uniquely_carries_repairs": false,
+    "proof_of_RH": false
+  },
+  "rung_summary": [
+    {"rung":200,"J0_exact":138,"five_pair_exact":171,"J0_MAE":0.316583,"five_pair_MAE":0.140704,"five_pair_max_abs_error":1,"canonical_order_rank":7},
+    {"rung":1000,"J0_exact":517,"five_pair_exact":685,"J0_MAE":0.521522,"five_pair_MAE":0.318318,"five_pair_max_abs_error":2,"canonical_order_rank":5},
+    {"rung":5000,"J0_exact":1595,"five_pair_exact":2173,"J0_MAE":1.032206,"five_pair_MAE":0.707141,"five_pair_max_abs_error":3,"canonical_order_rank":8},
+    {"rung":10000,"J0_exact":2769,"five_pair_exact":3530,"J0_MAE":1.291129,"five_pair_MAE":0.944694,"five_pair_max_abs_error":6,"canonical_order_rank":1},
+    {"rung":20000,"J0_exact":3969,"five_pair_exact":5389,"J0_MAE":1.884594,"five_pair_MAE":1.337567,"five_pair_max_abs_error":9,"canonical_order_rank":29},
+    {"rung":50000,"J0_exact":7265,"five_pair_exact":10067,"J0_MAE":2.574651,"five_pair_MAE":1.833317,"five_pair_max_abs_error":9,"canonical_order_rank":54}
+  ],
+  "canonical_exact_count_sequences": {
+    "200": [145,156,161,163,171],
+    "1000": [570,641,670,647,685],
+    "5000": [1868,1919,2055,2050,2173],
+    "10000": [3037,3212,3342,3422,3530],
+    "20000": [4513,4660,4887,5032,5389],
+    "50000": [7843,8156,8457,9591,10067]
+  },
+  "canonical_order_ranks_among_120": {
+    "200": 7,
+    "1000": 5,
+    "5000": 8,
+    "10000": 1,
+    "20000": 29,
+    "50000": 54
+  },
+  "numeric_stability": {
+    "accelerated_engine_matches_10BC_rung_200": true,
+    "high_precision_spot_checks": 6,
+    "max_observed_abs_double_vs_60dps_difference": 1.31e-12,
+    "rounding_decision_changes": 0
+  }
+}

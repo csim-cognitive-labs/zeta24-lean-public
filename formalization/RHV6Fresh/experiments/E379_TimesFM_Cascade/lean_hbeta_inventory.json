@@ -1,0 +1,62 @@
+{
+ "imposed_contribution_eq": {
+  "file": "Terminal/GeneratedFrequency.lean",
+  "sig": "theorem imposed_contribution_eq (z : TrueZero) {x : ℝ} (hx : 1 < x) :\n    nontrivialZeroResidueTerm x (memberIndex z) = smoothedRemainder x - othersSum z x :=",
+  "hbeta": false
+ },
+ "localSynchronization": {
+  "file": "Terminal/LocalPrimeGapSynchronization.lean",
+  "sig": "theorem localSynchronization (I : PrimeGapInterval) :\n    localArithmeticTarget I = ∑' ρ : ExplicitIndex, smoothedLocalContribution ρ I :=",
+  "hbeta": false
+ },
+ "low_arrival_freezes_cascade": {
+  "file": "Terminal/CascadeContinuation.lean",
+  "sig": "theorem low_arrival_freezes_cascade {p q : TZeroPassage} (hJ : p.zLaterMember = q.zEarlierMember)\n    (hp : VerticalPassage p) (hβ : rZeroRadialPosition p.zLaterMember < 1 / 2)\n    (hE : 0 < rZeroHeight q.zEarlierMember) (hL : 0 < rZeroHeight q.zLaterMember) :\n    HorizontalPassage q ∧ ∀ k : ℤ,\n      interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ (k + 1) =\n        interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ k :=",
+  "hbeta": true
+ },
+ "off_disturbance_profile": {
+  "file": "Terminal/OnRegimeStabilityPackage.lean",
+  "sig": "theorem off_disturbance_profile (l : TrueZero) (hβ : rZeroRadialPosition l.1 < 1 / 2)\n    (p : TZeroPassage) (hJ : p.zLaterMember = l.1) (hV : VerticalPassage p) :\n    15 < rZeroHeight l.1 ∧\n    (mirrorMember l ≠ l ∧ rZeroHeight (mirrorMember l).1 = rZeroHeight l.1 ∧\n      1 / 2 < rZeroRadialPosition (mirrorMember l).1 ∧ PZeroMemberPrecedes l.1 (mirrorMember l).1) ∧\n    ((sZeroHeightFiber (rZeroHeight l.1)).Finite ∧ l.1 ∈ sZeroHeightFiber (rZeroHeight l.1) ∧\n      (mirrorMember l).1 ∈ sZeroHeightFiber (rZeroHeight l.1)) ∧\n    (∃ q : TZeroPassage, q.zEarlierMember = l.1 ∧ HorizontalPassage q ∧\n      ∃ (hE : 0 < rZeroHeight q.zEarlierMember) (hL : 0 < rZeroHeight q.zLaterMember),\n        ∀ k : ℤ, interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ (k + 1) =\n          interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ k) ∧\n    2 ≤ zeroCountDeficit (rZeroHeight l.1) ∧\n    (∀ q : TZeroPassage, rZeroHeight q.zEarlierMember = rZeroHeight l.1 → VerticalPassage q →\n      1 / 2 < rZeroRadialPosition q.zEarlierMember) :=",
+  "hbeta": true
+ },
+ "low_member_band_of_height": {
+  "file": "Terminal/ZeroFreeRegionBand.lean",
+  "sig": "theorem low_member_band_of_height (w : TrueZero) (hT : 3 < rZeroHeight w.1)\n    (hβ : rZeroRadialPosition w.1 < 1 / 2) :\n    ∃ A : ℝ, 0 < A ∧ A ≤ 1 / 2 ∧\n      A / (Real.log (rZeroHeight w.1)) ^ 9 < rZeroRadialPosition w.1 ∧\n      rZeroRadialPosition w.1 < 1 / 2 ∧ 1 / 2 < rZeroRadialPosition (mirrorMember w).1 ∧\n      rZeroRadialPosition (mirrorMember w).1 < 1 - A / (Real.log (rZeroHeight w.1)) ^ 9 :=",
+  "hbeta": true
+ },
+ "mirror_contacts_never_coincide": {
+  "file": "Terminal/HorizontalExclusion.lean",
+  "sig": "theorem mirror_contacts_never_coincide {z : TrueZero} (hβ : rZeroRadialPosition z.1 < 1 / 2)\n    (k : ℤ) : contactMinusAt (mirrorMember z) k ≠ contactMinusAt z k :=",
+  "hbeta": true
+ },
+ "mirror_amplitude_ratio": {
+  "file": "Terminal/HorizontalExclusion.lean",
+  "sig": "theorem mirror_amplitude_ratio {z : TrueZero} {q : ℝ} (hq : 0 < q) :\n    ‖zeroTerm (mirrorMember z) q‖ * ‖zeroPoint (mirrorMember z)‖ =\n      q ^ (1 - 2 * rZeroRadialPosition z.1) * (‖zeroTerm z q‖ * ‖zeroPoint z‖) :=",
+  "hbeta": false
+ },
+ "consecutivePairArithmeticChain": {
+  "file": "Terminal/ConsecutiveChainContradiction.lean",
+  "sig": "theorem consecutivePairArithmeticChain {z : TrueZero}\n    (hβ : rZeroRadialPosition z.1 < 1 / 2)\n    (hab : PZeroMembersConsecutive z.1 (mirrorMember z).1) :\n    nZeroSourceIndex (mirrorMember z).1 = nZeroSourceIndex z.1 + 1 ∧\n      occurrence (mirrorMember z) = expectedMinimumPrime z ∧\n      occurrence z < expectedMinimumPrime z ∧\n      expectedMinimumPrime z < expectedMinimumPrime (mirrorMember z) :=",
+  "hbeta": true
+ },
+ "secondTower_cell_contains_own_expected": {
+  "file": "Direct/PairTowers.lean",
+  "sig": "theorem secondTower_cell_contains_own_expected (z : TrueZero) :\n    (secondTowerOf z).lastRayContact < (expectedMinimumPrime (mirrorMember z) : ℝ) ∧\n      (expectedMinimumPrime (mirrorMember z) : ℝ) ≤ (secondTowerOf z).entryContact :=",
+  "hbeta": false
+ },
+ "dwell_character_variation": {
+  "file": "Terminal/ConstraintCorrelation.lean",
+  "sig": "theorem dwell_character_variation (n : ℕ) (s : ℕ → Bool) (w : ℕ → ℝ) :\n    |(G11 n s w - G55 n s w) -\n      ∑ i ∈ Finset.range n, (if s i then (1 : ℝ) else -1) * w i| ≤\n    (|w 0| + |w (n - 1)| +\n      ∑ i ∈ Finset.range (n - 1), |w (i + 1) - w i|) / 2 :=",
+  "hbeta": false
+ },
+ "cascadeIncrement_neg": {
+  "file": "Terminal/ZeroCascadeReading.lean",
+  "sig": "theorem cascadeIncrement_neg (e l : TrueZero) (hT : rZeroHeight e.1 < rZeroHeight l.1) (k : ℤ) :\n    cascadeIncrement e l k < 0 :=",
+  "hbeta": false
+ },
+ "arrival_meetings_inward_by_height": {
+  "file": "Terminal/GrammarTransportLaw.lean",
+  "sig": "theorem arrival_meetings_inward_by_height (e l : TrueZero) (hT : rZeroHeight e.1 < rZeroHeight l.1) {k : ℤ}\n    (hk : 1 ≤ k) : lineHeightShift (rZeroHeight e.1) (rZeroHeight l.1) k < 0 :=",
+  "hbeta": false
+ }
+}

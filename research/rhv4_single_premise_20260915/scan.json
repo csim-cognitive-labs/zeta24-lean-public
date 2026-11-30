@@ -1,0 +1,41 @@
+{
+  "rhv4_lean/RHV4Lean": {
+    "files": 26,
+    "counts": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0
+    },
+    "hits": {
+      "sorry": [],
+      "admit": [],
+      "axiom": []
+    }
+  },
+  "rhv3_lean/RHV3Lean": {
+    "files": 163,
+    "counts": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0
+    },
+    "hits": {
+      "sorry": [],
+      "admit": [],
+      "axiom": []
+    }
+  },
+  "rhv2_fresh/RHV2Fresh": {
+    "files": 111,
+    "counts": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0
+    },
+    "hits": {
+      "sorry": [],
+      "admit": [],
+      "axiom": []
+    }
+  }
+}

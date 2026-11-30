@@ -1,0 +1,127 @@
+{
+  "experiment": "E49 real-zero / prime-grammar full cross-audit",
+  "date": "2026-09-01",
+  "status": "EXECUTED",
+  "authority": "single official experiment JSON",
+  "sources": {
+    "repository_zero_manifest": "validation/riemann_zeta_alignment_p4/ZETA_ZERO_MANIFEST.json",
+    "replay": "mpmath.zetazero 1..100 at high precision; same generation family as repository manifest",
+    "frozen_mapping": "E41/E45/E46 experimental comparator Z_i -> standard prime p_(i+1)",
+    "intrinsic_GZ": "formalization/rh_gap_criterion/RhGapCriterion/PrimeDeterminedZeroCompleteGrammar.lean",
+    "transformed_zero_grammar": "formalization/rh_gap_criterion/RhGapCriterion/Round26EPTransformedZeroGrammar.lean",
+    "historical_R11": "research/tour10ba_semantic_intruder_validation_20260811"
+  },
+  "object_separation": {
+    "GZ_gap": "real difference of consecutive zero heights",
+    "GZ_transition": "zeroMemberTransition from reflection-fixed state",
+    "GZ_pattern": "ZeroPatternShape = real height gaps + intrinsic transitions",
+    "GZ_family": "zeroFamilyOf = ordered Transform6 relations",
+    "M_gap": "integer consecutive-prime gap",
+    "M_family": "M_gap mod 6 in 0/2/4 after initial cases",
+    "M_transition": "Transform6 from prime residues 1/5",
+    "transformed_zero_grammar": "M Transform6 skeleton lifted by zero-specific complex cocycle"
+  },
+  "sample_15": {
+    "zero_count": 15,
+    "passage_count": 14,
+    "valid_mod6_prime_passage_count_after_initial_exception": 13,
+    "zero_gaps": {
+      "min": "1.484734522007456764606253",
+      "max": "6.887314497036861202171228",
+      "all_positive": true
+    },
+    "prime_family_counts_valid_region": {"0": 3, "2": 5, "4": 5},
+    "prime_transition_counts_valid_region": {"tau11": 1, "tau15": 5, "tau51": 5, "tau55": 2},
+    "prime_nonzero_change_strict_alternation_2_4": true,
+    "intrinsic_GZ_states": "all 1",
+    "intrinsic_GZ_transitions": "all tau11",
+    "intrinsic_GZ_family_comparison_code": "all 0; comparison-only, not Lean zeroFamilyOf",
+    "intrinsic_transition_matches_prime_count": 1,
+    "intrinsic_family_code_matches_prime_count": 3,
+    "raw_zero_gap_equals_prime_gap_count": 0,
+    "pearson_raw_zero_gap_vs_prime_gap": 0.39055623820136937,
+    "patterns_width_1_to_8": {
+      "1": {"windows": 13, "prime_distinct_family_words": 3, "prime_distinct_transition_words": 4, "intrinsic_GZ_distinct_family_words": 1, "intrinsic_GZ_distinct_transition_words": 1, "intrinsic_family_word_matches_prime": 3, "intrinsic_transition_word_matches_prime": 1, "transformed_family_word_matches_prime": 13, "transformed_transition_word_matches_prime": 13},
+      "2": {"windows": 12, "prime_distinct_family_words": 6, "prime_distinct_transition_words": 6, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 12, "transformed_transition_word_matches_prime": 12},
+      "3": {"windows": 11, "prime_distinct_family_words": 7, "prime_distinct_transition_words": 7, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 11, "transformed_transition_word_matches_prime": 11},
+      "4": {"windows": 10, "prime_distinct_family_words": 8, "prime_distinct_transition_words": 8, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 10, "transformed_transition_word_matches_prime": 10},
+      "5": {"windows": 9, "prime_distinct_family_words": 9, "prime_distinct_transition_words": 9, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 9, "transformed_transition_word_matches_prime": 9},
+      "6": {"windows": 8, "prime_distinct_family_words": 8, "prime_distinct_transition_words": 8, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 8, "transformed_transition_word_matches_prime": 8},
+      "7": {"windows": 7, "prime_distinct_family_words": 7, "prime_distinct_transition_words": 7, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 7, "transformed_transition_word_matches_prime": 7},
+      "8": {"windows": 6, "prime_distinct_family_words": 6, "prime_distinct_transition_words": 6, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 6, "transformed_transition_word_matches_prime": 6}
+    },
+    "tower_first_ge3": {
+      "exact_three_count": 15,
+      "overshoot_count": 0,
+      "stage_distribution": {"3": 2, "4": 1, "5": 8, "6": 3, "7": 1},
+      "prime_count_distribution": {"3": 15}
+    }
+  },
+  "sample_100": {
+    "zero_count": 100,
+    "passage_count": 99,
+    "valid_mod6_prime_passage_count_after_initial_exception": 98,
+    "zero_gaps": {
+      "min": "0.7157867153793353629818825",
+      "max": "6.887314497036861202171228",
+      "all_positive": true
+    },
+    "prime_family_counts_valid_region": {"0": 31, "2": 34, "4": 33},
+    "prime_transition_counts_valid_region": {"tau11": 14, "tau15": 33, "tau51": 34, "tau55": 17},
+    "prime_nonzero_change_strict_alternation_2_4": true,
+    "intrinsic_GZ_states": "all 1",
+    "intrinsic_GZ_transitions": "all tau11",
+    "intrinsic_GZ_family_comparison_code": "all 0; comparison-only, not Lean zeroFamilyOf",
+    "intrinsic_transition_matches_prime_count": 14,
+    "intrinsic_family_code_matches_prime_count": 31,
+    "raw_zero_gap_equals_prime_gap_count": 0,
+    "pearson_raw_zero_gap_vs_prime_gap": -0.0035771139999018985,
+    "patterns_width_1_to_8": {
+      "1": {"windows": 98, "prime_distinct_family_words": 3, "prime_distinct_transition_words": 4, "intrinsic_family_word_matches_prime": 31, "intrinsic_transition_word_matches_prime": 14, "transformed_family_word_matches_prime": 98, "transformed_transition_word_matches_prime": 98},
+      "2": {"windows": 97, "prime_distinct_family_words": 7, "prime_distinct_transition_words": 8, "intrinsic_family_word_matches_prime": 9, "intrinsic_transition_word_matches_prime": 4, "transformed_family_word_matches_prime": 97, "transformed_transition_word_matches_prime": 97},
+      "3": {"windows": 96, "prime_distinct_family_words": 15, "prime_distinct_transition_words": 15, "intrinsic_family_word_matches_prime": 1, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 96, "transformed_transition_word_matches_prime": 96},
+      "4": {"windows": 95, "prime_distinct_family_words": 28, "prime_distinct_transition_words": 28, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 95, "transformed_transition_word_matches_prime": 95},
+      "5": {"windows": 94, "prime_distinct_family_words": 44, "prime_distinct_transition_words": 44, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 94, "transformed_transition_word_matches_prime": 94},
+      "6": {"windows": 93, "prime_distinct_family_words": 59, "prime_distinct_transition_words": 59, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 93, "transformed_transition_word_matches_prime": 93},
+      "7": {"windows": 92, "prime_distinct_family_words": 75, "prime_distinct_transition_words": 75, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 92, "transformed_transition_word_matches_prime": 92},
+      "8": {"windows": 91, "prime_distinct_family_words": 82, "prime_distinct_transition_words": 82, "intrinsic_family_word_matches_prime": 0, "intrinsic_transition_word_matches_prime": 0, "transformed_family_word_matches_prime": 91, "transformed_transition_word_matches_prime": 91}
+    },
+    "tower_first_ge3": {
+      "exact_three_count": 79,
+      "overshoot_count": 21,
+      "stage_distribution": {"2": 30, "3": 39, "4": 17, "5": 10, "6": 3, "7": 1},
+      "prime_count_distribution": {"3": 79, "4": 20, "5": 1}
+    }
+  },
+  "exact_relations_checked": {
+    "tower_height_gap_transport": "D_(i+1)(p,q)-D_i(p,q)=(DeltaGamma_i/pi)*log(q/p)",
+    "tower_height_gap_transport_positive_on_15": true,
+    "tower_height_gap_transport_positive_on_100": true,
+    "transformed_zero_skeleton_transition_equals_prime_transition": true,
+    "transformed_zero_skeleton_family_equals_prime_family": true,
+    "transformed_zero_skeleton_pattern_words_equal_prime_pattern_words": true
+  },
+  "verdict": {
+    "GZ_real_gaps_exist_and_are_positive_on_real_samples": true,
+    "GZ_raw_gaps_equal_prime_gaps": false,
+    "current_intrinsic_GZ_transitions_equal_M_transitions": false,
+    "current_intrinsic_GZ_families_equal_M_mod6_families": false,
+    "current_intrinsic_GZ_patterns_equal_M_patterns": false,
+    "prime_family0_exists": true,
+    "prime_family0_is_positive_progression": true,
+    "prime_change_skeleton_after_removing_family0_alternates_2_4_on_15_and_100": true,
+    "transformed_zero_skeleton_transitions_equal_M_transitions": true,
+    "transformed_zero_skeleton_families_equal_M_families": true,
+    "transformed_zero_skeleton_pattern_words_equal_M_pattern_words": true,
+    "why_transformed_matches": "By construction: Round26EP defines zero-side grammar as canonical prime Transform6 skeleton lifted by complex tower character/cocycle.",
+    "finite_R11_progression_boolean_matches_real_samples": true,
+    "universal_intrinsic_GZ_to_M_relation_proved_by_these_tests": false
+  },
+  "scientific_conclusion": {
+    "confirmed": "The remembered common 0/2/4 transition-family-pattern skeleton is real for M and for the transformed-zero grammar because the latter explicitly lifts that prime skeleton.",
+    "refuted": "It is not currently a property of the intrinsic GZ grammar built from consecutive zero heights and reflection states. For genuine critical zeros the current intrinsic state is always 1, hence intrinsic transitions are tau11.",
+    "critical_distinction": "Same transformed skeleton is not the same statement as same intrinsic GZ gaps/patterns/families.",
+    "next_required_weld": "Prove that an intrinsic GZ passage with its two genuine endpoints is the same event as the transformed-zero edge carrying the prime skeleton and complex zero cocycle. Only after that weld can prime-skeleton rigidity constrain the GZ passage without changing objects.",
+    "no_OFF_used": true
+  }
+}

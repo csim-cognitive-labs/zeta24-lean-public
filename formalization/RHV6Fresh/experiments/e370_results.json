@@ -1,0 +1,30 @@
+{
+  "experiment": "E370",
+  "candidates": [
+    {
+      "name": "fixed finite renormalized signal",
+      "status": "identity",
+      "content": "fixed frequencies and coefficients define one function of u; window changes only evaluation interval"
+    },
+    {
+      "name": "contact inversion",
+      "status": "identity under authentic consecutive-contact hypotheses",
+      "content": "direct control recovers T and beta; no prime-only contact construction"
+    },
+    {
+      "name": "spectral window telescoping",
+      "status": "identity",
+      "content": "difference across adjacent windows telescopes by subtraction; not compensation"
+    },
+    {
+      "name": "arithmetic independent constraint",
+      "status": "open",
+      "content": "no new uniform bound on the collective remainder was obtained"
+    },
+    {
+      "name": "RH closure",
+      "status": "not proved",
+      "content": "finite fixed-zero experiments cannot replace the omitted infinite spectral complement"
+    }
+  ]
+}

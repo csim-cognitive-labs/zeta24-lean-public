@@ -1,0 +1,12 @@
+{
+  "research/pair_transition_contradiction_20260823/results/destructive_controls.json": "e914d82f7c59faee64d490f6f8538ef095d9a050b1535cf1f78e2fc8a5e48623",
+  "research/pair_transition_contradiction_20260823/results/ep1_summary.json": "5680e8654c089b5cff4d1af3a21123a38f57638eba986e131f61dabbd2712b87",
+  "research/pair_transition_contradiction_20260823/results/ep2_summary.json": "244c9f27ba35e113a80c3315894f6ab7d3468a7755954bae14132011387f1ef9",
+  "research/pair_transition_contradiction_20260823/results/ep4_summary.json": "2091531d6295036d985aa25566abc69e81a29704c8aa3a349fe9ed4f42b54d55",
+  "research/pair_transition_contradiction_20260823/results/ep7_summary.json": "c8c209fed5a2c1bee2f403912fa9742e1ae7a56371c5c818ca97e4e456803cf5",
+  "research/pair_transition_contradiction_20260823/results/input_manifest.json": "61b313d7e1e9cf934f6d6cd7ceb7221fef12c7985c46c30c9659b065e2fba0ab",
+  "research/pair_transition_contradiction_20260823/results/multiprecision_checks.json": "67ca61f8ba32afc4356a5d4d0525cb8bc532c1169fe561b3ec4e9e69d9b4f4ef",
+  "research/pair_transition_contradiction_20260823/results/primes_100000.json": "6d5bfa625d303150e6a3ab0e50a12cbfefad66381026c171c6aeef246ff6d6b7",
+  "research/pair_transition_contradiction_20260823/scripts/run_ep1_ep2_ep4_ep7.py": "87a49533bb1c4c06844b61c7a859ffb10d201caecf349b4b321134728ef099ef",
+  "research/tour10q_li_coefficient_audit_20260806/zeta_zeros_100_dps40.json": "0e6c4a1f5577bc64a5a27efd1ca942f8eca94cef935b7a4e636939cc34a43767"
+}

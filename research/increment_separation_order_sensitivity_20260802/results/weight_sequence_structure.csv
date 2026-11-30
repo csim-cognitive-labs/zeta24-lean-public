@@ -1,0 +1,16 @@
+category,value,count
+w_value,-1.0,283956.0
+w_value,0.0,432086.0
+w_value,1.0,283955.0
+w_diff,-2.0,156219.0
+w_diff,-1.0,255472.0
+w_diff,0.0,176527.0
+w_diff,1.0,255645.0
+w_diff,2.0,156133.0
+sliding_block_size,200.0,
+sliding_block_max_abs_imbalance,,1.0
+total_weight_indices_used,,999997.0
+nonzero_cdiff_total,,823469.0
+nonzero_cdiff_sign_pairs_total,,823468.0
+nonzero_cdiff_sign_alternation_count,,567910.0
+nonzero_cdiff_sign_alternation_fraction,0.689656428665109,

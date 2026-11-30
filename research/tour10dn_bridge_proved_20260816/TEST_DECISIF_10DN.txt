@@ -1,0 +1,25 @@
+# Tour 10DN — TEST DECISIF FINAL
+# Le pont est PROUVE. Reste-t-il une premisse ?
+
+== SOURCE ==
+import RhGapCriterion.Round26EGChebyshevMellinBridge
+open RhGap
+-- Toute la chaine est prouvee SAUF ChebyshevExponentFamily. Tentative sans hypothese :
+theorem unconditional_rh : RiemannHypothesis :=
+  riemannHypothesis_of_chebyshevFamily_only ?source
+
+== SORTIE ==
+RhGapCriterion/ZZUnc.lean:5:44: error: don't know how to synthesize placeholder for argument `hsrc`
+context:
+case source
+⊢ ChebyshevExponentFamily
+
+== BALAYAGE : theoreme d'enonce RiemannHypothesis sans hypothese ==
+# (execute APRES suppression du fichier sonde, pour eviter le faux positif)
+$ grep -rnE "^theorem [A-Za-z_0-9']+ *: *RiemannHypothesis" RhGapCriterion/*.lean
+AUCUN
+
+== LECTURE ==
+La SEULE premisse restante dans tout le programme est ChebyshevExponentFamily,
+soit psi(x) - x = O(x^theta) pour tout theta > 1/2 : la forme classique de RH.
+Tous les autres maillons sont demontres. RIEMANN_HYPOTHESIS_PROVED = false.

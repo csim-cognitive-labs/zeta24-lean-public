@@ -1,0 +1,409 @@
+{
+ "T1": {
+  "med_abs": 3.2325001399647474e-05,
+  "max_abs": 0.3308658650265674,
+  "med_rel": 0.001616315995333448,
+  "p90_rel": 0.03210878755627854,
+  "med_C": 0.023908438642142864,
+  "p95_abs": 0.002851414049215509
+ },
+ "T2": [
+  {
+   "k": 2,
+   "variante": "(a) beta=1/4, T",
+   "max": 0.051216622065866066,
+   "rms": 0.015685576878242666,
+   "sur_C": 0.6560686422489361,
+   "sur_auth": 0.7655250802351338,
+   "pente": 0.05596099550777439,
+   "sur_plancher": 260.2003264524515,
+   "par_deplacement": 0.06274230751297066
+  },
+  {
+   "k": 2,
+   "variante": "(b) beta=1/2, T+0.1",
+   "max": 0.04125897804165877,
+   "rms": 0.012575776256913218,
+   "sur_C": 0.5259973871629652,
+   "sur_auth": 0.613753144230622,
+   "pente": 0.2561532599270409,
+   "sur_plancher": 210.0686702141141,
+   "par_deplacement": 0.1257577625691304
+  },
+  {
+   "k": 2,
+   "variante": "(b) beta=1/2, T+0.5",
+   "max": 0.14012954336559885,
+   "rms": 0.03846218350766684,
+   "sur_C": 1.6087283692323773,
+   "sur_auth": 1.8771235730938467,
+   "pente": 0.08830109973489056,
+   "sur_plancher": 638.0802637739657,
+   "par_deplacement": 0.07692436701533369
+  },
+  {
+   "k": 2,
+   "variante": "(b) beta=1/2, T+demi-espacement(1.994)",
+   "max": 0.1182196464431912,
+   "rms": 0.026694414319960048,
+   "sur_C": 1.116526876535819,
+   "sur_auth": 1.302804724540471,
+   "pente": 0.020653648813678264,
+   "sur_plancher": 242.12867805525096,
+   "par_deplacement": 0.013384624074002099
+  },
+  {
+   "k": 2,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1+1",
+   "max": 0.29824398714342615,
+   "rms": 0.08285267462020274,
+   "sur_C": 3.465415532161109,
+   "sur_auth": 4.043574608614079,
+   "pente": 0.200699374907292,
+   "sur_plancher": 1452.7094181016678,
+   "par_deplacement": 0.33141069848081095
+  },
+  {
+   "k": 2,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1/2+1/2",
+   "max": 0.12097462715283835,
+   "rms": 0.031813512921776976,
+   "sur_C": 1.330639503396931,
+   "sur_auth": 1.552639231636171,
+   "pente": 0.4152916193183775,
+   "sur_plancher": 583.4657246577417,
+   "par_deplacement": 0.1272540516871079
+  },
+  {
+   "k": 10,
+   "variante": "(a) beta=1/4, T",
+   "max": 0.021743567138913643,
+   "rms": 0.006150289013161552,
+   "sur_C": 0.25724344049471204,
+   "sur_auth": 0.7884026294025094,
+   "pente": 0.3192580288002817,
+   "sur_plancher": 110.96428878580687,
+   "par_deplacement": 0.02460115605264621
+  },
+  {
+   "k": 10,
+   "variante": "(b) beta=1/2, T+0.1",
+   "max": 0.017258396091497496,
+   "rms": 0.004809799546220575,
+   "sur_C": 0.2011758115288403,
+   "sur_auth": 0.6165659208899505,
+   "pente": 0.48002929327143595,
+   "sur_plancher": 86.39035075380812,
+   "par_deplacement": 0.04809799546220506
+  },
+  {
+   "k": 10,
+   "variante": "(b) beta=1/2, T+0.5",
+   "max": 0.05455565953994579,
+   "rms": 0.01528376698091717,
+   "sur_C": 0.6392624466064806,
+   "sur_auth": 1.9592188349432014,
+   "pente": 0.4551920545960367,
+   "sur_plancher": 265.10803679431785,
+   "par_deplacement": 0.03056753396183434
+  },
+  {
+   "k": 10,
+   "variante": "(b) beta=1/2, T+demi-espacement(1.598)",
+   "max": 0.05142446566940582,
+   "rms": 0.011731829040632375,
+   "sur_C": 0.49069825161869607,
+   "sur_auth": 1.5038975962823302,
+   "pente": 0.17915485864135666,
+   "sur_plancher": 157.98969299189773,
+   "par_deplacement": 0.007340446997084849
+  },
+  {
+   "k": 10,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1+1",
+   "max": 0.12486199992510671,
+   "rms": 0.03327981926426803,
+   "sur_C": 1.3919695787079316,
+   "sur_auth": 4.266124235436804,
+   "pente": 0.4633303158055854,
+   "sur_plancher": 635.8689308947952,
+   "par_deplacement": 0.13311927705707213
+  },
+  {
+   "k": 10,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1/2+1/2",
+   "max": 0.049892179437316,
+   "rms": 0.01287908934316023,
+   "sur_C": 0.538683831927801,
+   "sur_auth": 1.6509643499237365,
+   "pente": 0.673442087084861,
+   "sur_plancher": 243.79587557923472,
+   "par_deplacement": 0.05151635737264092
+  },
+  {
+   "k": 100,
+   "variante": "(a) beta=1/4, T",
+   "max": 0.0022006150960946756,
+   "rms": 0.0007651948442286346,
+   "sur_C": 0.03200522023549639,
+   "sur_auth": 0.8180553285126743,
+   "pente": 0.663519255166824,
+   "sur_plancher": 17.207961325147107,
+   "par_deplacement": 0.0030607793769145382
+  },
+  {
+   "k": 100,
+   "variante": "(b) beta=1/2, T+0.1",
+   "max": 0.0022257828450687606,
+   "rms": 0.0006454813494309518,
+   "sur_C": 0.026998055334871447,
+   "sur_auth": 0.6900718965113247,
+   "pente": 0.6579297603745197,
+   "sur_plancher": 13.47329867317767,
+   "par_deplacement": 0.006454813494309885
+  },
+  {
+   "k": 100,
+   "variante": "(b) beta=1/2, T+0.5",
+   "max": 0.004843766177387247,
+   "rms": 0.0018313859194419597,
+   "sur_C": 0.07659997990056185,
+   "sur_auth": 1.957900031949163,
+   "pente": 0.5513002966757121,
+   "sur_plancher": 41.13285887089805,
+   "par_deplacement": 0.0036627718388839194
+  },
+  {
+   "k": 100,
+   "variante": "(b) beta=1/2, T+demi-espacement(0.623)",
+   "max": 0.004113492438353034,
+   "rms": 0.001593068846231963,
+   "sur_C": 0.06663207372412419,
+   "sur_auth": 1.7031197585515925,
+   "pente": 0.481560091666014,
+   "sur_plancher": 39.292807556425934,
+   "par_deplacement": 0.0025579328733761494
+  },
+  {
+   "k": 100,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1+1",
+   "max": 0.014416701962811739,
+   "rms": 0.004532101522007672,
+   "sur_C": 0.1895607483969714,
+   "sur_auth": 4.845183978175107,
+   "pente": 0.8110105304480822,
+   "sur_plancher": 99.03624322216041,
+   "par_deplacement": 0.018128406088030687
+  },
+  {
+   "k": 100,
+   "variante": "(c) paire 1/4 & 3/4 a T, poids 1/2+1/2",
+   "max": 0.0059029477015772255,
+   "rms": 0.0018053436114625378,
+   "sur_C": 0.07551072817780327,
+   "sur_auth": 1.93005869327573,
+   "pente": 1.0177766922181934,
+   "sur_plancher": 38.94247120803882,
+   "par_deplacement": 0.007221374445850151
+  }
+ ],
+ "T3": {
+  "G=12,K=12": {
+   "G": 12,
+   "K": 12,
+   "freq_in": 1.6918659546989793e-05,
+   "freq_out": 0.6665720062020283,
+   "amp_in": 8.31037075852083e-05,
+   "amp_out": 2.822508609318883,
+   "lin_in": 9.160617937964035e-14,
+   "lin_out": 93.78538487237324,
+   "freq_dT_max": 0.06889053872147075,
+   "amp_beta_range": [
+    0.21871935194895087,
+    0.5121959909697187
+   ]
+  },
+  "G=12,K=24": {
+   "G": 12,
+   "K": 24,
+   "freq_in": 2.8858740820026995e-06,
+   "freq_out": 1.8229992444343663,
+   "amp_in": 4.467232572866934e-05,
+   "amp_out": 3.766931195864068,
+   "lin_in": 1.5572484583180315e-15,
+   "lin_out": 1.6727311847049902,
+   "freq_dT_max": 0.07112515795754318,
+   "amp_beta_range": [
+    0.05637055172013618,
+    0.6080939696521842
+   ]
+  },
+  "G=24,K=24": {
+   "G": 24,
+   "K": 24,
+   "freq_in": 2.429988466234099e-06,
+   "freq_out": 0.766819331072777,
+   "amp_in": 1.665787448823121e-05,
+   "amp_out": 2.6718611872434197,
+   "lin_in": 1.8661210861776564e-12,
+   "lin_out": 3.448281155031858,
+   "freq_dT_max": 0.09710638103146048,
+   "amp_beta_range": [
+    0.34181220960812075,
+    0.5906325831026582
+   ]
+  },
+  "G=24,K=48": {
+   "G": 24,
+   "K": 48,
+   "freq_in": 2.294857928011575e-06,
+   "freq_out": 2.062572304345105,
+   "amp_in": 5.2040049757693005e-05,
+   "amp_out": 16.703464722160433,
+   "lin_in": 1.144975864807251e-15,
+   "lin_out": 2.5078775552796793,
+   "freq_dT_max": 0.06041313470037197,
+   "amp_beta_range": [
+    0.08554339536559648,
+    0.82158739269016
+   ]
+  },
+  "G=36,K=36": {
+   "G": 36,
+   "K": 36,
+   "freq_in": 6.72339500218942e-06,
+   "freq_out": 1.227198765800852,
+   "amp_in": 4.64207108340383e-05,
+   "amp_out": 5.7404317488980485,
+   "lin_in": 6.658420485269382e-13,
+   "lin_out": 4.735813612682252,
+   "freq_dT_max": 0.10875112190287697,
+   "amp_beta_range": [
+    0.08445384436520614,
+    0.7567361080887723
+   ]
+  },
+  "G=36,K=72": {
+   "G": 36,
+   "K": 72,
+   "freq_in": 4.198526275029188e-06,
+   "freq_out": 2.1205785867180786,
+   "amp_in": 1.6494019702774848e-05,
+   "amp_out": 2.9063134305982357,
+   "lin_in": 2.538553216906776e-15,
+   "lin_out": 2.6396716487825955,
+   "freq_dT_max": 0.20047919960329216,
+   "amp_beta_range": [
+    0.3080656117030565,
+    0.5547824249810396
+   ]
+  }
+ },
+ "T5a": {
+  "lisse": {
+   "R2_lineaire": 0.8023371303219012,
+   "R2_intensite": 0.00011908441550445283,
+   "R2_croise": 0.002836313072610455,
+   "R2_lin_plus_intensite": 0.8026920155892046,
+   "R2_lin_plus_croise": 0.8023619956949037,
+   "gain_intensite": 0.0003548852673033176
+  },
+  "psi_brut": {
+   "R2_lineaire": 0.8523977062989806,
+   "R2_intensite": 0.4144254024932805,
+   "R2_croise": 0.09613192984821267,
+   "R2_lin_plus_intensite": 0.8585906624655743,
+   "R2_lin_plus_croise": 0.8524172108506016,
+   "gain_intensite": 0.006192956166593655
+  }
+ },
+ "T5b": {
+  "lisse": {
+   "corr_contact": 0.5485206519563233,
+   "strat_mean": 0.6313390505886991,
+   "strat_sd": 0.0323081196724138,
+   "unstrat_mean": 0.8698404073463811,
+   "unstrat_sd": 0.003732445884696524,
+   "z_strat": -2.563392715810902,
+   "z_unstrat": -86.08825559170708
+  },
+  "psi_brut": {
+   "corr_contact": 0.670531712805444,
+   "strat_mean": 0.7831173033263251,
+   "strat_sd": 0.016809594247134994,
+   "unstrat_mean": 0.914174162397486,
+   "unstrat_sd": 0.006270100107210262,
+   "z_strat": -6.697698282239762,
+   "z_unstrat": -38.857824498369496
+  }
+ },
+ "VERDICTS": {
+  "PER_GAP_LAW": "PASS",
+  "AMPLITUDE_CHANGE_BREAKS_RECONSTRUCTION": "TRUE",
+  "FREQUENCY_CHANGE_BREAKS_RECONSTRUCTION": "TRUE",
+  "MIRROR_PAIR_BREAKS_RECONSTRUCTION": "TRUE",
+  "FREQUENCY_ONLY_COMPENSATION_TRANSPORTS": "FALSE",
+  "AMPLITUDE_ONLY_COMPENSATION_TRANSPORTS": "FALSE",
+  "COUNTERMODEL_QUARTER_SATISFIES_CONTRACTS": "TRUE",
+  "QUADRATIC_INTENSITY_AS_DIRECT_CORRECTION": "REFUTED",
+  "CONTACTS_STRATIFIED": "NOT_SPECIFIC"
+ },
+ "runtime_s": 61.93948292732239,
+ "STATUS": [
+  [
+   "T1",
+   "PASS",
+   "loi par \u00e9cart (liss\u00e9) \u00e0 5000 z\u00e9ros : erreur relative m\u00e9diane 1.62e-03, max abs 3.31e-01 (plancher d'erreur de troncature) ; crit\u00e8re rel<5 %"
+  ],
+  [
+   "T2(a)",
+   "PASS",
+   "AMPLITUDE_CHANGE_BREAKS_RECONSTRUCTION : rapport m\u00e9dian d\u00e9faut/erreur-de-la-loi par \u00e9cart, minimum sur variantes et k = 1.7e+01 ; crit\u00e8re > 10"
+  ],
+  [
+   "T2(b)",
+   "PASS",
+   "FREQUENCY_CHANGE_BREAKS_RECONSTRUCTION : rapport m\u00e9dian d\u00e9faut/erreur-de-la-loi par \u00e9cart, minimum sur variantes et k = 1.3e+01 ; crit\u00e8re > 10"
+  ],
+  [
+   "T2(c)",
+   "PASS",
+   "MIRROR_PAIR_BREAKS_RECONSTRUCTION : rapport m\u00e9dian d\u00e9faut/erreur-de-la-loi par \u00e9cart, minimum sur variantes et k = 3.9e+01 ; crit\u00e8re > 10"
+  ],
+  [
+   "T2-asym\u00e9trie",
+   "DIAGNOSTIC",
+   "tout remplacement casse la reconstruction (l'identit\u00e9 exclut toute substitution, pas sp\u00e9cifiquement l'amplitude) ; la diff\u00e9rence amplitude/fr\u00e9quence n'est que de magnitude par unit\u00e9 de d\u00e9placement (voir lignes ci-dessus), pas de nature"
+  ],
+  [
+   "T3-dans-la-fen\u00eatre",
+   "MESURE",
+   "r\u00e9sidu relatif dans la fen\u00eatre : fr\u00e9quence seule m\u00e9dian 3.54e-06, amplitude seule 4.55e-05 (ajustement non lin\u00e9aire, K\u2265G ; ni l'un ni l'autre n'est contraint par la loi des vrais z\u00e9ros)"
+  ],
+  [
+   "T3-transport",
+   "MESURE",
+   "r\u00e9sidu relatif sur les 36 \u00e9carts suivants : fr\u00e9quence seule m\u00e9dian 1.525 (min 0.667), amplitude seule 3.337 (min 2.672), coefficients libres 3.044"
+  ],
+  [
+   "T4-contrats",
+   "PASS",
+   "contrats g\u00e9om\u00e9triques r\u00e9duits satisfaits par \u03b2_l=1/4 (\u03bb=1.00057<1.00113, embo\u00eetement k\u22651) : aveugles \u00e0 \u03b2"
+  ],
+  [
+   "T4-arithm\u00e9tique",
+   "PASS",
+   "la famille modifi\u00e9e ne reconstruit pas le reste avec les premiers de \u03b6 (d\u00e9faut non nul) ; cela montre seulement qu'un point de remplacement n'est pas un z\u00e9ro de \u03b6, rien sur le z\u00e9ro authentique"
+  ],
+  [
+   "T5a",
+   "PASS",
+   "QUADRATIC_INTENSITY_AS_DIRECT_CORRECTION : R\u00b2 lin\u00e9aire 0.802 contre intensit\u00e9 0.000 et crois\u00e9 0.003 (liss\u00e9) ; gain de l'intensit\u00e9 ajout\u00e9e 0.000 ; verdict REFUTED = l'intensit\u00e9 n'est pas la correction directe (les battements ne sont pas r\u00e9fut\u00e9s comme structure)"
+  ],
+  [
+   "T5b",
+   "MESURE",
+   "CONTACTS_STRATIFIED : liss\u00e9 corr contact +0.549 contre stratifi\u00e9 +0.631\u00b10.032 (z=-2.6) ; psi brut +0.671 contre +0.783\u00b10.017 (z=-6.7) ; s\u00e9lection sp\u00e9cifique apr\u00e8s stratification : NON"
+  ]
+ ]
+}

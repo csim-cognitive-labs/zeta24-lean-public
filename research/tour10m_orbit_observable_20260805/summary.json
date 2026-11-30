@@ -1,0 +1,32 @@
+{
+  "DECISION": "C_AUCUN_OBSERVABLE_CANONIQUE_EXACT",
+  "DOMAINE_EXACT_RETROUVE_POSITIONS": 47,
+  "HAUTEURS_UTILISEES": 20,
+  "NOMBRE_DE_SEPARATEURS_PONCTUELS": {
+    "160": 0,
+    "80": 0
+  },
+  "PLACEMENTS_HORS_LIGNE_FABRIQUES": [
+    "0.25",
+    "0.40",
+    "0.49"
+  ],
+  "PRECISIONS": [
+    80,
+    160
+  ],
+  "PREDICATS_CANONIQUES_TESTES": [
+    "est_nul",
+    "est_reel",
+    "est_imaginaire_pur",
+    "partie_reelle_positive",
+    "partie_imaginaire_positive"
+  ],
+  "PREDICATS_SEPARANT_PARTOUT_ET_STABLES": [],
+  "PREMIERE_TRANSITION_SANS_SEPARATEUR": {
+    "160": 0,
+    "80": 0
+  },
+  "RIEMANN_HYPOTHESIS_PROVED": false,
+  "TERMINAL_THEOREM_EVALUATION": "NOT_RUN"
+}

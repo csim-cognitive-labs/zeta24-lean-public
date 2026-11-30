@@ -1,0 +1,34 @@
+[    0.59s] zéros : 2001052 hauteurs, SHA-256 2ef7b752c2f17405… vérifié, γ_max = 1132490.658714
+[    0.59s] synthétique β=0.30 T=17.578382 (milieu 1-2) : 48 contacts, sin φ_rel 2.273e-02, min |Im paire|/|miroir| 2.273e-02, écart à la prédiction 3.1e-14, Im membre 2.8e-14, mp 5.7e-30
+[    0.60s] synthétique β=0.45 T=17.578382 (milieu 1-2) : 48 contacts, sin φ_rel 5.684e-03, min |Im paire|/|miroir| 5.684e-03, écart à la prédiction 4.1e-14, Im membre 2.8e-14, mp 2.5e-30
+[    0.60s] synthétique β=0.49 T=17.578382 (milieu 1-2) : 48 contacts, sin φ_rel 1.137e-03, min |Im paire|/|miroir| 1.137e-03, écart à la prédiction 4.7e-14, Im membre 2.5e-14, mp 6.1e-30
+[    0.60s] synthétique β=0.30 T=237.147025 (milieu 100-101) : 643 contacts, sin φ_rel 1.687e-03, min |Im paire|/|miroir| 1.687e-03, écart à la prédiction 5.3e-13, Im membre 5.1e-13, mp 5.7e-29
+[    0.60s] synthétique β=0.45 T=237.147025 (milieu 100-101) : 643 contacts, sin φ_rel 4.217e-04, min |Im paire|/|miroir| 4.217e-04, écart à la prédiction 7.0e-13, Im membre 4.8e-13, mp 8.4e-29
+[    0.60s] synthétique β=0.49 T=237.147025 (milieu 100-101) : 643 contacts, sin φ_rel 8.434e-05, min |Im paire|/|miroir| 8.434e-05, écart à la prédiction 9.1e-13, Im membre 4.9e-13, mp 5.2e-29
+[    0.60s] synthétique β=0.30 T=2515.928766 (milieu 2000-2001) : 6821 contacts, sin φ_rel 1.590e-04, min |Im paire|/|miroir| 1.590e-04, écart à la prédiction 5.7e-12, Im membre 5.5e-12, mp 7.9e-28
+[    0.60s] synthétique β=0.45 T=2515.928766 (milieu 2000-2001) : 6821 contacts, sin φ_rel 3.975e-05, min |Im paire|/|miroir| 3.975e-05, écart à la prédiction 8.5e-12, Im membre 6.0e-12, mp 1.0e-27
+[    0.61s] synthétique β=0.49 T=2515.928766 (milieu 2000-2001) : 6821 contacts, sin φ_rel 7.949e-06, min |Im paire|/|miroir| 7.949e-06, écart à la prédiction 1.2e-11, Im membre 6.4e-12, mp 1.1e-27
+[    0.64s] synthétique β=0.30 T=74921.378646 (milieu 100000-100001) : 203120 contacts, sin φ_rel 5.339e-06, min |Im paire|/|miroir| 5.339e-06, écart à la prédiction 1.9e-10, Im membre 1.8e-10, mp 1.7e-26
+[    0.66s] synthétique β=0.45 T=74921.378646 (milieu 100000-100001) : 203120 contacts, sin φ_rel 1.335e-06, min |Im paire|/|miroir| 1.334e-06, écart à la prédiction 2.6e-10, Im membre 1.8e-10, mp 2.3e-26
+[    0.67s] synthétique β=0.49 T=74921.378646 (milieu 100000-100001) : 203120 contacts, sin φ_rel 2.669e-07, min |Im paire|/|miroir| 2.666e-07, écart à la prédiction 3.4e-10, Im membre 1.8e-10, mp 2.8e-26
+[    0.67s] contrôle ON rang 1 : 38 contacts, sin φ_rel 0.000e+00, min |Im paire|/|miroir| 3.158e-16, écart à la prédiction 2.8e-14, Im membre 1.4e-14, mp 5.5e-30
+[    0.68s] contrôle ON rang 100 : 641 contacts, sin φ_rel 0.000e+00, min |Im paire|/|miroir| 1.164e-16, écart à la prédiction 9.0e-13, Im membre 4.5e-13, mp 8.3e-29
+[    0.68s] contrôle ON rang 2000 : 6819 contacts, sin φ_rel 0.000e+00, min |Im paire|/|miroir| 6.865e-16, écart à la prédiction 1.4e-11, Im membre 7.2e-12, mp 8.8e-28
+[    0.69s] contrôle ON rang 100000 : 203119 contacts, sin φ_rel 0.000e+00, min |Im paire|/|miroir| 5.172e-18, écart à la prédiction 3.5e-10, Im membre 1.8e-10, mp 2.4e-26
+[    0.86s] crible : 2204262 premiers ≤ 36000000 ; p_1 = 2, p_2001052 = 32470957
+[    0.90s] zéros 0..262144 : k ∈ [2, 856752], crans {0: 262144}
+[    0.94s] zéros 524288..786432 : k ∈ [2, 2501407], crans {0: 786432}
+[    0.97s] zéros 1048576..1310720 : k ∈ [2, 4121216], crans {0: 1310720}
+[    1.01s] zéros 1572864..1835008 : k ∈ [2, 5727984], crans {0: 1835008}
+[    1.02s] premiers : {"n": 2001052, "histogramme_fraction_20_classes": [100190, 100721, 100077, 99621, 100321, 99718, 99539, 99679, 100727, 99535, 99965, 99839, 100447, 99781, 99896, 99797, 100812, 100377, 99871, 100139], "proportion_k_pair": 0.49979210935048163, "moyenne_cos_pi_s": -0.0003932148280288599, "moyenne_cos2_pi_s": 0.5004244015962166, "k_min": 2, "k_max": 6234861, "crans_k_beta03_moins_k_half": {"0": 2001052}, "cran_dans_moins1_0_a_100pct": true, "ecart_max_histogramme_a_uniforme_rel": 0.007590007655972952}
+[    1.02s] jumeau rang 1 : p = 2, s = 2.629878726 (écart f64 6.2e-16), k = 2, f = 0.629879
+[    1.02s] jumeau rang 2 : p = 3, s = 6.858958881 (écart f64 1.1e-15), k = 6, f = 0.858959
+[    1.02s] jumeau rang 3 : p = 5, s = 12.319424893 (écart f64 5.7e-16), k = 12, f = 0.319425
+[    1.02s] jumeau rang 10 : p = 29, s = 52.852958874 (écart f64 4.4e-15), k = 52, f = 0.852959
+[    1.02s] jumeau rang 100 : p = 541, s = 473.319627487 (écart f64 2.4e-14), k = 473, f = 0.319627
+[    1.02s] jumeau rang 1000 : p = 7919, s = 4055.463347652 (écart f64 2.6e-13), k = 4055, f = 0.463348
+[    1.02s] jumeau rang 10000 : p = 104729, s = 36343.673064355 (écart f64 4.5e-12), k = 36343, f = 0.673064
+[    1.02s] jumeau rang 100000 : p = 1299709, s = 335723.884034621 (écart f64 7.2e-11), k = 335723, f = 0.884035
+[    1.02s] jumeau rang 1000000 : p = 15485863, s = 3163276.403657713 (écart f64 1.5e-11), k = 3163276, f = 0.403658
+[    1.02s] jumeau rang 2001052 : p = 32470957, s = 6234861.308337965 (écart f64 2.3e-10), k = 6234861, f = 0.308338
+[    1.02s] terminé

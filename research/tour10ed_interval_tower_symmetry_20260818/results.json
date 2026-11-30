@@ -1,0 +1,54 @@
+{
+  "seed": 20260818,
+  "data": {"prime_count": 20050, "zero_count": 100, "first_zero": 14.134725141734695, "last_zero": 236.5242296658162},
+  "E1_interval_grammar": {
+    "transition_gap_lift_exact": 19997,
+    "random_interval_identity_exact": 100000,
+    "random_interval_trials": 100000,
+    "return_trials": 49559,
+    "return_even_change_count": 49559,
+    "return_tau15_eq_tau51": 49559,
+    "taxonomy": [
+      {"transitions":2,"return_intervals":9808,"distinct_state_words":4,"palindrome_fraction":1.0},
+      {"transitions":3,"return_intervals":9799,"distinct_state_words":8,"palindrome_fraction":0.4318808041636902},
+      {"transitions":4,"return_intervals":9831,"distinct_state_words":16,"palindrome_fraction":0.5073746312684366},
+      {"transitions":5,"return_intervals":9942,"distinct_state_words":32,"palindrome_fraction":0.20971635485817744},
+      {"transitions":6,"return_intervals":9929,"distinct_state_words":64,"palindrome_fraction":0.26246349078457043},
+      {"transitions":7,"return_intervals":9909,"distinct_state_words":127,"palindrome_fraction":0.11222121303865173},
+      {"transitions":8,"return_intervals":10062,"distinct_state_words":255,"palindrome_fraction":0.1321804810176903},
+      {"transitions":9,"return_intervals":9978,"distinct_state_words":508,"palindrome_fraction":0.05782721988374424},
+      {"transitions":10,"return_intervals":9963,"distinct_state_words":995,"palindrome_fraction":0.06754993475860685},
+      {"transitions":11,"return_intervals":9951,"distinct_state_words":1867,"palindrome_fraction":0.03125314038790071},
+      {"transitions":12,"return_intervals":9928,"distinct_state_words":3250,"palindrome_fraction":0.031829170024174055}
+    ],
+    "derived_exact_rules": [
+      "count(tau15)-count(tau51)=(sigma_M-sigma_N)/2",
+      "return sigma_M=sigma_N => count(tau15)=count(tau51) and number_of_changes is even",
+      "p_N-p_M=6*sum(k_n)+3*sum(cross_n)+phi_N-phi_M"
+    ]
+  },
+  "E2_chebyshev_interval": {"max_local_float_residual":1.4551915228366852e-11,"max_20000_interval_float_residual":1.5480594584005303e-10,"interpretation":"E_N-E_M is an exact telescoped interval observable assembled from local prime gaps/log weights; repository Round26DF gives its zero-side decomposition pointwise."},
+  "E3_literal_contact": {
+    "canonical_5_11":{"min_positive_integer_distance":0.00010816883355246887,"median_positive_integer_distance":0.2593606338272929,"exact_hits":0},
+    "true_zero_contact_target_pairs":{"n":47200,"median_log_error":0.00022551907132512157,"return_fraction":0.5007415254237289,"palindrome_fraction":0.01391949152542373,"median_index_span":66.0},
+    "jittered_height_control":{"n":47200,"median_log_error":0.0002263040642103975,"return_fraction":0.5011440677966101,"palindrome_fraction":0.014025423728813559,"median_index_span":66.0},
+    "verdict":"REJECT literal identification of CW consecutive cosine contacts with rational-prime interval endpoints; no grammar return/palindrome enrichment over matched jitter control."
+  },
+  "E4_four_member_two_gap": {"tests":582,"target_prime_indices":[10,50,100,500,1000,5000],"candidate_prime_count":19998,"median_nearest_false":{"single_gap":0.0001333851883652958,"compressed_gap_difference":0.00030886724216665944,"ordered_two_gap_pair":0.009990351823600776},"false_aliases_below_1e-5":{"single_gap":30,"compressed_gap_difference":28,"ordered_two_gap_pair":0},"verdict":"SUPPORTED as an identifiability aid, not promoted to primary causal hypothesis."},
+  "E5_normalized_geometry": {"results":[
+    {"transitions":2,"pal_return_candidates":3892,"median_min_distance_pal_return":0.0021984750923722722,"median_random_control_mean":0.0011401906085980124,"control_sd":9.298163088488018e-05},
+    {"transitions":3,"pal_return_candidates":1656,"median_min_distance_pal_return":0.020195802341242713,"median_random_control_mean":0.011831696711689958,"control_sd":0.0006934124848641373},
+    {"transitions":4,"pal_return_candidates":1968,"median_min_distance_pal_return":0.03209043862965205,"median_random_control_mean":0.026652213796980618,"control_sd":0.0008254329305193366},
+    {"transitions":5,"pal_return_candidates":796,"median_min_distance_pal_return":0.05415769492239579,"median_random_control_mean":0.05023592191684351,"control_sd":0.0018874247732971338},
+    {"transitions":6,"pal_return_candidates":1035,"median_min_distance_pal_return":0.058191646450520496,"median_random_control_mean":0.05976059059738916,"control_sd":0.0019841006741036227}],"verdict":"No systematic evidence that raw normalized zero-gap shapes are the direct affine image of palindromic/return prime log-gap shapes; for L=2..5 selected intervals are worse than equal-size random controls, L=6 neutral/slightly better."},
+  "E6_oriented_interval_symmetry": {"correlations":[
+    {"gamma":14.134725141734695,"samples":5805,"corr_mirror_asym_vs_oriented_weight_defect":0.7956814065521329,"median_mirror_asym":0.01996131121857487,"median_weighted_orientation_defect":0.004445500648970174},
+    {"gamma":21.022039638771556,"samples":5805,"corr_mirror_asym_vs_oriented_weight_defect":0.7980788975521625,"median_mirror_asym":0.029680382545122234,"median_weighted_orientation_defect":0.006610109620927054},
+    {"gamma":49.7738324776723,"samples":5805,"corr_mirror_asym_vs_oriented_weight_defect":0.8016638937537915,"median_mirror_asym":0.07022116909913784,"median_weighted_orientation_defect":0.01564786333700042},
+    {"gamma":143.11184580762063,"samples":5805,"corr_mirror_asym_vs_oriented_weight_defect":0.7911370340288743,"median_mirror_asym":0.20159577943416063,"median_weighted_orientation_defect":0.04500462427684719},
+    {"gamma":236.5242296658162,"samples":5805,"corr_mirror_asym_vs_oriented_weight_defect":0.7660669096911732,"median_mirror_asym":0.3315226661261488,"median_weighted_orientation_defect":0.0740938423762906}],"max_residual_after_exact_mirror_symmetrisation":3.1401849173675503e-16,"exact_combinatorial_identity":"For a palindromic state word, orientation o_{L-1-r}=-o_r; hence sum(o_r w_r)=1/2 sum(o_r (w_r-w_mirror(r))). Mirror-symmetric weights force exact tau15/tau51 weighted balance.","verdict":"SUPPORTED: weighted orientation imbalance is strongly driven by failure of mirror symmetry of the transported weights; exact mirror symmetrisation restores equality to numerical precision."},
+  "E7_operator_symmetry": {"canonical_block_commutator_frobenius":{"-0.2":0.4478696319652435,"-0.1":0.22324055222847725,"-0.05":0.11153359422254609,"-0.02":0.04460373221354681,"0.0":0.0,"0.02":0.04460373221354681,"0.05":0.11153359422254609,"0.1":0.22324055222847725,"0.2":0.4478696319652435},"nonzero_d_random_interval_trials":10000,"accidental_zero_commutators":0,"exact_formula":"||S T_d - T_d S||_F = sqrt(2)*|R^d-R^(-d)|; for R>1 this vanishes iff d=0.","verdict":"CONFIRMED algebraically/numerically: actual commutation of prime reversal symmetry with reflected radial transport is discriminating; involution/product alone is not."},
+  "E8_length2_return_blocks": {"counts":{"(-1, 1, -1)":3392,"(1, -1, 1)":3364,"(-1, -1, -1)":1529,"(1, 1, 1)":1523},"canonical_5_7_11":{"states":[-1,1,-1],"transitions":["51","15"],"central_prime":7,"central_state":"split/+1"},"observation":"Every alternating 3-prime return has one tau15 and one tau51. The canonical [5,7,11] is the inert->split->inert class and the two oriented transitions share the same central split rational prime."},
+  "E9_floor_support_transports_interval_grammar": {"point_state_reconstructed":19998,"point_trials":19998,"transition_labels_reconstructed":19997,"transition_trials":19997,"interval_words_reconstructed":100000,"interval_trials":100000,"exact_rule":"odd floor support = (1+sigma_n)/2; even floor support = 1. Hence sigma_n=2*support_odd(n)-1 and the entire interval transition word is reconstructible.","verdict":"CONFIRMED: the harmonic tower does transport the complete split/inert interval grammar, but as a parity-dependent support transformation rather than as unchanged labels."},
+  "E10_raw_prime_log_mirror": {"palindromic_return_intervals_checked":28038,"exact_nontrivial_log_mirror_intervals":0,"best_near_mirror":{"M":19925,"N":19929,"transitions":4,"primes":[223831,223837,223841,223843,223849],"max_log_product_defect":1.4370011836795305e-09},"exact_no_go":"Exact log reflection would require p_{M+r}*p_{N-r}=p_M*p_N. For distinct primes, unique factorization forbids this for a nontrivial interior pair.","verdict":"REJECT raw log-p mirror as the missing symmetry. Any exact symmetry must live in a transformed carrier (orientation/ideal-place/paired weight), not in literal rational-prime log coordinates."}
+}

@@ -1,0 +1,34 @@
+experiments/e231_e238_lean_closure_probes/ProbeE238_Counting.lean:26:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hStep :
+  ∀ (p : TZeroPassage),
+    VerticalPassage p →
+      upperCountWithMultiplicity (rZeroHeight p.zLaterMember) =
+        upperCountWithMultiplicity (rZeroHeight p.zEarlierMember) +
+          fiberCountWithMultiplicity (rZeroHeight p.zLaterMember)
+hMirrorFixed : ∀ (z : TrueZero), zeroPoint z = 1 - (starRingEnd ℂ) (zeroPoint z) ↔ rZeroRadialPosition ↑z = 1 / 2
+hLowFiber : ∀ (z : TrueZero), rZeroRadialPosition ↑z < 1 / 2 → 2 ≤ fiberCountWithMultiplicity (rZeroHeight ↑z)
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hStep :
+  ∀ (p : TZeroPassage),
+    VerticalPassage p →
+      upperCountWithMultiplicity (rZeroHeight p.zLaterMember) =
+        upperCountWithMultiplicity (rZeroHeight p.zEarlierMember) +
+          fiberCountWithMultiplicity (rZeroHeight p.zLaterMember)
+hMirrorFixed : ∀ (z : TrueZero), zeroPoint z = 1 - (starRingEnd ℂ) (zeroPoint z) ↔ rZeroRadialPosition ↑z = 1 / 2
+hLowFiber : ∀ (z : TrueZero), rZeroRadialPosition ↑z < 1 / 2 → 2 ≤ fiberCountWithMultiplicity (rZeroHeight ↑z)
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+EXIT=1

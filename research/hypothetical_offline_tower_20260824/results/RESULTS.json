@@ -1,0 +1,88 @@
+{
+  "deformation_by_level": {
+    "1": {
+      "direct_centered_exponent": "-1/10",
+      "direct_full_exponent": "-3/5",
+      "exact_relation_to_level_one": "all exponents multiplied by 1",
+      "reflected_centered_exponent": "1/10",
+      "reflected_full_exponent": "-2/5",
+      "reflected_over_direct_exponent": "1/5"
+    },
+    "2": {
+      "direct_centered_exponent": "-1/5",
+      "direct_full_exponent": "-6/5",
+      "exact_relation_to_level_one": "all exponents multiplied by 2",
+      "reflected_centered_exponent": "1/5",
+      "reflected_full_exponent": "-4/5",
+      "reflected_over_direct_exponent": "2/5"
+    },
+    "4": {
+      "direct_centered_exponent": "-2/5",
+      "direct_full_exponent": "-12/5",
+      "exact_relation_to_level_one": "all exponents multiplied by 4",
+      "reflected_centered_exponent": "2/5",
+      "reflected_full_exponent": "-8/5",
+      "reflected_over_direct_exponent": "4/5"
+    },
+    "8": {
+      "direct_centered_exponent": "-4/5",
+      "direct_full_exponent": "-24/5",
+      "exact_relation_to_level_one": "all exponents multiplied by 8",
+      "reflected_centered_exponent": "4/5",
+      "reflected_full_exponent": "-16/5",
+      "reflected_over_direct_exponent": "8/5"
+    }
+  },
+  "exact_consequences": {
+    "centered_deformations_are_opposite": true,
+    "full_atoms_decay_in_critical_strip": true,
+    "higher_levels_add_exact_redundancy_and_consistency_checks": true,
+    "higher_levels_add_independent_information": false,
+    "prime_support_grammar_and_pivot_are_unchanged": true,
+    "relative_deformation_exponent_is_2md": true,
+    "relative_deformation_grows_linearly_in_exponent_with_level": true,
+    "relative_imbalance_grows_while_both_full_atoms_decay": true,
+    "same_phase_for_mirror_pair": true
+  },
+  "failures": {
+    "full_atoms_decay": 0,
+    "grammar_context_unchanged": 0,
+    "level_transport": 0,
+    "nonzero_relative_deformation": 0,
+    "opposite_centered_exponents": 0,
+    "pivot_context_unchanged": 0,
+    "same_phase": 0,
+    "support_unchanged": 0
+  },
+  "hypothetical_zero": {
+    "defect": "1/10",
+    "is_observed_true_zero": false,
+    "mirror": "2/5 + i*gamma_hypothetical_off",
+    "rho": "3/5 + i*gamma_hypothetical_off",
+    "status": "HYPOTHESIS_OF_CONTRADICTION_ONLY"
+  },
+  "parameters": {
+    "levels": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "prime_count": 100
+  },
+  "protocol": "EXACT_HYPOTHETICAL_OFF_ZERO_TOWER_NO_SUM_NO_FLOAT",
+  "raw_row_count": 800,
+  "verdict": {
+    "contradiction_found": false,
+    "offline_deformation_preserved_exactly": true,
+    "rh_proved": false
+  },
+  "von_mangoldt_tower_assessment": {
+    "prime_specific_exclusion_found": false,
+    "tower_adds_new_von_mangoldt_identity": false,
+    "tower_alone_excludes_off_line_zero": false,
+    "tower_exposes_level_transport_of_radial_defect": true,
+    "tower_makes_prime_power_index_explicit": true,
+    "tower_preserves_branch_local_vm_atoms_before_sum": true
+  }
+}

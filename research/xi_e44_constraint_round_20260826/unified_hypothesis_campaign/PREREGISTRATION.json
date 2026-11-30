@@ -1,0 +1,74 @@
+{
+  "campaign": "XI_E44_UNIFIED_HYPOTHESIS_CAMPAIGN_20260826",
+  "registered_before_holdout_execution": true,
+  "head_initial": "97383d9fc57030d123da3c9c62160e3d9e3c2367",
+  "no_web": true,
+  "consumed_data": {
+    "central_zero_ranks": "1..60",
+    "AG_scans": "t<=140",
+    "right_half_windings": [20, 30, 40, 60, 80]
+  },
+  "holdout": {
+    "central_zero_ranks": "61..120",
+    "jet_orders": [0, 1, 2, 3, 4],
+    "jet_x_grid": [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.49, 0.499],
+    "AG_radial_x_grid": [0.005, 0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.475, 0.49, 0.499],
+    "AG_height_domain": [10, 250],
+    "AG_scan_step": 0.2,
+    "new_contour_heights": [100, 120, 140, 160, 180, 200, 225, 250],
+    "right_boundary": 0.9995,
+    "center_control_left_boundary": 0.4995,
+    "strict_right_left_boundary": 0.5005,
+    "contour_bottom": 0.2,
+    "contour_top_offset": 0.137
+  },
+  "synthetic_controls": {
+    "classification": "SYNTHETIC_COMPLEX_POINTS_NOT_ZETA_ZEROS",
+    "betas": [0.5, 0.51, 0.55, 0.6, 0.7, 0.9],
+    "include_mirrors": true,
+    "gammas": [15.25, 26.5, 51.25, 101.5, 176.25, 241.5],
+    "scales": [2, 5, 11, 101]
+  },
+  "retention_rules": [
+    "survives_consumed-data replay and untouched holdout",
+    "has an identifiable analytic mechanism",
+    "does not use known zero locations to certify the conclusion",
+    "distinguishes at least one positive and one negative control",
+    "survives the RH-equivalence audit",
+    "uses no parameter fitted specifically to eliminate tested OFF controls"
+  ],
+  "new_hypotheses": {
+    "H35": {
+      "statement": "The order-2 central-jet relative error for G remains below 1e-3 on ranks 61..120 and x<=0.499, while preserving sign.",
+      "mechanism": "exact central Taylor series with a potentially uniform analytic tail bound",
+      "kill_test": "any sign error or relative error >=1e-3",
+      "classification_if_passed": "NUMERIC_SUPPORTED until a uniform tail theorem is proved"
+    },
+    "H36": {
+      "statement": "On each tested radial section, every consecutive A/G pair has positive oriented phase speed A*G_t-G*A_t at the midpoint between the pair.",
+      "mechanism": "a global phase-rotation law could certify preserved ordering",
+      "kill_test": "a nonpositive midpoint phase speed",
+      "classification_if_passed": "OPEN unless a global sign theorem is derived"
+    },
+    "H37": {
+      "statement": "The minimum A/G gap divided by RvM mean spacing stays at least 0.12 through t=250 for every preregistered radial section.",
+      "mechanism": "quantitative noncollision on the RvM scale",
+      "kill_test": "ratio below 0.12 or loss of alternation",
+      "classification_if_passed": "NUMERIC_SUPPORTED; the fixed threshold is not a theorem"
+    },
+    "H38": {
+      "statement": "FREE: the real part of the centered quartet reciprocal-square orbital sum has a fixed sign that distinguishes y=0 from every synthetic y>0 control.",
+      "mechanism": "a low Hadamard coefficient could carry radial dispersion without first-moment cancellation",
+      "kill_test": "sign change or zero among synthetic OFF controls",
+      "classification_if_passed": "OPEN after audit against Laguerre-Polya/RH equivalence"
+    },
+    "H39": {
+      "statement": "FREE: the difference of left-edge phase fluxes for the strict-right and center-crossing zeta rectangles is bounded independently of height after subtracting the counted central crossings.",
+      "mechanism": "a right-half-specific boundary cancellation rather than a generic decaying scale",
+      "kill_test": "unbounded growth across the eight preregistered contours",
+      "classification_if_passed": "OPEN; numerical phase flux is not an interval-certified bound"
+    }
+  },
+  "no_status_changes_after_holdout": true,
+  "riemann_hypothesis_assumed": false
+}

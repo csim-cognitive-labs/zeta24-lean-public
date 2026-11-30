@@ -1,0 +1,20 @@
+RhGap.chi3_isPrimitive : RhGap.chi3.IsPrimitive
+RhGap.chi3_completedLFunction_one_sub : ∀ (s : ℂ),
+  DirichletCharacter.completedLFunction RhGap.chi3 (1 - s) =
+    3 ^ (s - 1 / 2) * RhGap.chi3.rootNumber * DirichletCharacter.completedLFunction RhGap.chi3⁻¹ s
+RhGap.chi3_differentiable_LFunction : Differentiable ℂ (DirichletCharacter.LFunction RhGap.chi3)
+@RhGap.towerCharacter_sq_base : ∀ {A : ℝ},
+  0 < A → ∀ (ρ : ℂ), RhGap.towerCharacter (A ^ 2) ρ = RhGap.towerCharacter A ρ ^ 2
+@RhGap.combined_floor_weight_ne_zero_iff : ∀ {n : ℕ} (m : ℕ), 1 + ↑(RhGap.sigma n) ^ m ≠ 0 ↔ RhGap.sigma n = 1 ∨ Even m
+RhGap.inert_surviving_floor_eq_tower_over_p_sq : ∀ (n : ℕ) (ρ : ℂ) (k : ℕ),
+  RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ (2 * k) = RhGap.towerCharacter (↑(RhGap.p n) ^ 2) ρ ^ k
+@RhGap.inert_radial_grid_ne_split_radial_grid : ∀ {n : ℕ},
+  1 < RhGap.p n →
+    ∀ {ρ : ℂ},
+      ρ.re ≠ 1 / 2 → ‖RhGap.towerCharacter (↑(RhGap.p n)) ρ ^ 1‖ ≠ ‖RhGap.towerCharacter (↑(RhGap.p n) ^ 2) ρ ^ 1‖
+'RhGap.chi3_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.chi3_completedLFunction_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.chi3_differentiable_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.combined_floor_weight_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.inert_surviving_floor_eq_tower_over_p_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.inert_radial_grid_ne_split_radial_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

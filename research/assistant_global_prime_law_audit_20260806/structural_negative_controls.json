@@ -1,0 +1,88 @@
+{
+  "purpose": "falsification controls only; not a proof",
+  "limit": 1000000,
+  "nmax": 30,
+  "seed": 123,
+  "tolerance": 1e-7,
+  "event_count": 78734,
+  "prime_count": 78498,
+  "finite_global_law_scan_script_sha256": "c08ac3ffe6768adf6f6b4cdccfc9fa721b737864fcbaa1e779f913b876804f63",
+  "script_sha256": "e7bd67d3403d593a5dcd493853cb1d06512af93d01ef6826020212aac4390cfb",
+  "output_sha256": "0c539a41cf8cbaf9d63a7dfa4cc1fb712670904ce9a642533bd64d0aad33a177",
+  "wall_clock_seconds": 0.25760459899902344,
+  "controls": {
+    "actual_complete_von_mangoldt": {
+      "first_bad_from_n_ge_4": null,
+      "minimum_over_n_ge_4": 0.022868884268903766,
+      "all_nonnegative_from_n_ge_4": true
+    },
+    "shuffled_weights": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -1945.6587253172956,
+        "negative_count": 78658,
+        "argmin_event": 999983
+      },
+      "all_nonnegative_from_n_ge_4": false
+    },
+    "reversed_weights": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -3082.005513926286,
+        "negative_count": 20783,
+        "argmin_event": 999983
+      },
+      "all_nonnegative_from_n_ge_4": false
+    },
+    "constant_mean_weight": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -1893.240833242057,
+        "negative_count": 78658,
+        "argmin_event": 999983
+      },
+      "all_nonnegative_from_n_ge_4": false
+    },
+    "half_deleted_rescaled": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -1.194508816136882,
+        "negative_count": 57468,
+        "argmin_event": 398621
+      },
+      "minimum_over_n_ge_4": -3.3947602771289755,
+      "all_nonnegative_from_n_ge_4": false
+    },
+    "lognormal_20pct_perturbation": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -7.241518428564001,
+        "negative_count": 71335,
+        "argmin_event": 999101
+      },
+      "all_nonnegative_from_n_ge_4": false
+    },
+    "primes_only_no_prime_powers": {
+      "first_bad_from_n_ge_4": {
+        "from_n": 4,
+        "minimum_increment": -0.030030171560345043,
+        "negative_count": 163,
+        "argmin_event": 24137
+      },
+      "all_nonnegative_from_n_ge_4": false
+    }
+  },
+  "affine_adjacent_order_control": {
+    "pair_count": 78732,
+    "real_order_preferred_count": 37902,
+    "real_order_rejected_count": 40830,
+    "rejected_fraction": 0.5185947264136564,
+    "minimum_cross_product_margin": -0.05393345596290744,
+    "argmin_middle_event": 4
+  },
+  "conclusions": [
+    "Finite n-monotonicity is not a tautology of nonnegative weights or fixed positions.",
+    "Prime-power terms are essential at the tested scale.",
+    "A local affine two-block order certificate is refuted on roughly half of adjacent pairs."
+  ]
+}

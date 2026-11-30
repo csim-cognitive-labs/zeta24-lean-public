@@ -1,0 +1,22 @@
+[
+ {
+  "id": "V0",
+  "status": "PASS",
+  "detail": "signe/normalisation : max|N_reconstruit - N_predit(hauteurs publiees, beta=1/2)| = 1.73e-07"
+ },
+ {
+  "id": "V1",
+  "status": "PASS",
+  "detail": "3 premieres : 3/3 (err max 1.3e-08) ; 10 : 10/10 (err max 1.3e-08) ; 100 : 100/100 (err mediane 1.3e-08)"
+ },
+ {
+  "id": "V2",
+  "status": "PASS",
+  "detail": "composantes parasites (|ecart|>0.5) : 0 ; hauteurs publiees manquees dans la plage : 0/105"
+ },
+ {
+  "id": "V3",
+  "status": "PASS",
+  "detail": "beta_hat - 1/2 : 10 premieres max 1.4e-08, mediane (bien appariees) 1.6e-08"
+ }
+]

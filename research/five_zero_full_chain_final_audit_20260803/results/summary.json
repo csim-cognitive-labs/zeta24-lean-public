@@ -1,0 +1,31 @@
+{
+  "stage": 3,
+  "dps": 100,
+  "tolerance": "1.0e-80",
+  "x_values_tested": [
+    "10.0",
+    "30.0",
+    "100.0",
+    "300.0",
+    "1000.0",
+    "3000.0",
+    "10000.0",
+    "30000.0",
+    "100000.0",
+    "300000.0",
+    "1000000.0"
+  ],
+  "timings": {
+    "sieve_seconds": 0.11779594421386719,
+    "sieve_limit": 1200100,
+    "num_primes_sieved": 92942,
+    "base_change_seconds": 1.3647301197052002,
+    "two_block_seconds": 3.486393451690674,
+    "abel_seconds": 0.955305814743042,
+    "zetazero_seconds": 0.17606568336486816
+  },
+  "base_change_max_abs_residual": "9.1439e-100",
+  "two_block_max_ratio": "0.069298",
+  "synthetic_full_orbit_zero_gaps": 5,
+  "broken_symmetry_control_zero_gaps": 0
+}

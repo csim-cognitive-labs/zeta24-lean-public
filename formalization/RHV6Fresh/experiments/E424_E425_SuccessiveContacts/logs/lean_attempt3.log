@@ -1,0 +1,17 @@
+31565:✖ [9041/9041] Building RHV6Fresh.Terminal.SuccessiveContactConstraints (8.8s)
+31567:warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+31570:warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+31573:warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:142:100: This line exceeds the 100 character limit, please shorten it!
+31576:error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:210:26: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+31598:error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:238:76: Unknown constant `Complex.ofReal_mul_im`
+31599:error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:237:46: unsolved goals
+31608:warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:314:100: This line exceeds the 100 character limit, please shorten it!
+31611:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:329:0: 'RHV6Fresh.towerValue_step_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+31612:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:330:0: 'RHV6Fresh.crossRatios_eq_iff_same_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+31613:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:331:0: 'RHV6Fresh.pair_axis_at_contact_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+31614:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:332:0: 'RHV6Fresh.OffCarrier.arrival_crossRatio_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+31615:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:333:0: 'RHV6Fresh.OffCarrier.radialShift_read_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+31616:info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:334:0: 'RHV6Fresh.OffCarrier.pair_not_on_axis_at_zero_contact' depends on axioms: [propext,
+31620:error: Lean exited with code 1
+31622:- RHV6Fresh.Terminal.SuccessiveContactConstraints
+31623:error: build failed

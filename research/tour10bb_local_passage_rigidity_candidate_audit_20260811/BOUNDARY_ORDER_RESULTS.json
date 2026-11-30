@@ -1,0 +1,17 @@
+{
+  "boundary_groups": {
+    "1->1": {"circular_resultant": 0.1347013776342658, "count": 247827},
+    "1->5": {"circular_resultant": 0.13434083815270895, "count": 252000},
+    "5->1": {"circular_resultant": 0.13433066670856894, "count": 252000},
+    "5->5": {"circular_resultant": 0.13474026180112322, "count": 248167}
+  },
+  "boundary_mutual_information_nats": 1.3477217517280304e-06,
+  "experiment_id": "E031-B",
+  "global_circular_resultant": 0.13452442794917233,
+  "interpretation": "entry/exit boundary class does not concentrate the passage phase beyond the global distribution in this tested representation",
+  "name": "pattern boundary/order phase coupling control",
+  "pair": "z1-z2",
+  "pattern_length": 4,
+  "phase_feature": "arg passageScaleCharacter at log(left prime), 3 sectors",
+  "proof_premise": false
+}

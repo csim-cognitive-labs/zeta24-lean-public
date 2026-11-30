@@ -1,0 +1,14 @@
+nom,fichier,ligne,définition (source)
+zeroTerm,RHV6Fresh/RHV6Fresh/Terminal/ExplicitFormulaLink.lean,67,noncomputable def zeroTerm (z : TrueZero) (q : ℝ) : ℂ := (q : ℂ) ^ zeroPoint z / zeroPoint z 
+pairContribution,RHV6Fresh/RHV6Fresh/Terminal/FirstGainPremise.lean,109,noncomputable def pairContribution (z : TrueZero) (x : ℝ) : ℝ := -2 * (zeroTerm z x).re  /-- Support du zéro : `‖ρ‖ = √(β² + T²)`. -/
+normalizedRadius,RHV6Fresh/RHV6Fresh/Terminal/OnRadialRing.lean,43,noncomputable def normalizedRadius (z : TrueZero) (x : ℝ) : ℝ := ‖zeroTerm z x‖ / Real.sqrt x  /-- Rayon ON à la hauteur `T` : `1/√(T² + 1/4)`. -/
+pointCurve,RHV6Fresh/RHV6Fresh/Terminal/MirrorLoop.lean,41,noncomputable def pointCurve (ρ : ℂ) (u : ℝ) : ℂ := ((Real.exp (-(u / 2)) : ℝ) : ℂ) * (Complex.exp (u * ρ) / ρ) 
+rescaledTower,RHV6Fresh/RHV6Fresh/Terminal/EngagedAllConstraints.lean,25,noncomputable def rescaledTower (z : TrueZero) (u : ℝ) : ℂ := ((Real.exp (-(u / 2)) : ℝ) : ℂ) * zeroTerm z (Real.exp u) 
+towerPosition,RHV6Fresh/RHV6Fresh/Direct/PivotCell.lean,50,noncomputable def towerPosition (z : TrueZero) (q : ℝ) : ℝ := (rZeroHeight z.1 * Real.log q - (towerMotionOf z).phase) / Real.pi 
+windingContact,RHV6Fresh/RHV6Fresh/Terminal/TowerWinding.lean,33,noncomputable def windingContact (β T k : ℝ) : ℝ := Real.exp ((Real.arctan (T / β) + k * Real.pi) / T) 
+lineContact,RHV6Fresh/RHV6Fresh/Terminal/DiagonalPassage.lean,57,noncomputable def lineContact (T : ℝ) (k : ℤ) : ℝ := Real.exp ((linePhase T + (k : ℝ) * Real.pi) / T) 
+radialFactor,RHV6Fresh/RHV6Fresh/Terminal/DiagonalPassage.lean,63,noncomputable def radialFactor (z : TrueZero) : ℝ := Real.exp (((towerMotionOf z).phase - linePhase (rZeroHeight z.1)) / rZeroHeight z.1) 
+contactOffset,RHV6Fresh/RHV6Fresh/Terminal/ContactSensitivity.lean,66,"noncomputable def contactOffset (β T : ℝ) : ℝ := Real.arctan (β / T) / T  /-- Le décalage d'un zéro est `δ(β, T)` à tout étage (`extremum_contact_offset`). -/"
+countingGapTerm,RHV6Fresh/RHV6Fresh/Terminal/LocalPrimeGapSynchronization.lean,84,"noncomputable def countingGapTerm (ρ : ℂ) (a b : ℝ) : ℂ := ∫ t in a..b, countingDensity ρ t  /-- Contribution signée réelle du point `ρ` (regroupé avec son conjugué) à l'écart premier `I`. -/"
+firstField,RHV6Fresh/RHV6Fresh/Terminal/FirstZeroField.lean,38,"noncomputable def firstField (z₁ : TrueZero) (x : ℝ) : ℝ := ‖zeroTerm z₁ x‖  /-- **`w` est dans le champ de `z₁`** : sa Tour ne dépasse jamais celle de `z₁`, en aucun `x ≥ 1`. -/"
+Gamma_E205 (représentation),experiments/e205_counting_field.py,,"Γ_ρ(x) = ρ + q_ρ(x) − q_ρ(1) : translation d’ancrage, CONVENTION de représentation (aucun objet Lean)"

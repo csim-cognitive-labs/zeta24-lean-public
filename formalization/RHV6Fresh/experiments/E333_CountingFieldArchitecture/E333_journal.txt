@@ -1,0 +1,139 @@
+
+=== A : contributions b_1, b_2, b_3, S_3, S_100, S_1000 sur un seul repère, x ∈ [2, 60], unités de comptage
+  [PASS] A1 S_3 = b_1 + b_2 + b_3 (deux implémentations) : écart max 0.0e+00
+  [PASS] A2 branche Ei(z) = −E1(−z) + iπ (Im z > 0) contre scipy : écart max 9.9e-16
+  RMS de (F + S_3 − J0) sur ]2,5 ; 60] (grille) : 0.2628
+  RMS de (F + S_100 − J0) sur ]2,5 ; 60] (grille) : 0.1053
+  RMS de (F + S_1000 − J0) sur ]2,5 ; 60] (grille) : 0.0423
+  max |b_j| sur [2, 60] : b_1 0.2655, b_2 0.1785, b_3 0.1625
+
+=== B : fréquences — période log 2π/T, période algébrique locale 2πx/T, D_k, demi-périodes par écart
+  zéro 1 : T = 14.134725, période en u = log x : 2π/T = 0.44452 ; période locale en x : 2πx/T = 0.889 (x=2), 4.445 (x=10), 44.452 (x=100), 444.521 (x=1000)
+  [PASS] B1 zéro 1 : D_(k+1)/D_k = e^(π/T) : écart relatif max 6.7e-16
+  [PASS] B2 zéro 1 : (ΔD − πD/T)/ΔD = 1 − (π/T)/(e^(π/T) − 1) (constant, ≈ π/(2T)) : valeur 0.10702 ; π/(2T) = 0.11113
+  zéro 2 : T = 21.022040, période en u = log x : 2π/T = 0.29889 ; période locale en x : 2πx/T = 0.598 (x=2), 2.989 (x=10), 29.889 (x=100), 298.886 (x=1000)
+  [PASS] B1 zéro 2 : D_(k+1)/D_k = e^(π/T) : écart relatif max 1.3e-15
+  [PASS] B2 zéro 2 : (ΔD − πD/T)/ΔD = 1 − (π/T)/(e^(π/T) − 1) (constant, ≈ π/(2T)) : valeur 0.07286 ; π/(2T) = 0.07472
+  zéro 3 : T = 25.010858, période en u = log x : 2π/T = 0.25122 ; période locale en x : 2πx/T = 0.502 (x=2), 2.512 (x=10), 25.122 (x=100), 251.218 (x=1000)
+  [PASS] B1 zéro 3 : D_(k+1)/D_k = e^(π/T) : écart relatif max 1.1e-15
+  [PASS] B2 zéro 3 : (ΔD − πD/T)/ΔD = 1 − (π/T)/(e^(π/T) − 1) (constant, ≈ π/(2T)) : valeur 0.06149 ; π/(2T) = 0.06280
+  zéro    1 (T = 14.135) : demi-périodes par écart moyenne 0.167, min 0.0102, max 2.30, fraction < 1 : 0.964 ; corr(h, g) -0.106 ; Spearman(h, g/p) 1.0000
+  [PASS] B3 zéro 1 : h_n = T log(p_(n+1)/p_n)/π est fonction de g_n/p_n seul (Spearman = 1) : identité, aucune lecture du zéro au-delà de T
+  zéro   10 (T = 49.774) : demi-périodes par écart moyenne 0.589, min 0.0359, max 8.09, fraction < 1 : 0.874 ; corr(h, g) -0.106 ; Spearman(h, g/p) 1.0000
+  [PASS] B3 zéro 10 : h_n = T log(p_(n+1)/p_n)/π est fonction de g_n/p_n seul (Spearman = 1) : identité, aucune lecture du zéro au-delà de T
+  zéro  100 (T = 236.524) : demi-périodes par écart moyenne 2.800, min 0.1707, max 38.46, fraction < 1 : 0.473 ; corr(h, g) -0.106 ; Spearman(h, g/p) 1.0000
+  [PASS] B3 zéro 100 : h_n = T log(p_(n+1)/p_n)/π est fonction de g_n/p_n seul (Spearman = 1) : identité, aucune lecture du zéro au-delà de T
+  zéro 1000 (T = 1419.422) : demi-périodes par écart moyenne 16.805, min 1.0245, max 230.80, fraction < 1 : 0.000 ; corr(h, g) -0.106 ; Spearman(h, g/p) 1.0000
+  [PASS] B3 zéro 1000 : h_n = T log(p_(n+1)/p_n)/π est fonction de g_n/p_n seul (Spearman = 1) : identité, aucune lecture du zéro au-delà de T
+
+=== C : amplitudes du zéro 1 — trois niveaux, unités explicites
+  [PASS] C1 |U| = 1 : niveau 1, sans unité
+  [PASS] C2 |W| = e^((β−1/2)u) = 1 pour β = 1/2 (facteur présent, égal à 1, non retiré) : niveau 2, sans unité
+  [PASS] C3 b'(x)·log x = c'(x) (différences centrées) : écart relatif max 5.5e-11
+  [PASS] C4 dérivée de b = −2 x^(β−1) cos(T log x)/log x : écart relatif max 1.1e-11
+  [PASS] C5 erreur relative de l'asymptotique −2Re(x^ρ/(ρ log x)) ≈ 1/(|ρ| log x) (rapport ∈ [0,3 ; 1,7] au-delà de 10⁴, hors annulations) : médiane du rapport 0.702, max 1.000
+  [PASS] C6 enveloppe 2|Ei(ρ log x)| / (2x^β/(|ρ| log x)) → 1 : à x = 10¹² : 0.99945 ; à x = 2 : 22.722
+  unités : U = e^{iTu}                  | sans unité                                              | |U| = 1
+  unités : W = e^{(β−1/2)u} e^{iTu}     | sans unité ; facteur x^{β−1/2} = 1 pour β = 1/2         | |W| = 1
+  unités : b(x) = −2 Re Ei(ρ log x)     | unités de comptage (canal J, saut 1 par premier)        | enveloppe 2|Ei| ~ 2√x/(|ρ| log x)
+  unités : b'(x)                        | comptage par unité de x                                 | enveloppe 2x^{β−1}/log x
+  unités : c(x) = −2 Re(x^ρ/ρ)          | unités du canal ψ (ψ − x, poids log p)                  | enveloppe 2x^β/|ρ|
+  unités : c'(x) = b'(x)·log x          | ψ par unité de x                                        | enveloppe 2x^{β−1} (c' = −2 Re x^{ρ−1})
+
+=== D : familles de contacts C, D, Z, B (séparées) pour les zéros 1, 2, 3 sur [2, 1000]
+  [PASS] D1 zéro 1 : log(D_k/C_k) = arctan(β/T)/T : prédit 2.501579e-03, écart max 6.4e-16 (28 indices)
+  [PASS] D2 zéro 1 : log(Z_k/C_k) = π/(2T) : π/(2T) = 0.111130
+  zéro 1 : 28 zéros de b ; décalage u_B − u_Z mesuré de +7.262e-04 à +5.510e-03 ; |mesuré − ordre 1| max 6.68e-05 ; |mesuré − ordre 3| max 9.01e-06
+  [PASS] D3 zéro 1 : u_B − u_Z ≈ −arg(1 + 1/(ρ log x))/T (ordre 1, erreur < 10 % du décalage hors x < 5) : erreur relative max 0.001
+  [PASS] D4 zéro 1 : inversion tangentielle sur C restitue (β, T) : |ΔT| max 4.1e-14, |Δβ| max 3.7e-12
+  inversion appliquée à D : T ∈ [14.134725, 14.134725], « β » ∈ [-3.74e-12, 1.58e-12] (tan infinie : 0, pas β)
+  inversion appliquée à Z : « β » ∈ [-399.5809, -399.5809] (= −T²/β = -399.58)
+  inversion appliquée à B : T ∈ [14.1363, 14.2027], « β » ∈ [-14908.261, 13919.345]
+  [PASS] D5 zéro 1 : l'inversion sur D ne donne pas β (donne ≈ 0) : 
+  distances des 168 premiers (fraction de l'espacement π/T, ∈ [0, ½]) : C: moy 0.255, < ¼ esp. 0.452 (témoin li⁻¹ : 0.246, 0.500) ; D: moy 0.254, < ¼ esp. 0.458 (témoin li⁻¹ : 0.247, 0.518) ; Z: moy 0.245, < ¼ esp. 0.548 (témoin li⁻¹ : 0.254, 0.500) ; B: moy 0.246, < ¼ esp. 0.554 (témoin li⁻¹ : 0.253, 0.482)
+  (« à moins d'un quart de période locale » = ½ espacement : satisfait par TOUT point, fraction 1 par construction)
+  [PASS] D1 zéro 2 : log(D_k/C_k) = arctan(β/T)/T : prédit 1.131197e-03, écart max 1.4e-15 (41 indices)
+  [PASS] D2 zéro 2 : log(Z_k/C_k) = π/(2T) : π/(2T) = 0.074721
+  zéro 2 : 42 zéros de b ; décalage u_B − u_Z mesuré de +3.291e-04 à +2.983e-03 ; |mesuré − ordre 1| max 2.76e-05 ; |mesuré − ordre 3| max 2.48e-06
+  [PASS] D3 zéro 2 : u_B − u_Z ≈ −arg(1 + 1/(ρ log x))/T (ordre 1, erreur < 10 % du décalage hors x < 5) : erreur relative max 0.001
+  [PASS] D4 zéro 2 : inversion tangentielle sur C restitue (β, T) : |ΔT| max 9.9e-14, |Δβ| max 1.2e-11
+  inversion appliquée à D : T ∈ [21.022040, 21.022040], « β » ∈ [-2.02e-11, 2.74e-11] (tan infinie : 0, pas β)
+  inversion appliquée à Z : « β » ∈ [-883.8523, -883.8523] (= −T²/β = -883.85)
+  inversion appliquée à B : T ∈ [21.0231, 21.0904], « β » ∈ [-33339.366, 86692.019]
+  [PASS] D5 zéro 2 : l'inversion sur D ne donne pas β (donne ≈ 0) : 
+  distances des 168 premiers (fraction de l'espacement π/T, ∈ [0, ½]) : C: moy 0.249, < ¼ esp. 0.500 (témoin li⁻¹ : 0.247, 0.518) ; D: moy 0.250, < ¼ esp. 0.488 (témoin li⁻¹ : 0.247, 0.512) ; Z: moy 0.251, < ¼ esp. 0.500 (témoin li⁻¹ : 0.253, 0.482) ; B: moy 0.251, < ¼ esp. 0.500 (témoin li⁻¹ : 0.253, 0.488)
+  (« à moins d'un quart de période locale » = ½ espacement : satisfait par TOUT point, fraction 1 par construction)
+  [PASS] D1 zéro 3 : log(D_k/C_k) = arctan(β/T)/T : prédit 7.991991e-04, écart max 8.1e-16 (49 indices)
+  [PASS] D2 zéro 3 : log(Z_k/C_k) = π/(2T) : π/(2T) = 0.062805
+  zéro 3 : 49 zéros de b ; décalage u_B − u_Z mesuré de +2.357e-04 à +2.099e-03 ; |mesuré − ordre 1| max 1.38e-05 ; |mesuré − ordre 3| max 8.78e-07
+  [PASS] D3 zéro 3 : u_B − u_Z ≈ −arg(1 + 1/(ρ log x))/T (ordre 1, erreur < 10 % du décalage hors x < 5) : erreur relative max 0.000
+  [PASS] D4 zéro 3 : inversion tangentielle sur C restitue (β, T) : |ΔT| max 2.5e-13, |Δβ| max 3.5e-11
+  inversion appliquée à D : T ∈ [25.010858, 25.010858], « β » ∈ [-2.40e-11, 4.02e-11] (tan infinie : 0, pas β)
+  inversion appliquée à Z : « β » ∈ [-1251.0860, -1251.0860] (= −T²/β = -1251.09)
+  inversion appliquée à B : T ∈ [25.0117, 25.0696], « β » ∈ [-62437.601, 113171.466]
+  [PASS] D5 zéro 3 : l'inversion sur D ne donne pas β (donne ≈ 0) : 
+  distances des 168 premiers (fraction de l'espacement π/T, ∈ [0, ½]) : C: moy 0.238, < ¼ esp. 0.518 (témoin li⁻¹ : 0.254, 0.476) ; D: moy 0.237, < ¼ esp. 0.542 (témoin li⁻¹ : 0.254, 0.470) ; Z: moy 0.262, < ¼ esp. 0.482 (témoin li⁻¹ : 0.246, 0.524) ; B: moy 0.263, < ¼ esp. 0.470 (témoin li⁻¹ : 0.246, 0.530)
+  (« à moins d'un quart de période locale » = ½ espacement : satisfait par TOUT point, fraction 1 par construction)
+
+=== E : mêmes 167 écarts, E_(n,N) = D_n − ΔS_N, N = 3, 10, 100, 1000, 5000
+  [PASS] E1 N=3 : RMS reproduit E332 : 4.877602e-01 contre 4.877602e-01
+  N=    3 : RMS 4.8776e-01 ; par g : g=1 (n=1) 5.737e-02, g=2 (n=35) 5.794e-01, g=4 (n=40) 3.280e-01, g=6 (n=44) 2.025e-01, g≥8 (n=47) 6.821e-01 ; puissances internes : avec 4.260e-01 (n=22), sans 4.965e-01 ; résolus r>1 : 10/167 RMS 0.11847510203491292 / non résolus 0.5021647764918242 ; Spearman(|E|, r) -0.207
+  [PASS] E1 N=10 : RMS reproduit E332 : 4.459099e-01 contre 4.459099e-01
+  N=   10 : RMS 4.4591e-01 ; par g : g=1 (n=1) 5.985e-02, g=2 (n=35) 5.415e-01, g=4 (n=40) 3.051e-01, g=6 (n=44) 2.154e-01, g≥8 (n=47) 6.045e-01 ; puissances internes : avec 4.077e-01 (n=22), sans 4.514e-01 ; résolus r>1 : 21/167 RMS 0.16060347134738848 / non résolus 0.4729960817902294 ; Spearman(|E|, r) -0.327
+  [PASS] E1 N=100 : RMS reproduit E332 : 2.484586e-01 contre 2.484586e-01
+  N=  100 : RMS 2.4846e-01 ; par g : g=1 (n=1) 1.186e-02, g=2 (n=35) 3.151e-01, g=4 (n=40) 1.873e-01, g=6 (n=44) 1.947e-01, g≥8 (n=47) 2.829e-01 ; puissances internes : avec 1.316e-01 (n=22), sans 2.617e-01 ; résolus r>1 : 88/167 RMS 0.15698148691125938 / non résolus 0.3210068508027735 ; Spearman(|E|, r) -0.592
+  [PASS] E1 N=1000 : RMS reproduit E332 : 6.539470e-02 contre 6.539470e-02
+  N= 1000 : RMS 6.5395e-02 ; par g : g=1 (n=1) 1.887e-03, g=2 (n=35) 9.527e-02, g=4 (n=40) 7.237e-02, g=6 (n=44) 3.129e-02, g≥8 (n=47) 5.534e-02 ; puissances internes : avec 2.448e-02 (n=22), sans 6.953e-02 ; résolus r>1 : 167/167 RMS 0.06539470101391026 / non résolus None ; Spearman(|E|, r) -0.644
+  [PASS] E1 N=5000 : RMS reproduit E332 : 1.490002e-02 contre 1.490002e-02
+  N= 5000 : RMS 1.4900e-02 ; par g : g=1 (n=1) 1.384e-03, g=2 (n=35) 1.920e-02, g=4 (n=40) 1.440e-02, g=6 (n=44) 1.015e-02, g≥8 (n=47) 1.553e-02 ; puissances internes : avec 6.541e-03 (n=22), sans 1.579e-02 ; résolus r>1 : 167/167 RMS 0.014900015800918329 / non résolus None ; Spearman(|E|, r) -0.611
+
+=== F : limite spectrale — demi-saut, Gibbs, largeur ; détecteur de pics réimplémenté (grille en u)
+  théorie (noyau de Dirichlet, saut unité) : Si(π)/π − 1/2 = 0.08949 ; largeur 10–90 % = 2y/π·(pπ/T_N), Si(y) = 0,4π ⟹ 0.8916
+   p=  11 N=  100 : (F+S_N−J0)(p) -1.32e-02 ; dépassement 0.1032 ; largeur/(pπ/T_N) 0.8760
+   p=  11 N= 1000 : (F+S_N−J0)(p) -4.60e-05 ; dépassement 0.0895 ; largeur/(pπ/T_N) 0.8910
+   p=  11 N= 5000 : (F+S_N−J0)(p) -2.97e-04 ; dépassement 0.0898 ; largeur/(pπ/T_N) 0.8910
+   p=97 N=100 : non résolu (6·pπ/T_N = 7.73 ≥ écart voisin 4)
+   p=  97 N= 1000 : (F+S_N−J0)(p) +7.12e-03 ; dépassement 0.0828 ; largeur/(pπ/T_N) 0.8670
+   p=  97 N= 5000 : (F+S_N−J0)(p) +3.09e-03 ; dépassement 0.0864 ; largeur/(pπ/T_N) 0.8880
+   p=997 N=100 : non résolu (6·pπ/T_N = 79.45 ≥ écart voisin 6)
+   p=997 N=1000 : non résolu (6·pπ/T_N = 13.24 ≥ écart voisin 6)
+   p= 997 N= 5000 : (F+S_N−J0)(p) +9.65e-04 ; dépassement 0.0888 ; largeur/(pπ/T_N) 0.8670
+  [PASS] F1 valeur au saut → demi-saut (|·| < 5·10⁻³ à N = 5000) : -3.0e-04, +3.1e-03, +9.7e-04
+  [PASS] F2 dépassement ≈ Si(π)/π − 1/2 (|écart| < 0,01, cas résolus N ≥ 1000) : 11_100:0.1032, 11_1000:0.0895, 11_5000:0.0898, 97_1000:0.0828, 97_5000:0.0864, 997_5000:0.0888
+  [PASS] F3 largeur 10–90 % / (pπ/T_N) ≈ 2y/π (|écart| < 0,05) : mesuré 0.867–0.891, théorie 0.892
+  détecteur : hauteur réduite S_N'·πx/T_N, maxima locaux, tolérance pπ/(2T_N), plage xπ/T_N < 1 ; seuils 0,4–0,8
+   N=  100 départ x0=2.0 plage [2.0,75] : seuil 0.4: 20/21 (puiss. 3, autres 0) ; seuil 0.5: 20/21 (puiss. 0, autres 0) ; seuil 0.6: 20/21 (puiss. 0, autres 0) ; seuil 0.7: 19/21 (puiss. 0, autres 0) ; seuil 0.8: 17/21 (puiss. 0, autres 0) ; manqués à 0,6 : [2]
+   N=  100 départ x0=1.5 plage [1.5,75] : seuil 0.4: 21/21 (puiss. 3, autres 0) ; seuil 0.5: 21/21 (puiss. 0, autres 0) ; seuil 0.6: 21/21 (puiss. 0, autres 0) ; seuil 0.7: 20/21 (puiss. 0, autres 0) ; seuil 0.8: 18/21 (puiss. 0, autres 0) ; manqués à 0,6 : []
+   N= 1000 départ x0=2.0 plage [2.0,452] : seuil 0.4: 86/87 (puiss. 8, autres 0) ; seuil 0.5: 86/87 (puiss. 0, autres 0) ; seuil 0.6: 86/87 (puiss. 0, autres 0) ; seuil 0.7: 86/87 (puiss. 0, autres 0) ; seuil 0.8: 82/87 (puiss. 0, autres 0) ; manqués à 0,6 : [2]
+   N= 1000 départ x0=1.5 plage [1.5,452] : seuil 0.4: 87/87 (puiss. 8, autres 0) ; seuil 0.5: 87/87 (puiss. 0, autres 0) ; seuil 0.6: 87/87 (puiss. 0, autres 0) ; seuil 0.7: 87/87 (puiss. 0, autres 0) ; seuil 0.8: 83/87 (puiss. 0, autres 0) ; manqués à 0,6 : []
+   N= 5000 départ x0=2.0 plage [2.0,1000] : seuil 0.4: 167/168 (puiss. 11, autres 0) ; seuil 0.5: 167/168 (puiss. 2, autres 0) ; seuil 0.6: 167/168 (puiss. 0, autres 0) ; seuil 0.7: 167/168 (puiss. 0, autres 0) ; seuil 0.8: 167/168 (puiss. 0, autres 0) ; manqués à 0,6 : [2]
+   N= 5000 départ x0=1.5 plage [1.5,1000] : seuil 0.4: 168/168 (puiss. 11, autres 0) ; seuil 0.5: 168/168 (puiss. 2, autres 0) ; seuil 0.6: 168/168 (puiss. 0, autres 0) ; seuil 0.7: 168/168 (puiss. 0, autres 0) ; seuil 0.8: 168/168 (puiss. 0, autres 0) ; manqués à 0,6 : []
+  [PASS] F4 détecteur réimplémenté, x0 = 2,0, seuil 0,6, N = 5000 : 167/168 (2 manqué, bord), comme E332 : [2]
+  [PASS] F5 départ de grille x0 = 1,5 : le premier 2 est retrouvé (manque d'E332 = effet de bord) : manqués []
+
+=== G : aux contacts C_k du zéro 1 — quel objet est C_k
+  [PASS] G1 c(C_k)/(2C_k^β/|ρ|) = −(−1)^k·… = ±1 (contact d'enveloppe du terme brut) : 28 contacts, écart max 2.2e-16, signes alternés True
+  [PASS] G2 b_1'(C_k) ≠ 0 : C_k n'est pas un extremum de b_1 (ni de c ; les extrema sont D_k) : |cos(T log C_k)| = sin(arctan(β/T))... min 0.03535 = β/|ρ| = 0.03535
+  [PASS] G3 b_1(C_k) ≠ 0 : C_k n'est pas un zéro de b_1 : min |b_1(C_k)| 0.1922
+  [PASS] G4 C_k n'est pas un événement premier (aucun C_k entier ; distance au premier le plus proche > 0) : distance min à un premier 0.0525
+  à N = 5000, |S_N − (J0 − F)| aux C_k : médiane 0.0027, max 0.4132 ; N = 100 : médiane 0.0313
+
+=== H : grammaire — transitions mod 6 et magnitudes ; identité D_n = ΔJ0 − ΔF par écart
+  [PASS] H1 ΔJ0 = 1 + Σ puissances internes 1/k (demi-saut aux deux bornes) : écart max 9.5e-15
+  [PASS] H2 ΔF = ∫ (1 − 1/(t(t²−1)))/log t dt sur chaque écart : écart max 1.6e-13
+  [PASS] H3 D_n = ΔJ0 − ΔF (identité par écart) : écart max 1.6e-13
+  t11 (n=23, g ∈ [6, 12, 18]) : moyenne D -0.268 [-0.467, -0.092] ; RMS E_100 0.198 ; RMS E_5000 0.0071 [0.0050, 0.0091]
+  t15 (n=56, g ∈ [4, 10]) : moyenne D +0.027 [-0.080, +0.136] ; RMS E_100 0.254 ; RMS E_5000 0.0153 [0.0107, 0.0198]
+  t51 (n=57, g ∈ [2, 8, 14, 20]) : moyenne D +0.124 [-0.053, +0.295] ; RMS E_100 0.286 ; RMS E_5000 0.0182 [0.0148, 0.0213]
+  t55 (n=29, g ∈ [6, 12]) : moyenne D -0.094 [-0.212, +0.007] ; RMS E_100 0.198 ; RMS E_5000 0.0115 [0.0084, 0.0144]
+  g= 2 (n= 34) : moyenne D +0.589 [+0.525, +0.637] ; RMS E_5000 0.0195
+  g= 4 (n= 40) : moyenne D +0.267 [+0.206, +0.319] ; RMS E_5000 0.0144
+  g= 6 (n= 44) : moyenne D -0.023 [-0.077, +0.024] ; RMS E_5000 0.0101
+  g= 8 (n= 15) : moyenne D -0.251 [-0.350, -0.164] ; RMS E_5000 0.0156
+  g=10 (n= 16) : moyenne D -0.575 [-0.667, -0.493] ; RMS E_5000 0.0173
+  g=12 (n=  7) : moyenne D -0.928 [-1.093, -0.769] ; RMS E_5000 0.0072
+  g=14 (n=  7) : moyenne D -1.036 [-1.279, -0.780] ; RMS E_5000 0.0159
+  [PASS] H4 classe d'écart mod 6 = transition (g ≡ 0 ⟺ t11/t55, g ≡ 4 ⟺ t15, g ≡ 2 ⟺ t51) : identité
+  corr(D_n, 1 − g_n/log p_n) = 0.9531 (conséquence de l'identité H3, pas une loi)
+
+BILAN : 51 PASS, 0 FAIL ; durée 113 s

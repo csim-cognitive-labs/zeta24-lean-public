@@ -1,0 +1,8 @@
+experiments/TDD_SpectralWindowComposition.lean:12:44: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RHV6Fresh.spectral_window_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.spectral_window_composition_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

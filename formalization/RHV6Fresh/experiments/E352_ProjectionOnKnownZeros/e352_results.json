@@ -1,0 +1,676 @@
+{
+ "ngaps": 5000,
+ "pmax": 48619,
+ "dense_grid": {
+  "lo": 3.912023005428146,
+  "hi": 10.79176967999097,
+  "n": 6880
+ },
+ "n_raw": 226,
+ "n_kept": 118,
+ "rms_signal": 0.008580919363871767,
+ "rms_truth_5000": 0.0006890715377135244,
+ "runs": [
+  {
+   "run": "E349 zeta_5000 (12 modes)",
+   "n_raw": 12,
+   "n_proj": 6,
+   "rms_raw": 0.0023423956820194003,
+   "rms_proj": 0.0021805682012541925,
+   "rms_knownK": 0.0021805682012541925,
+   "rms_proj_plus_tail": 0.0006890715377135243,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "run": "E350 variants_5000_hann",
+   "n_raw": 15,
+   "n_proj": 5,
+   "rms_raw": 0.045691524612989004,
+   "rms_proj": 0.002383419922704949,
+   "rms_knownK": 0.002383419922704949,
+   "rms_proj_plus_tail": 0.0006890715377135243,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "run": "E350 horizons_128_hann",
+   "n_raw": 8,
+   "n_proj": 2,
+   "rms_raw": 0.005377024349068294,
+   "rms_proj": 0.00390981217163719,
+   "rms_knownK": 0.00390981217163719,
+   "rms_proj_plus_tail": 0.0006890715377135243,
+   "ranks": [
+    1,
+    2
+   ]
+  },
+  {
+   "run": "E345 masked_all K=5 (128 \u00e9carts)",
+   "n_raw": 5,
+   "n_proj": 5,
+   "rms_raw": 0.002667351714093242,
+   "rms_proj": 0.002383419922704949,
+   "rms_knownK": 0.002383419922704949,
+   "rms_proj_plus_tail": 0.0006890715377135243,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "truncation": [
+  [
+   1,
+   0.005046621962544209
+  ],
+  [
+   2,
+   0.00390981217163719
+  ],
+  [
+   3,
+   0.0031791184986675733
+  ],
+  [
+   5,
+   0.002383419922704949
+  ],
+  [
+   8,
+   0.0018295990041744463
+  ],
+  [
+   12,
+   0.0014521230843808851
+  ],
+  [
+   20,
+   0.0010877977824580662
+  ],
+  [
+   50,
+   0.0007589481584845382
+  ],
+  [
+   100,
+   0.0006988434368215994
+  ],
+  [
+   300,
+   0.0006896072832236529
+  ],
+  [
+   1000,
+   0.0006891047915827124
+  ],
+  [
+   2000,
+   0.0006890791917025562
+  ],
+  [
+   5000,
+   0.0006890715377135244
+  ]
+ ],
+ "per_gap": [
+  {
+   "run": "E349 zeta_5000 (12 modes)",
+   "raw": {
+    "same_sign": 0.7444,
+    "relerr_median": 0.6995528259756659,
+    "followed": 0.3732
+   },
+   "proj": {
+    "same_sign": 0.7436,
+    "relerr_median": 0.7138189358195871,
+    "followed": 0.3764
+   },
+   "knownK": {
+    "same_sign": 0.7436,
+    "relerr_median": 0.7138189358195871,
+    "followed": 0.3764
+   }
+  },
+  {
+   "run": "E350 variants_5000_hann",
+   "raw": {
+    "same_sign": 0.6474,
+    "relerr_median": 3.553280647705269,
+    "followed": 0.0548
+   },
+   "proj": {
+    "same_sign": 0.729,
+    "relerr_median": 0.6953237185798204,
+    "followed": 0.3578
+   },
+   "knownK": {
+    "same_sign": 0.729,
+    "relerr_median": 0.6953237185798204,
+    "followed": 0.3578
+   }
+  },
+  {
+   "run": "E350 horizons_128_hann",
+   "raw": {
+    "same_sign": 0.632,
+    "relerr_median": 0.8756897016119093,
+    "followed": 0.1336
+   },
+   "proj": {
+    "same_sign": 0.6856,
+    "relerr_median": 0.839744134497268,
+    "followed": 0.2586
+   },
+   "knownK": {
+    "same_sign": 0.6856,
+    "relerr_median": 0.839744134497268,
+    "followed": 0.2586
+   }
+  },
+  {
+   "run": "E345 masked_all K=5 (128 \u00e9carts)",
+   "raw": {
+    "same_sign": 0.7292,
+    "relerr_median": 0.7155949135235857,
+    "followed": 0.3688
+   },
+   "proj": {
+    "same_sign": 0.729,
+    "relerr_median": 0.6953237185798204,
+    "followed": 0.3578
+   },
+   "knownK": {
+    "same_sign": 0.729,
+    "relerr_median": 0.6953237185798204,
+    "followed": 0.3578
+   }
+  }
+ ],
+ "per_gap_truncation": [
+  [
+   1,
+   {
+    "same_sign": 0.6334,
+    "relerr_median": 0.872886031920981,
+    "followed": 0.2376
+   }
+  ],
+  [
+   2,
+   {
+    "same_sign": 0.6856,
+    "relerr_median": 0.839744134497268,
+    "followed": 0.2586
+   }
+  ],
+  [
+   3,
+   {
+    "same_sign": 0.7268,
+    "relerr_median": 0.7805721857759246,
+    "followed": 0.2676
+   }
+  ],
+  [
+   5,
+   {
+    "same_sign": 0.729,
+    "relerr_median": 0.6953237185798204,
+    "followed": 0.3578
+   }
+  ],
+  [
+   8,
+   {
+    "same_sign": 0.7828,
+    "relerr_median": 0.6360734974920123,
+    "followed": 0.4126
+   }
+  ],
+  [
+   12,
+   {
+    "same_sign": 0.8008,
+    "relerr_median": 0.5877841764230365,
+    "followed": 0.4342
+   }
+  ],
+  [
+   20,
+   {
+    "same_sign": 0.8286,
+    "relerr_median": 0.5011289158514755,
+    "followed": 0.4984
+   }
+  ],
+  [
+   50,
+   {
+    "same_sign": 0.8964,
+    "relerr_median": 0.3715986600444781,
+    "followed": 0.603
+   }
+  ],
+  [
+   100,
+   {
+    "same_sign": 0.9076,
+    "relerr_median": 0.29507506965874364,
+    "followed": 0.6558
+   }
+  ],
+  [
+   300,
+   {
+    "same_sign": 0.9406,
+    "relerr_median": 0.19358612467496986,
+    "followed": 0.768
+   }
+  ],
+  [
+   1000,
+   {
+    "same_sign": 0.9698,
+    "relerr_median": 0.09382495020361696,
+    "followed": 0.8688
+   }
+  ],
+  [
+   2000,
+   {
+    "same_sign": 0.9818,
+    "relerr_median": 0.05541297819789831,
+    "followed": 0.9246
+   }
+  ],
+  [
+   5000,
+   {
+    "same_sign": 0.9918,
+    "relerr_median": 0.02038157244173492,
+    "followed": 0.9664
+   }
+  ]
+ ],
+ "witness": {
+  "K": 5,
+  "rms_signal": 0.022503587000206427,
+  "rms_raw": 0.0065228752377074406,
+  "rms_proj_zeta_values": 0.01486272772143583,
+  "rms_proj_witness_values": 0.006151782950975229,
+  "rms_truth_5000pairs": 0.0015129705229495925
+ },
+ "beta_after_projection": [
+  {
+   "rank": 1,
+   "T": 14.134725142,
+   "beta_raw_E349": 0.5009340669234875,
+   "beta_at_Tn_signal": 0.4995981287995089,
+   "beta_at_Tn_others_removed": 0.4993663364467393
+  },
+  {
+   "rank": 2,
+   "T": 21.022039639,
+   "beta_raw_E349": 0.5046352202432639,
+   "beta_at_Tn_signal": 0.4951269318901451,
+   "beta_at_Tn_others_removed": 0.49803109489878605
+  },
+  {
+   "rank": 3,
+   "T": 25.01085758,
+   "beta_raw_E349": 0.519865446550376,
+   "beta_at_Tn_signal": 0.4901871759108421,
+   "beta_at_Tn_others_removed": 0.4971987911213571
+  },
+  {
+   "rank": 4,
+   "T": 30.424876126,
+   "beta_raw_E349": 0.5048644670697662,
+   "beta_at_Tn_signal": 0.4478838813710602,
+   "beta_at_Tn_others_removed": 0.4951158827180509
+  },
+  {
+   "rank": 5,
+   "T": 32.935061588,
+   "beta_raw_E349": 0.49809136458143166,
+   "beta_at_Tn_signal": 0.4347144224004713,
+   "beta_at_Tn_others_removed": 0.494307827195749
+  },
+  {
+   "rank": 6,
+   "T": 37.586178159,
+   "beta_raw_E349": 0.4874710542958305,
+   "beta_at_Tn_signal": 0.4970810701418207,
+   "beta_at_Tn_others_removed": 0.4966085198664219
+  },
+  {
+   "rank": 7,
+   "T": 40.918719012,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.3732953608858217,
+   "beta_at_Tn_others_removed": 0.4928002450633986
+  },
+  {
+   "rank": 8,
+   "T": 43.327073281,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.3326528757833901,
+   "beta_at_Tn_others_removed": 0.48955627658127143
+  },
+  {
+   "rank": 9,
+   "T": 48.005150881,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.4667504212794421,
+   "beta_at_Tn_others_removed": 0.49466421701769114
+  },
+  {
+   "rank": 10,
+   "T": 49.773832478,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.4087204480891411,
+   "beta_at_Tn_others_removed": 0.5011300436365697
+  },
+  {
+   "rank": 11,
+   "T": 52.970321478,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.46674788453750393,
+   "beta_at_Tn_others_removed": 0.49617364447552803
+  },
+  {
+   "rank": 12,
+   "T": 56.446247697,
+   "beta_raw_E349": null,
+   "beta_at_Tn_signal": 0.5315924210516428,
+   "beta_at_Tn_others_removed": 0.48527103930780935
+  }
+ ],
+ "e346_admissible_projected": [
+  {
+   "regime": "I_128_corrections",
+   "target_rank": 1,
+   "T_range": [
+    14.1,
+    14.2
+   ],
+   "beta_range": "(0.4/0.525)",
+   "projected_ranks": [
+    1
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "II_384_levels",
+   "target_rank": 1,
+   "T_range": [
+    14.1,
+    14.1
+   ],
+   "beta_range": "(0.475/0.55)",
+   "projected_ranks": [
+    1
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_1",
+   "target_rank": 2,
+   "T_range": [
+    27.7,
+    37.8
+   ],
+   "beta_range": "(0.35/0.55)",
+   "projected_ranks": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "projected_betas": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_1_with_height_and_side",
+   "target_rank": 2,
+   "T_range": [
+    27.7,
+    37.8
+   ],
+   "beta_range": "(0.35/0.5)",
+   "projected_ranks": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "projected_betas": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_2",
+   "target_rank": 3,
+   "T_range": [
+    25.1,
+    25.1
+   ],
+   "beta_range": "(0.4/0.525)",
+   "projected_ranks": [
+    3
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_2_with_height_and_side",
+   "target_rank": 3,
+   "T_range": [
+    25.1,
+    25.1
+   ],
+   "beta_range": "(0.4/0.5)",
+   "projected_ranks": [
+    3
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_3",
+   "target_rank": 4,
+   "T_range": [
+    26.1,
+    39.3
+   ],
+   "beta_range": "(0.325/0.55)",
+   "projected_ranks": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "projected_betas": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_3_with_height_and_side",
+   "target_rank": 4,
+   "T_range": [
+    26.1,
+    39.3
+   ],
+   "beta_range": "(0.325/0.5)",
+   "projected_ranks": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "projected_betas": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_4",
+   "target_rank": 5,
+   "T_range": [
+    32.9,
+    32.9
+   ],
+   "beta_range": "(0.45/0.55)",
+   "projected_ranks": [
+    5
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_engaged_given_4_with_height_and_side",
+   "target_rank": 5,
+   "T_range": [
+    32.9,
+    32.9
+   ],
+   "beta_range": "(0.45/0.5)",
+   "projected_ranks": [
+    5
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_levels_engaged_given_1",
+   "target_rank": 2,
+   "T_range": [
+    21.0,
+    21.0
+   ],
+   "beta_range": "(0.475/0.55)",
+   "projected_ranks": [
+    2
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_levels_engaged_given_2",
+   "target_rank": 3,
+   "T_range": [
+    25.0,
+    25.0
+   ],
+   "beta_range": "(0.475/0.55)",
+   "projected_ranks": [
+    3
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_levels_engaged_given_3",
+   "target_rank": 4,
+   "T_range": [
+    30.4,
+    30.5
+   ],
+   "beta_range": "(0.45/0.55)",
+   "projected_ranks": [
+    4
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  },
+  {
+   "regime": "III_levels_engaged_given_4",
+   "target_rank": 5,
+   "T_range": [
+    32.9,
+    32.9
+   ],
+   "beta_range": "(0.475/0.575)",
+   "projected_ranks": [
+    5
+   ],
+   "projected_betas": [
+    0.5
+   ]
+  }
+ ],
+ "elapsed_s": 26.686384916305542,
+ "log": [
+  "canal : 5000 \u00e9carts, p_max = 48619, grille dense 6880 points sur u \u2208 [3.912, 10.792] ; 0.0s",
+  "reconstructions brutes collect\u00e9es : 226 (z\u00eata), 18 (t\u00e9moin)",
+  "projet\u00e9s : 118 gard\u00e9s, 108 doublons (parasites d'horizon fini) ; |\u0394T| m\u00e9dian 0.0057, |\u0394T|/r\u00e9solution m\u00e9dian 0.009, |\u0394\u03b2| m\u00e9dian 0.0136",
+  "r\u00e9f\u00e9rence : 5000 z\u00e9ros connus, RMS r\u00e9siduel sur la grille dense 6.891e-04 (RMS du signal 8.581e-03)",
+  "  E349 zeta_5000 (12 modes): K_proj=6 rangs [1, 2, 3, 4, 5, 6] | RMS brute 2.3424e-03 | projet\u00e9e 2.1806e-03 | connus 1..6 2.1806e-03 | projet\u00e9e + queue 5000 6.8907e-04",
+  "  E350 variants_5000_hann: K_proj=5 rangs [1, 2, 3, 4, 5] | RMS brute 4.5692e-02 | projet\u00e9e 2.3834e-03 | connus 1..5 2.3834e-03 | projet\u00e9e + queue 5000 6.8907e-04",
+  "  E350 horizons_128_hann: K_proj=2 rangs [1, 2] | RMS brute 5.3770e-03 | projet\u00e9e 3.9098e-03 | connus 1..2 3.9098e-03 | projet\u00e9e + queue 5000 6.8907e-04",
+  "  E345 masked_all K=5 (128 \u00e9carts): K_proj=5 rangs [1, 2, 3, 4, 5] | RMS brute 2.6674e-03 | projet\u00e9e 2.3834e-03 | connus 1..5 2.3834e-03 | projet\u00e9e + queue 5000 6.8907e-04",
+  "troncature de la somme connue : N=1: 5.047e-03, N=2: 3.910e-03, N=3: 3.179e-03, N=5: 2.383e-03, N=8: 1.830e-03, N=12: 1.452e-03, N=20: 1.088e-03, N=50: 7.589e-04, N=100: 6.988e-04, N=300: 6.896e-04, N=1000: 6.891e-04, N=2000: 6.891e-04, N=5000: 6.891e-04",
+  "synchronisation par \u00e9cart (5000 \u00e9carts), part suivie \u00e0 50 % : N=1: 0.238, N=2: 0.259, N=3: 0.268, N=5: 0.358, N=8: 0.413, N=12: 0.434, N=20: 0.498, N=50: 0.603, N=100: 0.656, N=300: 0.768, N=1000: 0.869, N=2000: 0.925, N=5000: 0.966",
+  "  E349 zeta_5000 (12 modes): brute suivie 0.373 (signe 0.744) | projet\u00e9e 0.376 (signe 0.744)",
+  "  E350 variants_5000_hann: brute suivie 0.055 (signe 0.647) | projet\u00e9e 0.358 (signe 0.729)",
+  "  E350 horizons_128_hann: brute suivie 0.134 (signe 0.632) | projet\u00e9e 0.259 (signe 0.686)",
+  "  E345 masked_all K=5 (128 \u00e9carts): brute suivie 0.369 (signe 0.729) | projet\u00e9e 0.358 (signe 0.729)",
+  "t\u00e9moin (5000 \u00e9carts) : K=5 ; RMS signal 2.250e-02 | brute 6.523e-03 | projet\u00e9e sur (T_n, 1/2) 1.486e-02 | projet\u00e9e sur (T_n, 1/2 \u00b1 \u03b4) 6.152e-03 | v\u00e9rit\u00e9 5000 paires 1.513e-03",
+  "  rang 1 T=14.134725 : \u03b2\u0302 brute E349 0.5009 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4996 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49937",
+  "  rang 2 T=21.022040 : \u03b2\u0302 brute E349 0.5046 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4951 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49803",
+  "  rang 3 T=25.010858 : \u03b2\u0302 brute E349 0.5199 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4902 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49720",
+  "  rang 4 T=30.424876 : \u03b2\u0302 brute E349 0.5049 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4479 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49512",
+  "  rang 5 T=32.935062 : \u03b2\u0302 brute E349 0.4981 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4347 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49431",
+  "  rang 6 T=37.586178 : \u03b2\u0302 brute E349 0.4875 | \u03b2\u0302 \u00e0 T_n sur le signal 0.4971 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49661",
+  "  rang 7 T=40.918719 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.3733 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49280",
+  "  rang 8 T=43.327073 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.3327 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.48956",
+  "  rang 9 T=48.005151 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.4668 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49466",
+  "  rang 10 T=49.773832 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.4087 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.50113",
+  "  rang 11 T=52.970321 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.4667 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.49617",
+  "  rang 12 T=56.446248 : \u03b2\u0302 brute E349 nan | \u03b2\u0302 \u00e0 T_n sur le signal 0.5316 | \u03b2\u0302 \u00e0 T_n, autres z\u00e9ros connus retir\u00e9s 0.48527",
+  "E346 cellules admissibles projet\u00e9es : I_128_corrections\u2192rangs [1]; II_384_levels\u2192rangs [1]; III_engaged_given_1\u2192rangs [3, 4, 5, 6]; III_engaged_given_1_with_height_and_side\u2192rangs [3, 4, 5, 6]; III_engaged_given_2\u2192rangs [3]; III_engaged_given_2_with_height_and_side\u2192rangs [3]; III_engaged_given_3\u2192rangs [3, 4, 5, 6, 7]; III_engaged_given_3_with_height_and_side\u2192rangs [3, 4, 5, 6, 7]; III_engaged_given_4\u2192rangs [5]; III_engaged_given_4_with_height_and_side\u2192rangs [5]; III_levels_engaged_given_1\u2192rangs [2]; III_levels_engaged_given_2\u2192rangs [3]; III_levels_engaged_given_3\u2192rangs [4]; III_levels_engaged_given_4\u2192rangs [5]"
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "phase_b_rows": 6840,
+  "phase_b_max_relative_identity_error": "5.99407447964187049184484477217957747845829e-95",
+  "phase_c_rows": 1512,
+  "phase_d_tensor_rows": 18,
+  "status": "PASS"
+}

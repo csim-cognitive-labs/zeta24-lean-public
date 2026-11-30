@@ -1,0 +1,3 @@
+'RHV6Fresh.AstraGrammarAnalytic.finite_complex_orientation_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

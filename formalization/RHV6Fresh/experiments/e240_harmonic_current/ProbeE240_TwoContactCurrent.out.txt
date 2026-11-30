@@ -1,0 +1,87 @@
+experiments/e240_harmonic_current/ProbeE240_TwoContactCurrent.lean:18:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hRatio :
+  ∀ (t : ℝ),
+    currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t =
+      Real.exp (2 * (zeroDepth ⟨p.zLaterMember, hL⟩ - zeroDepth ⟨p.zEarlierMember, hE⟩) * t)
+hMono : ∀ {d₁ d₂ : ℝ}, d₁ < d₂ → StrictMono (currentRatio d₁ d₂)
+hWindingFree :
+  ∀ {β T : ℝ},
+    0 < T →
+      0 < β →
+        β < 1 / 2 →
+          ∀ (k : ℤ),
+            1 < windingContact β T ↑k →
+              (1 ≤ paramFactor β T ∧
+                  paramFactor β T < Real.exp (1 / (2 * T) / T) ∧
+                    ∀ (j : ℤ), windingContact β T ↑j = lineContact T j * paramFactor β T) ∧
+                currentRatio 0 (β - 1 / 2) (Real.log (windingContact β T ↑k)) =
+                    Real.exp (2 * (β - 1 / 2) * Real.log (windingContact β T ↑k)) ∧
+                  currentRatio 0 (β - 1 / 2) (Real.log (windingContact β T ↑k)) ≠ 1
+hNormRatio :
+  ∀ (e l : TrueZero) {M₁ M₂ : ℝ},
+    0 < M₁ →
+      M₁ < M₂ →
+        (currentRatio (zeroDepth e) (zeroDepth l) (Real.log M₁) =
+            currentRatio (zeroDepth e) (zeroDepth l) (Real.log M₂) ↔
+          ‖zeroTerm l M₁‖ / ‖zeroTerm e M₁‖ = ‖zeroTerm l M₂‖ / ‖zeroTerm e M₂‖)
+hTowerRatioSq :
+  ∀ {x : ℝ},
+    0 < x →
+      currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) (Real.log x) =
+        (‖zeroTerm ⟨p.zLaterMember, hL⟩ x‖ / ‖zeroTerm ⟨p.zEarlierMember, hE⟩ x‖ *
+            (‖zeroPoint ⟨p.zLaterMember, hL⟩‖ / ‖zeroPoint ⟨p.zEarlierMember, hE⟩‖)) ^
+          2
+⊢ currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩)
+      (Real.log (contactMinusAt ⟨p.zEarlierMember, hE⟩ 0)) =
+    currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩)
+      (Real.log (contactMinusAt ⟨p.zEarlierMember, hE⟩ 1))
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hRatio :
+  ∀ (t : ℝ),
+    currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t =
+      Real.exp (2 * (zeroDepth ⟨p.zLaterMember, hL⟩ - zeroDepth ⟨p.zEarlierMember, hE⟩) * t)
+hMono : ∀ {d₁ d₂ : ℝ}, d₁ < d₂ → StrictMono (currentRatio d₁ d₂)
+hWindingFree :
+  ∀ {β T : ℝ},
+    0 < T →
+      0 < β →
+        β < 1 / 2 →
+          ∀ (k : ℤ),
+            1 < windingContact β T ↑k →
+              (1 ≤ paramFactor β T ∧
+                  paramFactor β T < Real.exp (1 / (2 * T) / T) ∧
+                    ∀ (j : ℤ), windingContact β T ↑j = lineContact T j * paramFactor β T) ∧
+                currentRatio 0 (β - 1 / 2) (Real.log (windingContact β T ↑k)) =
+                    Real.exp (2 * (β - 1 / 2) * Real.log (windingContact β T ↑k)) ∧
+                  currentRatio 0 (β - 1 / 2) (Real.log (windingContact β T ↑k)) ≠ 1
+hNormRatio :
+  ∀ (e l : TrueZero) {M₁ M₂ : ℝ},
+    0 < M₁ →
+      M₁ < M₂ →
+        (currentRatio (zeroDepth e) (zeroDepth l) (Real.log M₁) =
+            currentRatio (zeroDepth e) (zeroDepth l) (Real.log M₂) ↔
+          ‖zeroTerm l M₁‖ / ‖zeroTerm e M₁‖ = ‖zeroTerm l M₂‖ / ‖zeroTerm e M₂‖)
+hTowerRatioSq :
+  ∀ {x : ℝ},
+    0 < x →
+      currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) (Real.log x) =
+        (‖zeroTerm ⟨p.zLaterMember, hL⟩ x‖ / ‖zeroTerm ⟨p.zEarlierMember, hE⟩ x‖ *
+            (‖zeroPoint ⟨p.zLaterMember, hL⟩‖ / ‖zeroPoint ⟨p.zEarlierMember, hE⟩‖)) ^
+          2
+⊢ currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩)
+      (Real.log (contactMinusAt ⟨p.zEarlierMember, hE⟩ 0)) =
+    currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩)
+      (Real.log (contactMinusAt ⟨p.zEarlierMember, hE⟩ 1))

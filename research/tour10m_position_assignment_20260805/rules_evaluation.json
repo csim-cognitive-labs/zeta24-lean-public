@@ -1,0 +1,443 @@
+[
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_0",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": true
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 5,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_1",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": 45,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_2",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": true
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": 44,
+    "premiere_position_non_exacte": 4,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "ordre_decalage_3",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": null,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "densite_globale_par_hauteur",
+    "survit": true
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 6,
+    "premiere_position_non_injective": 6,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "densite_globale_par_hauteur",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": null,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": 2,
+    "premiere_position_ordre_non_conserve": 2,
+    "regle": "position_premiere_la_plus_proche",
+    "survit": false
+  },
+  {
+    "prefixe": 5,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": null,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 10,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 15,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 20,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 30,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 40,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  },
+  {
+    "prefixe": 46,
+    "premiere_position_non_definie": 2,
+    "premiere_position_non_exacte": 0,
+    "premiere_position_non_injective": null,
+    "premiere_position_ordre_non_conserve": 6,
+    "regle": "famille_de_l_ecart_interne",
+    "survit": false
+  }
+]

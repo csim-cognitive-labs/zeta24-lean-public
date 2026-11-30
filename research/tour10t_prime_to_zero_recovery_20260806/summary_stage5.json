@@ -1,0 +1,18 @@
+{
+  "stage": 5,
+  "n_ranks_checked": 5,
+  "n_recovered": 5,
+  "first_unrecovered_rank": null,
+  "tol": 0.08237305628987086,
+  "max_abs_error": 0.0026934660391901843,
+  "median_abs_error": 0.001026329328443154,
+  "errors": [
+    0.0018547046653054622,
+    0.001026329328443154,
+    0.0010060476543110042,
+    0.0003142756404876934,
+    0.0026934660391901843
+  ],
+  "seal_hash_checked": true,
+  "seal_hash": "8ef0d1907388c48f948bec08c7ba3362b47e3d4b05d2b28d3fc19230de8c4106"
+}

@@ -1,0 +1,13 @@
+id	cause	law	controlled	eliminated	remaining	status
+P0	prime states and full historical producer	R(Q,e,l) if independently defined	producer provenance	hidden zero-arrival input	local successor rule	OPEN AUDIT
+P1	mirror symmetry plus unique output	M(e)=e, P(e,l), P(Me,Ml), unique => Ml=l	output under reflected admissibility	duplicate output	reflected admissibility	PROVED CONDITIONAL
+P2	authentic transport law	J_L=A(Q,e)J_E	zero defect	local source if law holds	construction of law	TDD INTERFACE
+P3	amplitude ratio at two scales	I(x)=K x^(betaL-betaE)	relative exponent	beta difference if I independently equal at two scales	individual projection	ALGEBRAIC TOOL
+P4	absolute prime phase	G(Q,u,v)=0	origin u if G exists	phase freedom	independent G	OPEN
+P5	four generators and enriched composition	composition of zero-preservers	all intermediate states	cycle-only argument	generator action on J	OPEN
+P6	full signal uniqueness	S(Z')=S(Z) => Z'=Z	modification at fixed signal	alternative representation	ON property of Z	PROVED UNDER CLASS
+P7	least-factor composite certificates	disjoint weighted partition	selected gap candidates	free candidate selection	spectral transport	OPEN
+P8	infinite projection	uniform projector or Mellin residue	mode extraction	finite-to-infinite leap	uniform remainder	OPEN
+P9	oriented Dirichlet channel	Abel continuation	H(z) for Re z>0	oriented singularities	common channel	PAPER PROVED
+P10	global coverage	full rank/fibre/multiplicity coverage	induction domain	uncovered fibres	coverage theorem	OPEN
+P11	positive arithmetic energy	isometric translation	conditional radial neutralization	positive source if constructed	space/action/modes	FREE HYPOTHESIS

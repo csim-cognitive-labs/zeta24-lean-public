@@ -1,0 +1,29 @@
+{
+  "stage": "ladder_R5",
+  "target": 5,
+  "csv_file": "recovered_zeros_unvalidated_ladder_R5.csv",
+  "sha256": "771c8510d5f748fb7503476a82f37de61c4143f40ca114a6ecc0da6eddd461c3",
+  "params": {
+    "sigma": 0.075,
+    "u_lo": 1.0,
+    "u_hi_full": 16.555438101189427,
+    "u_hi_eff": 15.805438101189427,
+    "du": 0.0142,
+    "n_target": 5,
+    "esprit_order": 40,
+    "band": [
+      0.0,
+      40.0
+    ],
+    "x_max": 15485863,
+    "bin_refine": 64,
+    "max_nfev": 8,
+    "deflated": null
+  },
+  "diagnostics": {
+    "internal_residual": 0.06159451941402522,
+    "n_genuine_esprit_candidates_found": 6,
+    "n_von_mangoldt_entries": 1000664,
+    "elapsed_seconds": 1.0087506771087646
+  }
+}

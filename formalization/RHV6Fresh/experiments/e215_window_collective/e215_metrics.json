@@ -1,0 +1,39 @@
+{
+ "checks": [
+  {
+   "nom": "(I1) log charge = d·(différence seconde) sur 297 fenêtres × 7 profondeurs (écart < 1e−12)",
+   "ok": true
+  },
+  {
+   "nom": "(I2) écart des lectures individuelles = 2d·log(q/p), linéaire en d (écart < 1e−9)",
+   "ok": true
+  },
+  {
+   "nom": "(I3) terme de la paire pair en d (écart < 1e−12)",
+   "ok": true
+  },
+  {
+   "nom": "(I4) |paire − double| / (d²·|double|·log² q) borné (ordre 2 : 0,25 ≤ rapport ≤ 0,75 pour d ≤ 0,1)",
+   "ok": true
+  },
+  {
+   "nom": "(I5) comptage : ΔD = 2 pour d > 0, 0 pour le double ON ; ΔN = 4 dans les deux cas (aveugle)",
+   "ok": true
+  },
+  {
+   "nom": "aucune contrainte sur d : chaque fenêtre satisfait (I1)–(I5) pour toute d ∈ ]0, 1/2[ de la grille",
+   "ok": true
+  },
+  {
+   "nom": "signe de la charge = signe de la différence seconde des premiers (indépendant de d > 0)",
+   "ok": true
+  }
+ ],
+ "ecarts": {
+  "I1": 2.0469737016526324e-16,
+  "I2": 7.615436059538183e-16,
+  "I3": 0.0
+ },
+ "rapport_ordre2_median": 0.5239131540027663,
+ "fraction_charges_positives_d01": 0.5218855218855218
+}

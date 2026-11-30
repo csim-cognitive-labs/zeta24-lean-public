@@ -1,0 +1,35 @@
+{
+  "branch_or_channel_summation_used": false,
+  "consequence": {
+    "contradiction_found": false,
+    "difference_is_prime_specific_exclusion": false,
+    "off_and_on_are_exactly_distinguishable": true,
+    "rh_proved": false,
+    "tower_adds_independent_constraint": false
+  },
+  "controls": {
+    "multiplicity_expanded_into_fake_support_points": false,
+    "on_double_pair_preserves_collapse_multiplicity": true,
+    "on_simple_pair_is_multiplicity_matched": false,
+    "primary_on_control": "ON_COLLAPSED_DOUBLE_PAIR"
+  },
+  "exact_comparison": {
+    "off_explicit_centered_numerator_exponents": "+m*d and -m*d at each height",
+    "off_support_at_each_height": "two distinct simple points",
+    "off_vm_centered_exponents": "-m*d and +m*d at each height",
+    "on_double_support_at_each_height": "one critical point of multiplicity two",
+    "on_explicit_centered_numerator_exponent": "0",
+    "on_vm_centered_exponent": "0",
+    "tower_levels": "exact multiples of level one"
+  },
+  "hypothesis_verdicts": {
+    "H30_A_prime_side_vm_cell_comparison": "CONFIRMED_EXACT",
+    "H30_B_zero_side_explicit_contribution_comparison": "CONFIRMED_EXACT",
+    "H30_C_multiplicity_matched_collapse": "CONFIRMED_EXACT_STRUCTURAL_CONTROL",
+    "H30_D_tower_comparison": "CONFIRMED_EXACT_REDUNDANCY_NOT_INDEPENDENCE",
+    "H30_E_comparison_yields_contradiction": "REFUTED_FOR_CURRENT_LAWS"
+  },
+  "load_bearing_aggregation_used": false,
+  "protocol": "EXACT_OFF_ON_VON_MANGOLDT_AND_TOWER_COMPARISON_NO_SUM_NO_FLOAT",
+  "raw_row_count_metadata_only": 6400
+}
