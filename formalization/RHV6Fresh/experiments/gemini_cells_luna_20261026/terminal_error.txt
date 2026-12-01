@@ -1,0 +1,77 @@
+error: RHV6Fresh/Terminal/DemonstrationChain.lean:856:39: unsolved goals
+p : TZeroPassage
+hHMR : HorizontalMirrorRealization p
+hNot : ¬RiemannHypothesis
+n : ℕ
+hLow : rZeroRadialPosition ↑(canonicalMember n) < 1 / 2
+hHist : ∀ k < n, rZeroRadialPosition ↑(canonicalMember k) = 1 / 2
+_hn1 : 1 ≤ n
+_hE0 : 0 < rZeroHeight (canonicalPassage (n - 1)).zEarlierMember
+_hOn0 : rZeroRadialPosition (canonicalPassage (n - 1)).zEarlierMember = 1 / 2
+hLater : (canonicalPassage (n - 1)).zLaterMember = ↑(canonicalMember n)
+hV0 : VerticalPassage (canonicalPassage (n - 1))
+_hHistW : ∀ (w : TrueZero), PZeroMemberPrecedes ↑w ↑(canonicalMember n) → rZeroRadialPosition ↑w = 1 / 2
+right✝ :
+  (∀ T < rZeroHeight ↑(canonicalMember n), lowCount T = 0 ∧ upperCountWithMultiplicity T = onCount T) ∧
+    1 ≤ lowCount (rZeroHeight ↑(canonicalMember n)) ∧
+      PZeroMemberPrecedes ↑(canonicalMember n) ↑(mirrorMember (canonicalMember n))
+hJ : (canonicalPassage (n - 1)).zLaterMember = (canonicalPassage n).zEarlierMember
+hβ : rZeroRadialPosition (canonicalPassage (n - 1)).zLaterMember < 1 / 2
+hEq : 0 < rZeroHeight (canonicalPassage n).zEarlierMember
+hLq : 0 < rZeroHeight (canonicalPassage n).zLaterMember
+hFreeze :
+  HorizontalPassage (canonicalPassage n) ∧
+    ∀ (k : ℤ),
+      interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ (k + 1) =
+        interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ k
+hStepReading :
+  interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ (0 + 1) -
+      interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ 0 =
+    Real.pi / rZeroHeight ↑⟨(canonicalPassage n).zLaterMember, hLq⟩ -
+      Real.pi / rZeroHeight ↑⟨(canonicalPassage n).zEarlierMember, hEq⟩
+hMirror : ∀ (k : ℤ), contactMinusAt (mirrorMember (canonicalMember n)) k ≠ contactMinusAt (canonicalMember n) k
+hImposedBreak :
+  ∀ {x : ℝ},
+    1 < x →
+      nontrivialZeroResidueTerm x (memberIndex (canonicalMember n)) =
+        smoothedRemainder x - othersSum (canonicalMember n) x
+hImposedNext :
+  ∀ {x : ℝ},
+    1 < x →
+      nontrivialZeroResidueTerm x (memberIndex (canonicalMember (n + 1))) =
+        smoothedRemainder x - othersSum (canonicalMember (n + 1)) x
+hGapSync : ∀ (I : PrimeGapInterval), localArithmeticTarget I = ∑' (ρ : ExplicitIndex), smoothedLocalContribution ρ I
+hT3 : 3 < rZeroHeight ↑(canonicalMember n)
+hBand :
+  ∃ A,
+    0 < A ∧
+      A ≤ 1 / 2 ∧
+        A / Real.log (rZeroHeight ↑(canonicalMember n)) ^ 9 < rZeroRadialPosition ↑(canonicalMember n) ∧
+          rZeroRadialPosition ↑(canonicalMember n) < 1 / 2 ∧
+            1 / 2 < rZeroRadialPosition ↑(mirrorMember (canonicalMember n)) ∧
+              rZeroRadialPosition ↑(mirrorMember (canonicalMember n)) <
+                1 - A / Real.log (rZeroHeight ↑(canonicalMember n)) ^ 9
+hProfile :
+  28 < rZeroHeight ↑(canonicalMember n) ∧
+    (mirrorMember (canonicalMember n) ≠ canonicalMember n ∧
+        rZeroHeight ↑(mirrorMember (canonicalMember n)) = rZeroHeight ↑(canonicalMember n) ∧
+          1 / 2 < rZeroRadialPosition ↑(mirrorMember (canonicalMember n)) ∧
+            PZeroMemberPrecedes ↑(canonicalMember n) ↑(mirrorMember (canonicalMember n))) ∧
+      ((sZeroHeightFiber (rZeroHeight ↑(canonicalMember n))).Finite ∧
+          ↑(canonicalMember n) ∈ sZeroHeightFiber (rZeroHeight ↑(canonicalMember n)) ∧
+            ↑(mirrorMember (canonicalMember n)) ∈ sZeroHeightFiber (rZeroHeight ↑(canonicalMember n))) ∧
+        (∃ q,
+            q.zEarlierMember = ↑(canonicalMember n) ∧
+              HorizontalPassage q ∧
+                ∃ (hE : 0 < rZeroHeight q.zEarlierMember) (hL : 0 < rZeroHeight q.zLaterMember),
+                  ∀ (k : ℤ),
+                    interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ (k + 1) =
+                      interlacingOffset ⟨q.zEarlierMember, hE⟩ ⟨q.zLaterMember, hL⟩ k) ∧
+          2 ≤ zeroCountDeficit (rZeroHeight ↑(canonicalMember n)) ∧
+            ∀ (q : TZeroPassage),
+              rZeroHeight q.zEarlierMember = rZeroHeight ↑(canonicalMember n) →
+                VerticalPassage q → 1 / 2 < rZeroRadialPosition q.zEarlierMember
+hFrozen :
+  interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ (0 + 1) =
+    interlacingOffset ⟨(canonicalPassage n).zEarlierMember, hEq⟩ ⟨(canonicalPassage n).zLaterMember, hLq⟩ 0
+⊢ False

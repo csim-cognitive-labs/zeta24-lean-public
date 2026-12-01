@@ -15,6 +15,18 @@
 > **Ce que le build ne compile pas.** Les certificats de rectangles de ζ aux hauteurs 22 et 28 et les contrôles qui en dépendent sont hors de la cible par défaut (cible optionnelle `RHV6FreshCertificates`, non reconstruite dans le journal ci-dessus). Les modules isolés écrits depuis le 29 octobre pour des expériences (par exemple `TentBreakObligation.lean`) ne sont pas importés par la racine `RHV6Fresh.lean` ; ils ont été compilés individuellement, chacun avec ses journaux dans `attempts/` du dossier d'expérience.
 > **Écart documentaire à connaître.** `formalization/RHV6Fresh/scripts/status.sh` relit un journal daté du 27 octobre 2026 qui affiche encore un échec ; ce journal est périmé (le but terminal a été transformé le 28 octobre, commit `1c2ef553`). Nous rapportons l'état constaté, pas celui affirmé par ce script.
 
+## 0. Ajouts du 30 novembre et du 1er décembre 2026
+
+- **Tous les TDD et expériences** du dépôt privé qui manquaient sont publiés (`experiments/` complet, anciennes formalisations, `docs/experiments/`). Liste et caviardages : `PUBLICATION_ADDITION_20261201.tsv`. Ces archives contiennent des résultats négatifs et des conclusions rétractées ; les anciennes arborescences n'ont pas été recompilées ; un fichier ajouté contient `sorry` et deux utilisent `native_decide`.
+- **Recompilés le 30 novembre** (16 modules, 27 théorèmes, trois axiomes standard) : grammaire des premiers modulo 6, Tours et contacts, relations locales au premier partagé. Détail dans la section 0 de [README.md](README.md).
+- **Contrainte au point de rencontre (Q475) : ouverte.** Le lien entre les obligations dérivées de la reconstruction et les prédicats violés par la paire hors ligne n'est pas démontré.
+- **Preuve d'Alpöge avec Claude** (20 novembre) : extérieure à ce projet et non incluse. **L'hypothèse de Riemann n'est pas démontrée par ce projet.** Sa version courte a été recompilée chez nous (axiomes standard).
+- **Composition dans un seul noyau (1er décembre) : faite.** Paquet `formalization/RHClosure/` (Lean 4.35, copie portée de nos 559 modules). Leur théorème décharge nos 86 énoncés « … ⟺ RH » : 42 sans hypothèse restante, 31 universels dont les conditions font partie de l'énoncé, 11 gardent l'hypothèse d'ancrage du premier zéro, 2 gardent `DemandBoundedAtMeetings`. Trois axiomes standard. Chaque énoncé est une application d'une équivalence en une ligne.
+- **Leur méthode sur notre porteur (E482)** : leur plafond et la contraposée de leur critère, sur leur quantité, appliqués au miroir du porteur hors ligne ; aucun porteur hors ligne, sans appeler leur théorème final (contrôle compilé).
+- **Fenêtre d'échelles sur nos objets (E480, E481)** : le dépassement du terme d'une paire dans `[Y, Y^(3/2)]` est compilé ; le dépassement pour la somme sur tous les zéros et le plafond (qui a la force de RH) ne sont pas démontrés.
+- **Ce que cela établit.** Avec la preuve externe, tous nos énoncés équivalents à RH sont fermés dans un même noyau ; **la fermeture est la leur**, rien ici ne l'améliore. Par notre route locale (Tours et rencontres), **rien n'est fermé** ; Q475 reste ouverte.
+- **Non publiés** : `research/`, l'inventaire de révision interne, les prompts et directives internes, les campagnes E377 et E378, les fichiers de CI.
+
 ## 1. Propriété et dépôt
 
 **Projet, méthode, textes, code et découvertes : © 2026 Charles S. Enveloppe Soleau INPI n° DSO2026044645, déposée le 15/11/2026 (conservée dix ans).** Référence complète : numéro national DSO2026044645, déposée à l'INPI (démarche en ligne) le 15/11/2026 à 18:14:32 UTC.
@@ -168,7 +180,7 @@ formalization/
 docs/ANNONCE_PUBLICATION_20261115.md   annonce de publication
 README.md, COPYRIGHT.md, LICENSE, THIRD_PARTY_NOTICES.md, CONTRIBUTING.md, CITATION.cff, SECURITY.md, PUBLICATION_SCOPE.md
 ```
-Ce qui n'est pas dans ce dépôt (bases `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`, `rh_gap_criterion`, expériences antérieures à E400, `research/`, `validation/`, `src/`, `docs/` antérieurs, journal interne de travail) reste dans le dépôt de recherche privé et peut être fourni sur demande ; voir `PUBLICATION_SCOPE.md`.
+Depuis le 30 novembre, les bases `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`, `rh_gap_criterion` et les expériences antérieures à E400 sont ici (section 0). Ce qui n'est pas dans ce dépôt (`research/`, `validation/`, `src/`, `docs/` antérieurs, journal interne de travail) reste dans le dépôt de recherche privé et peut être fourni sur demande ; voir `PUBLICATION_SCOPE.md`.
 
 ---
 
@@ -238,7 +250,7 @@ Ces neuf essais compilent individuellement selon les journaux de `authentic_tran
 
 ## A3. Registre des expériences : objectifs et résultats documentés
 
-Le registre complet des **107 dossiers** `formalization/RHV6Fresh/experiments/` (dans le dépôt de recherche privé ; le dépôt public n'en contient que la sélection E400–E477) est organisé ci-dessous par vagues ; les rapports de chaque dossier restent la source de détails, de chiffres et d'éventuelles rectifications.
+Le registre complet des **107 dossiers** `formalization/RHV6Fresh/experiments/` (présents dans ce dépôt depuis le 30 novembre, sauf E377 et E378 ; section 0) est organisé ci-dessous par vagues ; les rapports de chaque dossier restent la source de détails, de chiffres et d'éventuelles rectifications.
 
 | Séries | But commun | Résultats et réserves |
 |---|---|---|

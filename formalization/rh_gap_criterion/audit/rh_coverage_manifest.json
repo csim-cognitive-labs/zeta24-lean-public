@@ -1,0 +1,66 @@
+{
+  "schema": "rh-semantic-coverage-v1",
+  "date": "2026-08-23",
+  "certified_root_head": "bfdf1556e709ce9c81898c4e0d4b60dc033454f7",
+  "certified_root_jobs": 9004,
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "proof_hole_counts": {"sorry": 0, "admit": 0, "new_axiom": 0},
+  "trusted_native_audit": {
+    "status": "ROOT_CERTIFIED",
+    "statement_layer": "RhGapCriterion/Audit/TrustedNativeZeta.lean",
+    "bridge_layer": "RhGapCriterion/Audit/TrustedNativeBridge.lean",
+    "exact_support_convention": "0 < im rho and im rho < T",
+    "wrappers": ["RhGapTrusted.R12PartitionStatement", "RhGapTrusted.C8BarycentricStatement"],
+    "comparator": {
+      "status": "PASS",
+      "comparator_commit": "fd2e25de155523dbce1f35d410511f9f63998461",
+      "comparator_tag": "v4.31.0",
+      "lean4export_commit": "8554815c2dc6b7abe99ec1f08849c9759ba77947",
+      "lean_checker_replay": "PASS",
+      "controlled_replay": "PASS_R12_C8",
+      "nanoda_replay": "PASS_R12_C8",
+      "external_independent_kernel_replay": "PASS_R12_C8",
+      "nanoda_commit": "6ae1f0cd962f081f6c423454c5da729d841236a7",
+      "nanoda_version": "0.4.15",
+      "landrun_commit": "811cfff51ceaf3d9843708aa6d22e9b84ccac8b4",
+      "terminal_external_kernel_replay": "NOT_APPLICABLE_NO_TERMINAL_PROOF"
+    }
+  },
+  "av_source_replay": {
+    "status": "PARTIAL_CLOSED_FORM_REPLAYED",
+    "source": "RhGapCriterion/Round26AUReflectedDefectEventuality.lean",
+    "audit_module": "RhGapCriterion/Audit/AVSourceReplay.lean",
+    "replayed": [
+      "replay_nontrivialZeroResidueTerm_eq_coeff_mul_cpow",
+      "replay_reflectedResidueDifference_complex_closedForm"
+    ],
+    "pending": [
+      "norm_reflectedResidueDifference_sq",
+      "ReflectedDifferenceEventuallyStrictOnPrimes producer",
+      "defectTailStrict"
+    ]
+  },
+  "active_workstream": "CURRENT_SEMANTIC_MASTER_COMPLETION",
+  "riemann_hypothesis_proved": false,
+  "entries": [
+    {"id":"R1","status":"ROOT_CERTIFIED","producer":"RhGap.SemanticTransportClosure20260821.ExhaustiveSameObjectOfflineContext","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true},
+    {"id":"R2","status":"ROOT_CERTIFIED","producer":"RhGap.reflectConjZero","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true},
+    {"id":"R3","status":"ROOT_CERTIFIED","producer":"Round27H/I/J ordered-pair layers","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true},
+    {"id":"R4","status":"ROOT_CERTIFIED","producer":"RhGap.Round26AVReflectedDifferenceClosedForm + FullyAlignedSameEventContext.startRowDefect/lastRowDefect","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true,"source_replay_priority":"HIGH","source_replay_status":"PARTIAL_CLOSED_FORM_REPLAYED"},
+    {"id":"R5","status":"ROOT_CERTIFIED","producer":"AW/BG/grammarVoice layers","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"R6","status":"ROOT_CERTIFIED","producer":"RhGap.SemanticTransportClosure20260821.FullyAlignedSameEventContext","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"R7","status":"ROOT_CERTIFIED","producer":"H3/H11 + FullyAlignedIntegratedFirstReturnCurl","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"R8","status":"ROOT_CERTIFIED","producer":"directPerronCarrierWeld/reflectedPerronCarrierWeld/commonOrientedSingularDatum","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true,"source_replay_priority":"HIGH"},
+    {"id":"R9","status":"ROOT_CERTIFIED","producer":"blockOperator_radial + tower/covariance layers","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"R10","status":"ROOT_CERTIFIED","producer":"prime_history_determines_same_zero_source/reconstructs_same_prime_block/MZ_eq_M_same_prime_block","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true,"source_replay_priority":"HIGH"},
+    {"id":"R11","status":"ROOT_CERTIFIED","producer":"absRadial_mul_order_le_globalRightHalfDefect","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"R12","status":"ROOT_CERTIFIED","producer":"alignedTotalMultiplicityNat_eq_line_add_two_right","same_zero":false,"same_mirror":false,"same_block":false,"same_cutoff":true},
+    {"id":"R13","status":"ROOT_CERTIFIED","producer":"alignedRightMultiplicityNat_cast_eq_nprime_half + sameObjectDiscreteArgumentLift_gap_ge_two","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true},
+    {"id":"R14","status":"ROOT_CERTIFIED","producer":"rightHalf rectangle identities + lift rectangle bridge","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true,"source_replay_priority":"HIGH"},
+    {"id":"C6","status":"ROOT_CERTIFIED","producer":"blockMetricDefect_oppositeSigns","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"C7","status":"ROOT_CERTIFIED","producer":"grammarVoiceRow_difference_eq_weight_mul_firstReturnTotalCurl","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true},
+    {"id":"C8","status":"ROOT_CERTIFIED","producer":"strictRightHalfBarycentricBound","same_zero":true,"same_mirror":true,"same_block":false,"same_cutoff":true},
+    {"id":"C9","status":"ROOT_CERTIFIED","producer":"firstReturnTotalCurl_eq_reflectedDifference_fourPoint + firstReturnTotalCurl_eq_perron_complex_closedForm + firstReturnTotalCurl_eq_endpoint_ratio_factorization","same_zero":true,"same_mirror":true,"same_block":true,"same_cutoff":true,"independent_second_evaluation":"NOT_FOUND","result":"DERIVED_UNCONSUMED"},
+    {"id":"R15","status":"NOT_DERIVED","producer":null}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "x_initial": 10.25,
+  "x_max": 300.0,
+  "zero_heights": [14.134725141734693,21.022039638771556,25.01085758014569],
+  "sum_J_exact_initial": -0.17597432447747538,
+  "sum_J_exact_slope_initial": -0.0619953027426442,
+  "sum_J_asymptotic_resultant_envelope_initial": 0.17974202931017697,
+  "sum_J_asymptotic_resultant_phase_initial": -0.17801025986680083,
+  "sum_pi_exact_initial": -0.4333916719886539,
+  "pi_minus_B_initial": -0.5103388871282375,
+  "pi_minus_li_initial": -2.2735927192947756,
+  "initial_J_complement": -0.07287246085854962,
+  "initial_pi_complement": -0.07694721513958358,
+  "rms_pi_error_3": 0.45721587965722027,
+  "rms_J_error_3": 0.4376725186074953,
+  "prime_count_300": 62,
+  "limitations": "Three known zeros only; omitted zeros and discontinuities produce nonzero complement; no RH proof."
+}

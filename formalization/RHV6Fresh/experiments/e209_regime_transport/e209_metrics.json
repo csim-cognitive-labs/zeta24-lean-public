@@ -1,0 +1,13 @@
+{
+ "passages": 299,
+ "R1_all_one": true,
+ "dtheta_min": 0.2910883743591966,
+ "dtheta_max": 1.993432851914987,
+ "dtheta_mean": 0.9985225761351874,
+ "gram_irregular": 48,
+ "max_abs_dS": 0.9934328519149871,
+ "corr_class_dtheta": 0.11553506387037461,
+ "corr_class_dS": -0.11553506387037461,
+ "pitch_ratio_max": 0.999226415856451,
+ "runtime_s": 146.67587447166443
+}

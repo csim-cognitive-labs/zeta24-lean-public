@@ -1,5 +1,5 @@
 import math
-Z=[float(l) for l in open('/opt/NeuroSymbolicModel/formalization/RHV6Fresh/experiments/data/odlyzko_zeros1_first300.txt') if l.strip()]
+Z=[float(l) for l in open('/opt/workspace/formalization/RHV6Fresh/experiments/data/odlyzko_zeros1_first300.txt') if l.strip()]
 D=lambda b,T: math.atan(2*T)-math.atan(T/b)
 print("(a) series check")
 for T in (14.134725141735,49.773832477672,236.524229665816,Z[299],1e3,1e6):

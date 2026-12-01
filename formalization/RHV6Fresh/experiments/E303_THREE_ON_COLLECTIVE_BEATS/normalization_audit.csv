@@ -1,0 +1,22 @@
+paire,operation,derivee_en_beta_a_1/2,valeur_x=100,beta
+Z1,amplitude de 2 Re q : 2x^β/|ρ|,log x − β/|ρ|²,4.60267069157123,conservé (amplitude)
+Z1,phase de 2 Re q : Tu − arctan(T/β),T/|ρ|²,0.07065933315127745,conservé (déphasage)
+Z1,zéros et seuils de S_N (abscisses),via arctan(T/β) et x^β,0.004998988833723139,conservé
+Z1,extrema de S_N et de C_N,0 pour N = 1 ; via les poids x^{β_j} pour N ≥ 2,0.0,EFFACÉ pour N = 1 ; poids relatifs seulement pour N ≥ 2
+Z1,normalisation S_N/√x (visualisation),facteur x^{β−1/2},4.605170185988092,conservé ; effacé seulement par une division par x^β
+Z1,énergie lente 4x^{β_j+β_k}cos(différence)/(|ρ_j||ρ_k|),log x par membre,4.605170185988092,"conservé (facteur e^{(β_j+β_k)P} par période, Lean)"
+Z1,comptage −2 Re Ei(ρ log x),non nulle (dérivée en x : facteur x^{β−1}),-1.057938972804909,conservé
+Z2,amplitude de 2 Re q : 2x^β/|ρ|,log x − β/|ρ|²,4.604039414915634,conservé (amplitude)
+Z2,phase de 2 Re q : Tu − arctan(T/β),T/|ρ|²,0.04754222861517608,conservé (déphasage)
+Z2,zéros et seuils de S_N (abscisses),via arctan(T/β) et x^β,0.0022615421449159756,conservé
+Z2,extrema de S_N et de C_N,0 pour N = 1 ; via les poids x^{β_j} pour N ≥ 2,0.0,EFFACÉ pour N = 1 ; poids relatifs seulement pour N ≥ 2
+Z2,normalisation S_N/√x (visualisation),facteur x^{β−1/2},4.605170185988092,conservé ; effacé seulement par une division par x^β
+Z2,énergie lente 4x^{β_j+β_k}cos(différence)/(|ρ_j||ρ_k|),log x par membre,4.605170185988092,"conservé (facteur e^{(β_j+β_k)P} par période, Lean)"
+Z2,comptage −2 Re Ei(ρ log x),non nulle (dérivée en x : facteur x^{β−1}),-0.501604760872372,conservé
+Z3,amplitude de 2 Re q : 2x^β/|ρ|,log x − β/|ρ|²,4.604371199737876,conservé (amplitude)
+Z3,phase de 2 Re q : Tu − arctan(T/β),T/|ρ|²,0.03996666262529129,conservé (déphasage)
+Z3,zéros et seuils de S_N (abscisses),via arctan(T/β) et x^β,0.0015979725004318897,conservé
+Z3,extrema de S_N et de C_N,0 pour N = 1 ; via les poids x^{β_j} pour N ≥ 2,0.0,EFFACÉ pour N = 1 ; poids relatifs seulement pour N ≥ 2
+Z3,normalisation S_N/√x (visualisation),facteur x^{β−1/2},4.605170185988092,conservé ; effacé seulement par une division par x^β
+Z3,énergie lente 4x^{β_j+β_k}cos(différence)/(|ρ_j||ρ_k|),log x par membre,4.605170185988092,"conservé (facteur e^{(β_j+β_k)P} par période, Lean)"
+Z3,comptage −2 Re Ei(ρ log x),non nulle (dérivée en x : facteur x^{β−1}),-0.6893581351926665,conservé

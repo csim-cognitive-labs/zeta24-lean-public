@@ -1,0 +1,180 @@
+{
+ "log": [
+  {
+   "test": "three_lowest_recovered_ranks_1_2_3",
+   "status": "PASS",
+   "detail": "lt_1e5, K=12 : rangs [1, 2, 3] ; T\u0302 = 14.13527, 21.01671, 25.00843"
+  },
+  {
+   "test": "three_lowest_T_within_rounding",
+   "status": "PASS",
+   "detail": "|\u0394T| = 5.42e-04, 5.33e-03, 2.43e-03"
+  },
+  {
+   "test": "three_lowest_beta_within_rounding_no_prior",
+   "status": "PASS",
+   "detail": "\u03b2\u0302 = 0.49931, 0.49428, 0.50316 (\u03b2 libre dans ]0,1[, jamais fix\u00e9)"
+  },
+  {
+   "test": "extrapolated_modes_match_published_zeros",
+   "status": "PASS",
+   "detail": "9/9 modes suppl\u00e9mentaires \u00e0 |\u0394T| < 0,05 et |\u0394\u03b2| < 0,05 : rangs 4(30.428, 0.500), 5(32.927, 0.505), 6(37.580, 0.504), 7(40.912, 0.500), 8(43.318, 0.498), 9(48.007, 0.513), 10(49.764, 0.493), 12(56.458, 0.519), 14(60.827, 0.502)"
+  },
+  {
+   "test": "first_three_stable_under_K_growth",
+   "status": "MESURE",
+   "detail": "dispersion sur les trois derniers K ([10, 11, 12]) : T 1.75e-03, \u03b2 8.57e-04"
+  },
+  {
+   "test": "36_consecutive_first_blind_peak_is_T1",
+   "status": "FAIL",
+   "detail": "premier pic aveugle de la r\u00e9duction T = 32.92 (certifi\u00e9 14.1347) ; 36 \u00e9carts [11, 229]"
+  },
+  {
+   "test": "36_consecutive_three_couples",
+   "status": "DIAG",
+   "detail": "K=12 : rang 1 (12.655, 0.220), rang 1 (14.059, 0.422), rang 2 (22.468, 0.341)"
+  },
+  {
+   "test": "consecutive_36_from_29_first_peak",
+   "status": "MESURE",
+   "detail": "premier pic T = 14.08, fen\u00eatre [29, 241], L = 2.12"
+  },
+  {
+   "test": "consecutive_36_from_53_first_peak",
+   "status": "MESURE",
+   "detail": "premier pic T = 14.08, fen\u00eatre [53, 277], L = 1.65"
+  },
+  {
+   "test": "consecutive_36_from_101_first_peak",
+   "status": "MESURE",
+   "detail": "premier pic T = 14.12, fen\u00eatre [101, 337], L = 1.20"
+  },
+  {
+   "test": "consecutive_36_from_211_first_peak",
+   "status": "MESURE",
+   "detail": "premier pic T = 13.04, fen\u00eatre [211, 457], L = 0.77"
+  },
+  {
+   "test": "scattered_36_aliasing",
+   "status": "DIAG",
+   "detail": "36 \u00e9carts dispers\u00e9s sur [10, 10\u2076] : pics 62.76, 49.64, 21.92, 33.08 ; K=5 rangs [2, 3, 11] \u2014 36 nombres pour \u2248 45 composantes d'amplitude > 10 % : repliement, aucun couple fiable"
+  },
+  {
+   "test": "errors_decrease_with_sample_size",
+   "status": "PASS",
+   "detail": "36 \u00e9carts : |\u0394T| \u2264 1.5e+00, |\u0394\u03b2| \u2264 2.8e-01, rangs [1, 1, 2] ; 108 \u00e9carts : |\u0394T| \u2264 4.3e-02, |\u0394\u03b2| \u2264 6.2e-02, rangs [1, 2, 3] ; 360 \u00e9carts : |\u0394T| \u2264 9.9e-03, |\u0394\u03b2| \u2264 1.6e-02, rangs [1, 2, 3] ; 1179 \u00e9carts : |\u0394T| \u2264 1.2e-02, |\u0394\u03b2| \u2264 1.0e-02, rangs [1, 2, 3] ; 9486 \u00e9carts : |\u0394T| \u2264 5.3e-03, |\u0394\u03b2| \u2264 5.7e-03, rangs [1, 2, 3]"
+  },
+  {
+   "test": "rule_R1_meeting_spacing_reads_frequency",
+   "status": "PASS",
+   "detail": "T lu sur l'espacement des rencontres avec li : 14.1362 (T\u0302 14.1353), 21.0173 (T\u0302 21.0167), 25.0089 (T\u0302 25.0084)"
+  },
+  {
+   "test": "rule_R2_envelope_reads_radial_exponent",
+   "status": "PASS",
+   "detail": "\u03b2 lu sur la croissance de l'enveloppe (x^\u03b2/log x) : 0.4993 (\u03b2\u0302 0.4993), 0.4943 (\u03b2\u0302 0.4943), 0.5031 (\u03b2\u0302 0.5032)"
+  },
+  {
+   "test": "rule_R3_meetings_match_certified_curves",
+   "status": "PASS",
+   "detail": "max |\u0394 log x| des rencontres avec li, reconstruite contre certifi\u00e9e (tol\u00e9rance d'arrondi 1e-2, coh\u00e9rente avec |\u0394T| < 0,01) : 4.3e-04, 2.9e-03, 1.1e-03"
+  },
+  {
+   "test": "rule_R4_gap_contributions_match",
+   "status": "PASS",
+   "detail": "36 \u00e9carts [11, 229] : max |\u0394(contribution par \u00e9cart)| reconstruite \u2212 certifi\u00e9e = 1.1e-02 (tol\u00e9rance 5e-2, contributions d'ordre 0,1 \u00e0 1) ; fr\u00e9quence locale T\u0302/p de 1.285 \u00e0 0.062 par unit\u00e9 de x"
+  }
+ ],
+ "convergence": [
+  {
+   "label": "consecutive_36_from_11",
+   "n_gaps": 36,
+   "K": 12,
+   "ranks": [
+    1,
+    1,
+    2
+   ],
+   "max_err_T": 1.480220984438441,
+   "max_err_beta": 0.2796959692923664
+  },
+  {
+   "label": "consecutive_108_from_11",
+   "n_gaps": 108,
+   "K": 12,
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "max_err_T": 0.04287299745763207,
+   "max_err_beta": 0.062271061914341785
+  },
+  {
+   "label": "consecutive_360_from_11",
+   "n_gaps": 360,
+   "K": 12,
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "max_err_T": 0.009874489197024161,
+   "max_err_beta": 0.016150208043454184
+  },
+  {
+   "label": "lt_1e4",
+   "n_gaps": 1179,
+   "K": 12,
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "max_err_T": 0.012288242273278627,
+   "max_err_beta": 0.01033310129920817
+  },
+  {
+   "label": "lt_1e5",
+   "n_gaps": 9486,
+   "K": 12,
+   "ranks": [
+    1,
+    2,
+    3
+   ],
+   "max_err_T": 0.005325733067415683,
+   "max_err_beta": 0.005717435332800003
+  }
+ ],
+ "rules": [
+  {
+   "T_read_from_meetings": 14.136184976904941,
+   "beta_read_from_envelope": 0.4992720895522092,
+   "n_meetings": 47,
+   "max_abs_dlog_meetings_vs_certified": 0.00043077910503797057,
+   "rank": 1,
+   "T_hat": 14.135266849846124,
+   "beta_hat": 0.49930993746486124
+  },
+  {
+   "T_read_from_meetings": 21.017315453153785,
+   "beta_read_from_envelope": 0.4942658808300475,
+   "n_meetings": 70,
+   "max_abs_dlog_meetings_vs_certified": 0.002928366729960885,
+   "rank": 2,
+   "T_hat": 21.016713905704144,
+   "beta_hat": 0.4942825646672
+  },
+  {
+   "T_read_from_meetings": 25.00893947021979,
+   "beta_read_from_envelope": 0.5031438338714597,
+   "n_meetings": 83,
+   "max_abs_dlog_meetings_vs_certified": 0.0011045420902870973,
+   "rank": 3,
+   "T_hat": 25.00842962593712,
+   "beta_hat": 0.5031561278784845
+  }
+ ]
+}

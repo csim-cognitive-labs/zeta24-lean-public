@@ -1,0 +1,107 @@
+[
+ {
+  "id": "A0",
+  "status": "PASS",
+  "detail": "moteur de Taylor contre somme directe (X=1e5, 41 tau) : erreur relative 9.92e-14"
+ },
+ {
+  "id": "A1",
+  "status": "PASS",
+  "detail": "modele de pics gaussiens exacts : residu relatif median des amas 2.74e-07"
+ },
+ {
+  "id": "A2",
+  "status": "PASS",
+  "detail": "phase des coefficients mediane |psi|=1.30e-07, |m-1|=1.50e-07 (normalisation cos(Tu), signe -1/2 coherents)"
+ },
+ {
+  "id": "A3",
+  "status": "PASS",
+  "detail": "Hann contre gaussienne (30 premieres) : ecart median 3.82e-04 (< sigma_tau/10)"
+ },
+ {
+  "id": "J1",
+  "status": "FAIL",
+  "detail": "tau_1..10 stables : max|tau(1e6)-tau(1e8)|=1.58e-08, max|tau(1e7)-tau(1e8)|=2.21e-08"
+ },
+ {
+  "id": "J2",
+  "status": "PASS",
+  "detail": "[a posteriori] plancher de precision atteint des X=1e6 : max|dtau| 1e4:6.6e-05, 1e5:1.1e-07, 1e6:1.6e-08, 1e7:2.2e-08"
+ },
+ {
+  "id": "E1",
+  "status": "PASS",
+  "detail": "pente d'amplitude par fenetres nulle a 3 ecarts-types (max |d|=6.94e-10)"
+ },
+ {
+  "id": "E2",
+  "status": "PASS",
+  "detail": "accord des deux estimateurs de d (pente multi-fenetres / pente de phase fenetre pleine)"
+ },
+ {
+  "id": "B1",
+  "status": "PASS",
+  "detail": "sigma=0.6, pole soustrait : 37/37 frequences de A retrouvees a 0.4 pres"
+ },
+ {
+  "id": "C1",
+  "status": "FAIL",
+  "detail": "[v1] 4/10 premieres frequences de A parmi les 10 modes, ecart max 4.67e-02"
+ },
+ {
+  "id": "C2",
+  "status": "FAIL",
+  "detail": "[v1] |gamma-1/2| median 0.064"
+ },
+ {
+  "id": "C3",
+  "status": "FAIL",
+  "detail": "[v1] coherence par fenetres : etendue mediane tau 0.591, gamma 0.592"
+ },
+ {
+  "id": "C4",
+  "status": "FAIL",
+  "detail": "[v2, a posteriori] modes extraits sur des frequences de A : 9/10 a 0.05 pres (ecart median 1.7e-03)"
+ },
+ {
+  "id": "C5",
+  "status": "PASS",
+  "detail": "[v2] |gamma-1/2| median 0.000, max 0.093"
+ },
+ {
+  "id": "C6",
+  "status": "FAIL",
+  "detail": "[v2] coherence par 3 fenetres : etendue mediane tau 0.117, gamma 0.039"
+ },
+ {
+  "id": "D1",
+  "status": "PASS",
+  "detail": "inversion T = pi/log(C+/C-) restitue tau_hat (identite) : ecart 5.3e-13"
+ },
+ {
+  "id": "D2",
+  "status": "PASS",
+  "detail": "le mode brut reconstruit touche son enveloppe aux contacts (identite) : 2.8e-16"
+ },
+ {
+  "id": "D3",
+  "status": "PASS",
+  "detail": "phase brute mesuree -> beta par inversion, 10 premieres : max|beta-1/2|=2.60e-05"
+ },
+ {
+  "id": "D4",
+  "status": "PASS",
+  "detail": "contacts distincts des zeros de densite, decalage = -arctan(beta/T)/T : ecart max 3.9e-08"
+ },
+ {
+  "id": "H1",
+  "status": "PASS",
+  "detail": "residu par ecart decroissant avec K : K=0:0.753, K=1:0.752, K=3:0.752, K=10:0.750, K=30:0.747, K=50:0.743, K=100:0.737, K=106:0.736"
+ },
+ {
+  "id": "G1",
+  "status": "PASS",
+  "detail": "convergence : sup ecarts 0.212 -> 0.071, aux evenements (demi-saut) 0.041 -> 0.008"
+ }
+]

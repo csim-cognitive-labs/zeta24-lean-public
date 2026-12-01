@@ -1,0 +1,13 @@
+code,consequence,theoreme_lean,statut
+C1,"paire miroir OFF à T* : bas + haut, distincts, même hauteur, même multiplicité",first_off_level_has_mirror_pair,DÉMONTRÉ
+C2,saut OFF pair : ΔD(T*) = 2·fibre_BASSE(T*) ≥ 2,"offLine_fiber_contribution_even, zeroCountDeficit_eq",DÉMONTRÉ
+C3,fibre(T*) = fibre_ON(T*) + 2·fibre_BASSE(T*),fiberCount_eq_on_add_low_add_high,DÉMONTRÉ
+C4,ΔN = fibre(T*) ≥ 2 au passage consécutif qui atteint T*,"passage_count_step_eq_fiber, two_le_fiberCount_of_low",DÉMONTRÉ
+C5,"ΔN₀ = fibre_ON(T*) = multiplicité de ζ en 1/2 + iT* (lecture ponctuelle, pas un changement de signe)","passage_onCount_step_eq_fiber, onFiberCount_eq",DÉMONTRÉ
+C6,"variation d'argument sur [−1,2]×[T_e,T_l] = fibre entière, aveugle au côté ; S(T) non bornée dans le dépôt","completedEntire_argument_principle, box_order_sum",DÉMONTRÉ (aveugle)
+C7,ON double et paire OFF donnent le même pas ΔN = 2 ; seule ΔD les sépare,"onLine_double_breaks_count_step, count_step_iff_on_unique_simple",DÉMONTRÉ
+C8,"dernier ON antérieur = départ du passage : monte, miroir annulé, historique ON, D = 0 sous T*",first_regime_break_profile,DÉMONTRÉ
+C9,passage sortant du bas à hauteur gardée ; λ > 1 encadré par (1/2−β)/(T²+1/4) et (1/2−β)/T²,"exists_fiberSuccessor, radialFactor_gt_one_iff, arrival_contact_geometry",DÉMONTRÉ
+C10,une loi indépendante du comptage ou de la structure analytique interdit la première apparition,—,NON DÉMONTRÉE
+C11,"ΔD(T_e, T*) = 0 ⟺ aucun membre hors ligne dans ]T_e, T*] (forme exacte de l'obligation)",counting_increment_eq_iff_noOffInInterval,DÉMONTRÉ (caractérisation)
+C12,l'obligation ΔD = 0 sur tout passage d'historique ON est ÉQUIVALENTE à RH,lineDefect_invariant_iff_riemannHypothesis,DÉMONTRÉ (équivalence)

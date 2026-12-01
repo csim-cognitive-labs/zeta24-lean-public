@@ -1,0 +1,33 @@
+{
+  "status": "diagnostic only; known ON zeros as inputs",
+  "domain": [
+    2,
+    100
+  ],
+  "prime_power_atoms": 35,
+  "max_abs_residual_three": 0.8705654260410327,
+  "mean_abs_residual_three": 0.23898544949627762,
+  "contacts_Ei_first_three": {
+    "Z1": [
+      2.4401285284260696,
+      3.0442280063049294,
+      3.7991758025998923
+    ],
+    "Z2": [
+      2.1150232549061894,
+      2.454747862949448,
+      2.8494227924765445
+    ],
+    "Z3": [
+      2.127514479084875,
+      3.0990370130908347,
+      3.5133182369672395
+    ]
+  },
+  "caveats": [
+    "Ei intersections not canonical tangential contacts",
+    "no prime-only producer",
+    "no (0,0) continuation",
+    "not an RH proof"
+  ]
+}

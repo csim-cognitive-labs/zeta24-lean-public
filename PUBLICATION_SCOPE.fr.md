@@ -497,3 +497,7 @@ Tout fichier de plus de 5 Mo est exclu (sauf le fichier d'Odlyzko). Les fichiers
 | `formalization/RHV6Fresh/experiments/constraint_correlation_20261026/catalogue.tsv.gz` | 1103795 | expérience antérieure à E400 / hors sélection (reste dans le dépôt privé) |
 | `formalization/RHV6Fresh/experiments/E331_TenZeroResultant/E331_six_vues.png` | 1090520 | expérience antérieure à E400 / hors sélection (reste dans le dépôt privé) |
 | `formalization/RHV6Fresh/experiments/data/e177_predictor.csv` | 1030152 | data/ >= 1 Mo |
+
+## Ajout du 30 novembre et du 1er décembre 2026
+
+Voir la section correspondante de `PUBLICATION_SCOPE.md` (texte anglais) et `PUBLICATION_ADDITION_20261201.tsv`. Restent exclus : `research/`, `INVENTAIRE_REVISION_20261028`, les prompts et directives internes, les campagnes E377 et E378, les fichiers `.github/`.

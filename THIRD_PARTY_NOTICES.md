@@ -54,3 +54,11 @@ Exact chain up to `RHV6Fresh.lean` (the main library, target `RHV6Fresh`):
 ## 5. Note on names in historical audits
 
 The names "zeta23", "Zeta23", "Zeta23Port" and "anthropics/formal-math" that appear in the audits and historical documents of this repository designate this third-party dependency (section 1) and nothing else. The author claims no right over it.
+
+## 6. plotly.js
+
+The files `formalization/RHV6Fresh/experiments/E302_THREE_ON_TRUE_3D_SYNCHRONIZATION/figures/plotly.min.js` and `formalization/RHV6Fresh/experiments/E303_THREE_ON_COLLECTIVE_BEATS/figures/plotly.min.js` are unmodified copies of plotly.js (`https://github.com/plotly/plotly.js`), MIT licence, Copyright Plotly, Inc.; the licence header is kept at the top of each file. They are not covered by the licence of this repository.
+
+## 7. External proof of the Riemann Hypothesis
+
+The package `formalization/RHClosure/` depends on, and does not include, `https://github.com/lsernau/grh-lean` (commit `72fead102f663d5c7a407964a13dc0cf9d977207`, Apache 2.0, Copyright Anthropic, PBC), the compact rewriting of the proof by Levent Alpöge with Claude. `Bridge/StepD.lean` reuses a few proof lines of its `New.grh`; this is stated in the file header.

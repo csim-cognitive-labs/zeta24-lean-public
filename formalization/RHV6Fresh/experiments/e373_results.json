@@ -1,0 +1,27 @@
+{
+  "experiment": "E373",
+  "controls": [
+    {
+      "N": 12,
+      "max_frequency_error": 1.1368683772161603e-13,
+      "median_frequency_error": 8.881784197001252e-15,
+      "residual_rms": 2.8763552437513575e-13,
+      "beta_status": "not identifiable from ON-normalized signal"
+    },
+    {
+      "N": 24,
+      "max_frequency_error": 12.576052350634544,
+      "median_frequency_error": 8.645674957163855,
+      "residual_rms": 0.02778807098563983,
+      "beta_status": "not identifiable from ON-normalized signal"
+    },
+    {
+      "N": 36,
+      "max_frequency_error": 15.618730815425227,
+      "median_frequency_error": 10.145234308030282,
+      "residual_rms": 0.025151943568243844,
+      "beta_status": "not identifiable from ON-normalized signal"
+    }
+  ],
+  "noise_control": "No dispersion is promoted to a rigorous bound; numerical calibration only."
+}

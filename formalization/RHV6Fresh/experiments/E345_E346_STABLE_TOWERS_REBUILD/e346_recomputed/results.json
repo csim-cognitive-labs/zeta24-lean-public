@@ -1,0 +1,460 @@
+{
+ "B": {
+  "Z1Z2Z3": {
+   "R2_modes_mid": 0.035343337628748084,
+   "R2_modes_gap": 0.004114994762141055,
+   "R2_synthetic_median": 0.020315241476530077,
+   "R2_exact": 0.002978460532923499,
+   "beat_period_u_prev_center": 0.9122837805528466,
+   "beat_period_u_center_next": 1.5751998211290599,
+   "sign_triple_transport": 123
+  },
+  "Z2Z3Z4": {
+   "R2_modes_mid": 0.04295274572228569,
+   "R2_modes_gap": 0.02067755532644444,
+   "R2_synthetic_median": 0.025125994505483806,
+   "R2_exact": 0.009708551354477124,
+   "beat_period_u_prev_center": 1.5751998211290599,
+   "beat_period_u_center_next": 1.1605400413380085,
+   "sign_triple_transport": 121
+  },
+  "Z3Z4Z5": {
+   "R2_modes_mid": 0.12637871074426954,
+   "R2_modes_gap": 0.019850173589625264,
+   "R2_synthetic_median": 0.022073099232057525,
+   "R2_exact": 0.02032598023683585,
+   "beat_period_u_prev_center": 1.1605400413380085,
+   "beat_period_u_center_next": 2.5030761281572507,
+   "sign_triple_transport": 122
+  }
+ },
+ "C": {
+  "n_margins": 220,
+  "discriminating": 0,
+  "min_delta_beta": 50.70864046241973
+ },
+ "D": {
+  "1": {
+   "5": 0.4456812776634049,
+   "10": 0.41011558634401907,
+   "50": 0.27075431208447187,
+   "300": 0.10495766588524699,
+   "1000": 0.03750183699723137,
+   "5000": 0.011115531818547072
+  },
+  "2": {
+   "5": 0.5208589398362385,
+   "10": 0.4167564565773866,
+   "50": 0.20036637648428557,
+   "300": 0.1034771816201175,
+   "1000": 0.029684480782333517,
+   "5000": 0.009028595788773679
+  },
+  "4": {
+   "5": 0.5715727935760785,
+   "10": 0.44818969688732063,
+   "50": 0.21515481399620054,
+   "300": 0.11403114067645151,
+   "1000": 0.024437767913004328,
+   "5000": 0.009644155926744485
+  },
+  "8": {
+   "5": 0.5350546335416967,
+   "10": 0.3995593742538963,
+   "50": 0.2842953297183871,
+   "300": 0.13121000392682527,
+   "1000": 0.03311510638749752,
+   "5000": 0.008483215704829145
+  },
+  "16": {
+   "5": 0.5541867789185636,
+   "10": 0.45987487707370367,
+   "50": 0.2867909787576075,
+   "300": 0.16694320737933008,
+   "1000": 0.017834106202645136,
+   "5000": 0.008689884224680686
+  }
+ },
+ "E": {
+  "I": {
+   "T": 14.20000000000001,
+   "beta": 0.47500000000000014,
+   "n_adm": 9,
+   "beta_range_at_T": [
+    0.4,
+    0.525
+   ],
+   "T_valley_width": 0.2,
+   "base": 0.20151290140421294,
+   "best": 0.15034866672691138
+  },
+  "II": {
+   "T": 14.10000000000001,
+   "beta": 0.5250000000000001,
+   "n_adm": 4,
+   "beta_range_at_T": [
+    0.475,
+    0.55
+   ],
+   "T_valley_width": 0.1,
+   "base": 0.2961616307536127,
+   "best": 0.21545167906846888
+  },
+  "III": {
+   "2": {
+    "free": {
+     "T": 27.700000000000024,
+     "beta": 0.4250000000000001,
+     "n_adm": 13,
+     "beta_range_at_T": [
+      0.35,
+      0.475
+     ],
+     "T_valley_width": 0.30000000000000004,
+     "base": 0.1496629715570711,
+     "best": 0.13321542421345473
+    },
+    "constrained": {
+     "T": 27.700000000000024,
+     "beta": 0.4250000000000001,
+     "n_adm": 10,
+     "beta_range_at_T": [
+      0.35,
+      0.475
+     ],
+     "T_valley_width": 0.30000000000000004,
+     "base": 0.1496629715570711,
+     "best": 0.13321542421345473
+    },
+    "levels": {
+     "T": 21.000000000000018,
+     "beta": 0.5250000000000001,
+     "n_adm": 4,
+     "beta_range_at_T": [
+      0.475,
+      0.55
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.21525033866929924,
+     "best": 0.18320212514854714
+    }
+   },
+   "3": {
+    "free": {
+     "T": 25.10000000000002,
+     "beta": 0.47500000000000014,
+     "n_adm": 6,
+     "beta_range_at_T": [
+      0.4,
+      0.525
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.14264604843573492,
+     "best": 0.12199561215781067
+    },
+    "constrained": {
+     "T": 25.10000000000002,
+     "beta": 0.47500000000000014,
+     "n_adm": 5,
+     "beta_range_at_T": [
+      0.4,
+      0.525
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.14264604843573492,
+     "best": 0.12199561215781067
+    },
+    "levels": {
+     "T": 25.00000000000002,
+     "beta": 0.5250000000000001,
+     "n_adm": 4,
+     "beta_range_at_T": [
+      0.475,
+      0.55
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.18344153839610772,
+     "best": 0.1565583263643328
+    }
+   },
+   "4": {
+    "free": {
+     "T": 30.400000000000027,
+     "beta": 0.4000000000000001,
+     "n_adm": 25,
+     "beta_range_at_T": [
+      0.325,
+      0.45
+     ],
+     "T_valley_width": 0.6000000000000001,
+     "base": 0.1250154387290883,
+     "best": 0.11056305407200447
+    },
+    "constrained": {
+     "T": 30.400000000000027,
+     "beta": 0.4000000000000001,
+     "n_adm": 22,
+     "beta_range_at_T": [
+      0.325,
+      0.45
+     ],
+     "T_valley_width": 0.6000000000000001,
+     "base": 0.1250154387290883,
+     "best": 0.11056305407200447
+    },
+    "levels": {
+     "T": 30.400000000000027,
+     "beta": 0.5000000000000002,
+     "n_adm": 8,
+     "beta_range_at_T": [
+      0.45,
+      0.55
+     ],
+     "T_valley_width": 0.2,
+     "base": 0.15671205043697486,
+     "best": 0.14130401141954577
+    }
+   },
+   "5": {
+    "free": {
+     "T": 32.90000000000003,
+     "beta": 0.5000000000000002,
+     "n_adm": 5,
+     "beta_range_at_T": [
+      0.45,
+      0.55
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.11353392447737222,
+     "best": 0.09598025716978642
+    },
+    "constrained": {
+     "T": 32.90000000000003,
+     "beta": 0.5000000000000002,
+     "n_adm": 3,
+     "beta_range_at_T": [
+      0.45,
+      0.55
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.11353392447737222,
+     "best": 0.09598025716978642
+    },
+    "levels": {
+     "T": 32.90000000000003,
+     "beta": 0.5500000000000003,
+     "n_adm": 5,
+     "beta_range_at_T": [
+      0.475,
+      0.575
+     ],
+     "T_valley_width": 0.1,
+     "base": 0.14107400745489534,
+     "best": 0.1237330908203248
+    }
+   }
+  }
+ },
+ "F": {
+  "17.5_0.3": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.022837508984681287,
+   "shift": 0.0013050005134103149,
+   "rms_low": 0.05364031063871119,
+   "rms_high": 0.31472223863457405,
+   "rms_pair": 0.362650838186261,
+   "env_ratio": 13.951270662173986
+  },
+  "17.5_0.4": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.01141912580999116,
+   "shift": 0.0006525214748566155,
+   "rms_low": 0.0793430486327783,
+   "rms_high": 0.19275606762913886,
+   "rms_pair": 0.27025214228542155,
+   "env_ratio": 3.7351399789263553
+  },
+  "17.5_0.45": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.0057096093230868394,
+   "shift": 0.0003262633898906686,
+   "rms_low": 0.0978090960031938,
+   "rms_high": 0.15250787261282667,
+   "rms_pair": 0.24982134679781792,
+   "env_ratio": 1.9326510235752226
+  },
+  "30.3_0.3": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.013197534928802268,
+   "shift": 0.00043556220887139285,
+   "rms_low": 0.042107624837248635,
+   "rms_high": 0.28676208131298153,
+   "rms_pair": 0.3247990384464948,
+   "env_ratio": 13.951270662173986
+  },
+  "30.3_0.4": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.006598839240243182,
+   "shift": 0.00021778347327536252,
+   "rms_low": 0.06487062884257414,
+   "rms_high": 0.17046733201554104,
+   "rms_pair": 0.23399908810974834,
+   "env_ratio": 3.7351399789263553
+  },
+  "30.3_0.45": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.0032994285923209077,
+   "shift": 0.00010889203274988546,
+   "rms_low": 0.08166838315502736,
+   "rms_high": 0.13250521428173098,
+   "rms_pair": 0.21381175867024887,
+   "env_ratio": 1.9326510235752226
+  },
+  "44.4_0.3": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.009007805781816813,
+   "shift": 0.00020287850859947165,
+   "rms_low": 0.034289017888683236,
+   "rms_high": 0.261691748343888,
+   "rms_pair": 0.29322375136322376,
+   "env_ratio": 13.951270662173986
+  },
+  "44.4_0.4": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.00450392572291114,
+   "shift": 0.00010143976853402292,
+   "rms_low": 0.05483602469513241,
+   "rms_high": 0.1523369011335145,
+   "rms_pair": 0.20624079911025364,
+   "env_ratio": 3.7351399789263553
+  },
+  "44.4_0.45": {
+   "same_freq": true,
+   "Qdev": 2.220446049250313e-16,
+   "dphi": 0.0022519657154884687,
+   "shift": 5.0719948547064964e-05,
+   "rms_low": 0.07015262403468435,
+   "rms_high": 0.11700777641705794,
+   "rms_pair": 0.1869062011270428,
+   "env_ratio": 1.9326510235752226
+  }
+ },
+ "log": [
+  {
+   "test": "A_exact_sensitivity_identity",
+   "status": "IDENTIT\u00c9",
+   "detail": "\u2202d_ij/\u2202\u03b2 = \u22122 Re \u0394(x^\u03c1/\u03c1), \u2202d_ij/\u2202T = 2 Im \u0394(x^\u03c1/\u03c1) ; diff\u00e9rences finies 5.8e-09 (countingGapTerm_radial_hasDerivAt, objet C)",
+   "depends": "exact"
+  },
+  {
+   "test": "A_contact_sensitivity_identity",
+   "status": "IDENTIT\u00c9",
+   "detail": "\u2202log C_k/\u2202\u03b2 = \u22121/(\u03b2\u00b2+T\u00b2) : Z1 -5.00e-03, Z2 -2.26e-03, Z3 -1.60e-03, Z4 -1.08e-03, Z5 -9.22e-04 (abs_log_radialFactor_le, objet B)",
+   "depends": "contacts"
+  },
+  {
+   "test": "A_normalized_mode_invariants",
+   "status": "IDENTIT\u00c9",
+   "detail": "sous un d\u00e9placement radial \u03b4\u03b2 : |Q| = 1 et d arg Q/du = T INCHANG\u00c9S ; seule la phase constante bouge, \u2202\u03c6_Q/\u2202\u03b2 = T/(\u03b2\u00b2+T\u00b2) : Z1 7.066e-02, Z2 4.754e-02, Z3 3.997e-02, Z4 3.286e-02, Z5 3.036e-02 ; l'amplitude A = 2/|\u03c1| bouge de \u2202log A/\u2202\u03b2 = \u2212\u03b2/(\u03b2\u00b2+T\u00b2) ; l'ENVELOPPE e^{(\u03b2\u22121/2)u} du terme exact porte toute la variation en u",
+   "depends": "mode"
+  },
+  {
+   "test": "A_variation_is_envelope_not_mode",
+   "status": "MESURE",
+   "detail": "\u03b4\u03b2 = \u22120,1 : variation relative m\u00e9diane des apports exacts 0.438 ; part de l'enveloppe x^\u03b4\u03b2 (objet C) 0.437 ; reste (phase de densit\u00e9, inchang\u00e9e en \u03b2) 0.000 ; contacts d\u00e9plac\u00e9s de log \u03bb \u2264 5.0e-04 ; mode normalis\u00e9 : fr\u00e9quence et module inchang\u00e9s. Ce qui varie est l'enveloppe de comptage, pas l'amplitude intrins\u00e8que",
+   "depends": "exact"
+  },
+  {
+   "test": "B_stable_system_relations",
+   "status": "IDENTIT\u00c9",
+   "detail": "dans le syst\u00e8me stable, la seule relation entre deux Tours est la d\u00e9rive de phase LIN\u00c9AIRE (T_b \u2212 T_a)u + \u0394\u03c6 (battement de p\u00e9riode 2\u03c0/\u0394T en u : Z1Z2Z3: 0.912 / 1.575, Z2Z3Z4: 1.575 / 1.161, Z3Z4Z5: 1.161 / 2.503) ; aucune relation d'amplitude (A_i constants)",
+   "depends": "mode"
+  },
+  {
+   "test": "B_linear_regression_scope_limited",
+   "status": "MESURE",
+   "detail": "r\u00e9gression lin\u00e9aire H_center \u2248 a H_prev + b H_next sur les modes stables (R\u00b2) : Z1Z2Z3: milieux 0.035, accroissements 0.004 (synth\u00e9tique m\u00e9d. 0.020), Z2Z3Z4: milieux 0.043, accroissements 0.021 (synth\u00e9tique m\u00e9d. 0.025), Z3Z4Z5: milieux 0.126, accroissements 0.020 (synth\u00e9tique m\u00e9d. 0.022) ; sur les apports exacts : Z1Z2Z3: 0.003, Z2Z3Z4: 0.010, Z3Z4Z5: 0.020 \u2014 un R\u00b2 faible pour trois sinuso\u00efdes de fr\u00e9quences distinctes est attendu ; ce test NE d\u00e9montre PAS l'absence de loi bilat\u00e9rale (port\u00e9e : cette r\u00e9gression seule)",
+   "depends": "mode"
+  },
+  {
+   "test": "B_transport_mode_signs_to_exact",
+   "status": "MESURE",
+   "detail": "transport mesur\u00e9 : le triplet de signes des modes (lu avec la phase de la DENSIT\u00c9 exacte) \u00e9gale le triplet de signes des apports exacts sur Z1Z2Z3: 123/128, Z2Z3Z4: 121/128, Z3Z4Z5: 122/128 \u00e9carts ; le transport exact par contribution est l'identit\u00e9 d_ij = \u22122\u222b_{u_j}^{u_{j+1}} e^{\u03b2u} cos(T u)/u du",
+   "depends": "exact"
+  },
+  {
+   "test": "B_transport_identity_quadrature",
+   "status": "IDENTIT\u00c9",
+   "detail": "d_ij = \u222b (enveloppe e^{\u03b2u}/u) \u00d7 (\u22122 cos T u) du v\u00e9rifi\u00e9 par quadrature, \u00e9cart max 3.3e-15 (zeroLocalContribution_eq_real_integral)",
+   "depends": "exact"
+  },
+  {
+   "test": "C_pitch_identity",
+   "status": "IDENTIT\u00c9",
+   "detail": "\u0394u_i = \u03c0/T_i sur tous les \u00e9tages (\u00e9cart max 1.3e-15) ; pas de la Tour normalis\u00e9e = pas des contacts",
+   "depends": "contacts"
+  },
+  {
+   "test": "C_margins_scope_limited",
+   "status": "TH\u00c9OR\u00c8ME COMPIL\u00c9",
+   "detail": "220 marges entre Tours ON cons\u00e9cutives (k \u2265 1) ; d\u00e9placement radial lin\u00e9aris\u00e9 fermant la plus petite : |\u03b4\u03b2| = 50.71 ; fen\u00eatres discriminantes \u00e0 |\u03b4\u03b2| < 1/2 : 0/220 (abs_log_radialFactor_le, parameter_grid_admissible) \u2014 port\u00e9e : ces marges et ces contraintes ; la conclusion 'les contacts ne discriminent pas les r\u00e9gimes' est SUSPENDUE au-del\u00e0",
+   "depends": "contacts"
+  },
+  {
+   "test": "D_complement_exact_only",
+   "status": "MESURE",
+   "detail": "RMS du compl\u00e9ment R_>N (contributions EXACTES seules), N = 5 / 50 / 5000 : W=1: 0.446 / 0.271 / 0.0111; W=2: 0.521 / 0.200 / 0.0090; W=4: 0.572 / 0.215 / 0.0096; W=8: 0.535 / 0.284 / 0.0085; W=16: 0.554 / 0.287 / 0.0087 ; aucun mode normalis\u00e9 n'est additionn\u00e9",
+   "depends": "exact"
+  },
+  {
+   "test": "D_no_independent_bound",
+   "status": "CONJECTURE OUVERTE",
+   "detail": "aucune borne ind\u00e9pendante des z\u00e9ros du compl\u00e9ment du canal de comptage (CountingExplicitFormula nomm\u00e9e non d\u00e9montr\u00e9e ; canal liss\u00e9 : localHeightResidual_bound, exposant 1, toute famille)",
+   "depends": "exact"
+  },
+  {
+   "test": "E_T_identification",
+   "status": "MESURE",
+   "detail": "identification de T (vall\u00e9e de co\u00fbt, contributions exactes) : r\u00e9gime I 14.20, II 14.10 (vrai 14.13) ; III \u00e9carts : Z2: 27.70, Z3: 25.10, Z4: 30.40, Z5: 32.90 ; III niveaux : Z2: 21.00, Z3: 25.00, Z4: 30.40, Z5: 32.90",
+   "depends": "exact"
+  },
+  {
+   "test": "E_beta_identification",
+   "status": "MESURE",
+   "detail": "identification de \u03b2 S\u00c9PAR\u00c9E (profil \u00e0 T\u0302, seuil 5 %) : I (0.4, 0.525), II (0.475, 0.55) ; III \u00e9carts : Z2: (0.35, 0.475) \u2192 hauteur+c\u00f4t\u00e9 (0.35, 0.475), Z3: (0.4, 0.525) \u2192 hauteur+c\u00f4t\u00e9 (0.4, 0.525), Z4: (0.325, 0.45) \u2192 hauteur+c\u00f4t\u00e9 (0.325, 0.45), Z5: (0.45, 0.55) \u2192 hauteur+c\u00f4t\u00e9 (0.45, 0.55) ; III niveaux : Z2: (0.475, 0.55), Z3: (0.475, 0.55), Z4: (0.45, 0.55), Z5: (0.475, 0.575) \u2014 la repr\u00e9sentation stable ne change pas ces nombres (aucune information arithm\u00e9tique ajout\u00e9e par un graphique) ; horizon 727",
+   "depends": "exact"
+  },
+  {
+   "test": "F_mirror_pair_stable_objects",
+   "status": "IDENTIT\u00c9",
+   "detail": "9 paires (\u03b2 + iT, 1 \u2212 \u03b2 + iT) hors des hauteurs certifi\u00e9es : fr\u00e9quences intrins\u00e8ques IDENTIQUES, |Q| = 1 pour les deux membres ; phases distinctes \u0394\u03c6 = arg \u03c1 \u2212 arg \u03c1* \u2208 [0.0023, 0.0228] rad ; contacts translat\u00e9s de [5.1e-05, 1.3e-03]",
+   "depends": "mode"
+  },
+  {
+   "test": "F_mirror_pair_exact_contributions_differ",
+   "status": "MESURE",
+   "detail": "contributions exactes des deux membres : enveloppes x^\u03b2 et x^{1\u2212\u03b2} (rapport \u00e0 x = 727 : \u03b2=0.3: 13.95, \u03b2=0.4: 3.74, \u03b2=0.45: 1.93) ; RMS des apports bas / haut / paire : T=30.3,\u03b2=0.3: 0.042/0.287/0.325; T=30.3,\u03b2=0.4: 0.065/0.170/0.234; T=30.3,\u03b2=0.45: 0.082/0.133/0.214 (T = 30,3) \u2014 objets compar\u00e9s s\u00e9par\u00e9ment ; aucune exclusion arithm\u00e9tique n'est tir\u00e9e ici",
+   "depends": "exact"
+  },
+  {
+   "test": "F_freeze_is_compiled",
+   "status": "TH\u00c9OR\u00c8ME COMPIL\u00c9",
+   "detail": "m\u00eame pas \u03c0/T pour les deux membres (gel : low_arrival_freezes_cascade, objet contacts) ; configurations hypoth\u00e9tiques distinctes des donn\u00e9es authentiques",
+   "depends": "contacts"
+  },
+  {
+   "test": "G_negative_conclusions_suspended",
+   "status": "CONJECTURE OUVERTE",
+   "detail": "E345/E346 n'ont pas trouv\u00e9 la loi dans les conditions employ\u00e9es ; elles n'ont pas d\u00e9montr\u00e9 son absence dans le syst\u00e8me des Tours stables : les quatre conclusions n\u00e9gatives g\u00e9n\u00e9rales sont retir\u00e9es",
+   "depends": "mode"
+  }
+ ]
+}

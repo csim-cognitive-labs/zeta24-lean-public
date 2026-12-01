@@ -1,0 +1,82 @@
+experiments/e231_e238_lean_closure_probes/ProbeE231_ContactSign.lean:26:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hEven :
+  ∀ (a b : ℝ),
+    gapPairDeformation (-(1 / 2 - rZeroRadialPosition p.zLaterMember)) (rZeroHeight p.zLaterMember) a b =
+      gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b
+hSub :
+  ∀ {a b : ℝ}, 0 < a → 0 < b → ∀ (d T : ℝ), gapPairDeformation d T a b = gapPairSignal d T a b - gapPairSignal 0 T a b
+hIntegrand :
+  ∀ {x : ℝ},
+    0 < x →
+      ∀ (d T : ℝ),
+        -2 * ((↑x ^ (↑(1 / 2 + d) + ↑T * Complex.I - 1)).re + (↑x ^ (↑(1 / 2 - d) + ↑T * Complex.I - 1)).re) =
+          -4 * (x ^ (-(1 / 2)) * Real.cos (T * Real.log x) * Real.cosh (d * Real.log x))
+hNonpos :
+  ∀ {a b : ℝ},
+    a ≤ b →
+      0 < a →
+        (∀ x ∈ Set.Icc a b, 0 ≤ Real.cos (rZeroHeight p.zLaterMember * Real.log x)) →
+          gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b ≤ 0
+hNonneg :
+  ∀ {a b : ℝ},
+    a ≤ b →
+      0 < a →
+        (∀ x ∈ Set.Icc a b, Real.cos (rZeroHeight p.zLaterMember * Real.log x) ≤ 0) →
+          0 ≤ gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b
+hStrict :
+  ∀ {a b : ℝ},
+    1 / 2 - rZeroRadialPosition p.zLaterMember ≠ 0 →
+      a < b →
+        1 ≤ a →
+          (∀ x ∈ Set.Ioo a b, 0 < Real.cos (rZeroHeight p.zLaterMember * Real.log x)) →
+            gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b < 0
+hContacts : ∀ (z : TrueZero) (k : ℤ), contactMinusAt z k = lineContact (rZeroHeight ↑z) k * radialFactor z
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hEven :
+  ∀ (a b : ℝ),
+    gapPairDeformation (-(1 / 2 - rZeroRadialPosition p.zLaterMember)) (rZeroHeight p.zLaterMember) a b =
+      gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b
+hSub :
+  ∀ {a b : ℝ}, 0 < a → 0 < b → ∀ (d T : ℝ), gapPairDeformation d T a b = gapPairSignal d T a b - gapPairSignal 0 T a b
+hIntegrand :
+  ∀ {x : ℝ},
+    0 < x →
+      ∀ (d T : ℝ),
+        -2 * ((↑x ^ (↑(1 / 2 + d) + ↑T * Complex.I - 1)).re + (↑x ^ (↑(1 / 2 - d) + ↑T * Complex.I - 1)).re) =
+          -4 * (x ^ (-(1 / 2)) * Real.cos (T * Real.log x) * Real.cosh (d * Real.log x))
+hNonpos :
+  ∀ {a b : ℝ},
+    a ≤ b →
+      0 < a →
+        (∀ x ∈ Set.Icc a b, 0 ≤ Real.cos (rZeroHeight p.zLaterMember * Real.log x)) →
+          gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b ≤ 0
+hNonneg :
+  ∀ {a b : ℝ},
+    a ≤ b →
+      0 < a →
+        (∀ x ∈ Set.Icc a b, Real.cos (rZeroHeight p.zLaterMember * Real.log x) ≤ 0) →
+          0 ≤ gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b
+hStrict :
+  ∀ {a b : ℝ},
+    1 / 2 - rZeroRadialPosition p.zLaterMember ≠ 0 →
+      a < b →
+        1 ≤ a →
+          (∀ x ∈ Set.Ioo a b, 0 < Real.cos (rZeroHeight p.zLaterMember * Real.log x)) →
+            gapPairDeformation (1 / 2 - rZeroRadialPosition p.zLaterMember) (rZeroHeight p.zLaterMember) a b < 0
+hContacts : ∀ (z : TrueZero) (k : ℤ), contactMinusAt z k = lineContact (rZeroHeight ↑z) k * radialFactor z
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+EXIT=1

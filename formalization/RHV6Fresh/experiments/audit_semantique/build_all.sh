@@ -1,5 +1,5 @@
 #!/bin/bash
-F=/opt/NeuroSymbolicModel/formalization
+F=/opt/workspace/formalization
 D=$F/RHV6Fresh/experiments/audit_semantique/data
 for p in rhv3_lean rhv2_fresh rhv4_lean RHV5Fresh RHV6Fresh rh_gap_criterion; do
   cd $F/$p

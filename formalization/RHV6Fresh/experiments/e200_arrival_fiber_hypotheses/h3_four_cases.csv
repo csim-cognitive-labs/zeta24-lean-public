@@ -1,0 +1,5 @@
+cas,lambda_mediane,beta_l,fibre_points,fibre_multiplicite,pas_comptage,sous_but_N<N+2,regime_conserve,possible_par_reflexion
+simple ON,1.0000000000,0.5,1,1,1,True,True,True
+double ON,1.0000000000,0.5,1,2,2,False,True,True
+paire bas/miroir (0.4/0.6),1.0000009695,0.4,2,2,2,False,False,True
+simple bas sans miroir,1.0000009695,0.4,1,1,1,True,False,False

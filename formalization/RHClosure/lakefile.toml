@@ -1,0 +1,24 @@
+# H4 (E478) : composition, dans un seul noyau, de la preuve externe de RH (Levent Alpöge, avec Claude ;
+# version courte https://github.com/lsernau/grh-lean, commit 72fead10, Apache 2.0) et de nos équivalences.
+# Préparer d'abord : python3 prepare.py <modules>
+name = "RHClosure"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "GRH"
+path = "/home/user/external/grh-lean/grh-compact"
+
+[[lean_lib]]
+name = "RHV3Lean"
+globs = ["RHV3Lean.+"]
+
+[[lean_lib]]
+name = "RHV6Fresh"
+globs = ["RHV6Fresh.+"]
+
+[[lean_lib]]
+name = "Bridge"
+globs = ["Bridge.+"]

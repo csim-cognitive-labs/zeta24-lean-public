@@ -1,0 +1,67 @@
+[
+ {
+  "id": "V1",
+  "status": "PASS",
+  "detail": "T1 - T1(E185) = 2.42e-13"
+ },
+ {
+  "id": "V2",
+  "status": "PASS",
+  "detail": "|T1 - T1(E185)| = 2.42e-13 <= 3 x u_T (2.1e-07) + 5.52e-15"
+ },
+ {
+  "id": "V3",
+  "status": "FAIL",
+  "detail": "T1 dans l'intervalle certifie E185 strict (rayon 5.52e-15) : ecart 2.42e-13 (attendu ECHEC : une mesure n'atteint pas le niveau du certificat)"
+ },
+ {
+  "id": "V4",
+  "status": "PASS",
+  "detail": "T1 - premiere hauteur publiee = -2.65e-10"
+ },
+ {
+  "id": "V5",
+  "status": "PASS",
+  "detail": "aucune composante entre 8 et T1 ([]) ; T2 - 2e hauteur publiee = -1.33e-08"
+ },
+ {
+  "id": "V6",
+  "status": "PASS",
+  "detail": "a l'horizon X=300 : T1 = 14.1377 (ecart 3.01e-03)"
+ },
+ {
+  "id": "W1",
+  "status": "PASS",
+  "detail": "T_j - T_j(E176) : 2.42e-13, -1.30e-08, 1.15e-08 ; dans les coupures E176 : True"
+ },
+ {
+  "id": "W2",
+  "status": "PASS",
+  "detail": "composantes entre 8 et 28 hors des trois : [] (mesure ; certificat = comptage Lean N(28) = 3)"
+ },
+ {
+  "id": "W3",
+  "status": "PASS",
+  "detail": "T4 (arrivee suivante) - 4e hauteur publiee = 1.27e-09"
+ },
+ {
+  "id": "V7",
+  "status": "PASS",
+  "detail": "d_1n reconstruit contre publie sur I1..I5 : max ecart 6.29e-11"
+ },
+ {
+  "id": "W5",
+  "status": "PASS",
+  "detail": "d_jn (j = 1..3, 30 ecarts) reconstruits contre publies : max ecart 1.67e-08"
+ },
+ {
+  "id": "V8",
+  "status": "PASS",
+  "detail": "|R_n| apres 5000 hauteurs publiees sur I1..I5 : 0.0014, 0.0000, -0.0003, 0.0003, -0.0002"
+ },
+ {
+  "id": "W4",
+  "status": "PASS",
+  "detail": "max |R_n| apres 5000 sur 30 ecarts : 0.0062"
+ }
+]

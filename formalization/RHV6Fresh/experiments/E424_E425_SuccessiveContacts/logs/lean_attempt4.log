@@ -1,0 +1,9 @@
+⚠ [9041/9041] Built RHV6Fresh.Terminal.SuccessiveContactConstraints (16s)
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:234:40: Variable name `hβ` is not explicitly referenced.
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:330:0: 'RHV6Fresh.towerValue_step_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:331:0: 'RHV6Fresh.crossRatios_eq_iff_same_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:332:0: 'RHV6Fresh.pair_axis_at_contact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:333:0: 'RHV6Fresh.OffCarrier.arrival_crossRatio_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:334:0: 'RHV6Fresh.OffCarrier.radialShift_read_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:335:0: 'RHV6Fresh.OffCarrier.pair_not_on_axis_at_zero_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9041 jobs).

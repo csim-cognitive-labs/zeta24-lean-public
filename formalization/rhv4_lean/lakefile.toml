@@ -1,0 +1,20 @@
+name = "rhv4_lean"
+version = "0.1.0"
+defaultTargets = ["RHV4Lean"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+
+[[require]]
+name = "rhv3_lean"
+path = "../rhv3_lean"
+
+[[lean_lib]]
+name = "RHV4Lean"
+globs = ["RHV4Lean", "RHV4Lean.+"]
+
+[[lean_lib]]
+name = "RHV4Certification"
+globs = ["RHV4Certification.+"]

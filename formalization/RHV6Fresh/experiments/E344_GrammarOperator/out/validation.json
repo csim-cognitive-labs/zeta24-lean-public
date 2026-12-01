@@ -1,0 +1,74 @@
+{
+ "N=3|T=14.135": {
+  "identite_split_max": 1.4444212627618476e-14,
+  "rms_D_modes_ON": 0.0258342,
+  "rms_D_complement": 0.0076385,
+  "rms_D_G": 0.0269345,
+  "pente_D_modes_ON": 0.002,
+  "pente_D_complement": -0.01
+ },
+ "N=3|T=21.017": {
+  "identite_split_max": 4.2449746655377586e-15,
+  "rms_D_modes_ON": 0.0213684,
+  "rms_D_complement": 0.0095206,
+  "rms_D_G": 0.0234055,
+  "pente_D_modes_ON": -0.001,
+  "pente_D_complement": -0.0036
+ },
+ "N=3|T=25.008": {
+  "identite_split_max": 3.22887508445314e-15,
+  "rms_D_modes_ON": 0.0228086,
+  "rms_D_complement": 0.0078086,
+  "rms_D_G": 0.0241048,
+  "pente_D_modes_ON": -0.0007,
+  "pente_D_complement": -0.0073
+ },
+ "N=300|T=14.135": {
+  "identite_split_max": 1.1498825615322053e-14,
+  "rms_D_modes_ON": 0.0269359,
+  "rms_D_complement": 0.0001542,
+  "rms_D_G": 0.0269345,
+  "pente_D_modes_ON": 0.0019,
+  "pente_D_complement": -0.3417
+ },
+ "N=300|T=21.017": {
+  "identite_split_max": 4.90641236957681e-15,
+  "rms_D_modes_ON": 0.023411,
+  "rms_D_complement": 0.0001363,
+  "rms_D_G": 0.0234055,
+  "pente_D_modes_ON": -0.0016,
+  "pente_D_complement": -0.3249
+ },
+ "N=300|T=25.008": {
+  "identite_split_max": 3.751732399827914e-15,
+  "rms_D_modes_ON": 0.0241107,
+  "rms_D_complement": 0.0001243,
+  "rms_D_G": 0.0241048,
+  "pente_D_modes_ON": -0.0011,
+  "pente_D_complement": -0.3138
+ },
+ "N=5000|T=14.135": {
+  "identite_split_max": 1.216847754088467e-14,
+  "rms_D_modes_ON": 0.0269363,
+  "rms_D_complement": 0.0001545,
+  "rms_D_G": 0.0269345,
+  "pente_D_modes_ON": 0.0019,
+  "pente_D_complement": -1.0537
+ },
+ "N=5000|T=21.017": {
+  "identite_split_max": 4.718842404204203e-15,
+  "rms_D_modes_ON": 0.023411,
+  "rms_D_complement": 0.0001359,
+  "rms_D_G": 0.0234055,
+  "pente_D_modes_ON": -0.0015,
+  "pente_D_complement": -1.0313
+ },
+ "N=5000|T=25.008": {
+  "identite_split_max": 3.2191596743926726e-15,
+  "rms_D_modes_ON": 0.0241107,
+  "rms_D_complement": 0.0001243,
+  "rms_D_G": 0.0241048,
+  "pente_D_modes_ON": -0.0011,
+  "pente_D_complement": -1.0142
+ }
+}

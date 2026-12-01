@@ -1,0 +1,57 @@
+# Bootstrap (executed in /opt/workspace)
+git fetch origin main
+git status --short
+git branch --show-current
+git rev-parse HEAD
+git rev-parse origin/main
+git merge-base --is-ancestor HEAD origin/main
+git merge --ff-only origin/main
+
+# Toolchain verification
+lean --version
+rustc --version
+cargo --version
+git -C formalization/rh_gap_criterion/.lake/packages/mathlib rev-parse HEAD
+git -C /opt/rh-audit-toolchain/src/comparator-v4.31.0 rev-parse HEAD
+git -C /opt/rh-audit-toolchain/src/comparator-v4.31.0/.lake/packages/lean4export rev-parse HEAD
+git -C /opt/rh-audit-toolchain/src/landrun rev-parse HEAD
+git -C /opt/rh-audit-toolchain/src/nanoda_lib rev-parse HEAD
+sha256sum /usr/local/bin/comparator /usr/local/bin/lean4export /usr/local/bin/landrun /usr/local/bin/nanoda_bin
+
+# G13 input generation (G13_TMP is a fresh external temporary directory)
+python3 formalization/rh_gap_criterion/audit/certificates/R12_C8_20260823/generate_challenge.py "$G13_TMP"
+sha256sum "$G13_TMP/Challenge.lean" "$G13_TMP/Solution.lean" "$G13_TMP/config.json"
+
+# G13 comparator replay (G13_TMP contains a replay lakefile pointing to the exact repository)
+cd "$G13_TMP"
+COMPARATOR_LANDRUN=/usr/local/bin/landrun COMPARATOR_LEAN4EXPORT=/usr/local/bin/lean4export COMPARATOR_NANODA=/usr/local/bin/nanoda_bin lake env /usr/local/bin/comparator config.json
+
+# G14 fresh clone and initial checks
+git clone --branch main --single-branch git@github.com:csim-cognitive-labs/neuro-symbolic-consensus.git "$G14_TMP/repo"
+git -C "$G14_TMP/repo" rev-parse HEAD
+git -C "$G14_TMP/repo" status --short
+id
+find "$G14_TMP/repo" -name '*.olean' -type f
+
+# G14 trusted dependency preparation after the first landrun precondition failure
+cd "$G14_TMP/repo/formalization/rh_gap_criterion"
+lake exe cache get
+lake build
+
+# G14 final fresh replay project: no Solution.olean exists before this command
+python3 /opt/workspace/formalization/rh_gap_criterion/audit/certificates/R12_C8_20260823/generate_challenge.py "$G14_TMP/replay2"
+find "$G14_TMP" -name 'Solution.olean' -type f
+cd "$G14_TMP/replay2"
+COMPARATOR_LANDRUN=/usr/local/bin/landrun COMPARATOR_LEAN4EXPORT=/usr/local/bin/lean4export COMPARATOR_NANODA=/usr/local/bin/nanoda_bin lake env /usr/local/bin/comparator config.json
+sha256sum Challenge.lean Solution.lean config.json
+
+# Main repository non-regression (script has no executable bit)
+cd /opt/workspace
+bash scripts/rh_formal_excellence_audit.sh
+
+# Final Git verification after commit/push
+git push origin main
+git rev-parse HEAD
+git rev-parse origin/main
+git status --short
+git merge-base 9a7fe09fddec5d1791603b20e11c2b60d714e655 HEAD

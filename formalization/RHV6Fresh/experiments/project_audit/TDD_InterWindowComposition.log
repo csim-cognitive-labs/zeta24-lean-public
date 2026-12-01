@@ -1,0 +1,2 @@
+'RHV6Fresh.interwindow_residual_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.interwindow_class_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

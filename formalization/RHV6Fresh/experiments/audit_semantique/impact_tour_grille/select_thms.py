@@ -6,7 +6,7 @@ Sortie : selected.json (liste brute, avant surcharge manuelle).
 """
 import json, re, glob, os
 
-ROOT = "/opt/NeuroSymbolicModel/formalization"
+ROOT = "/opt/workspace/formalization"
 DATA = f"{ROOT}/RHV6Fresh/experiments/audit_semantique/data"
 OUT = os.path.dirname(os.path.abspath(__file__))
 CAP = 1300

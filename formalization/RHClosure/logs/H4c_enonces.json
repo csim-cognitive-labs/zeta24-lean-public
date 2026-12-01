@@ -1,0 +1,346 @@
+[
+[
+"RHFermeture.RHV6Fresh.allVertical_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p"
+],
+[
+"RHFermeture.RHV6Fresh.amplitudeContactRigidity_iff_riemannHypothesis",
+"RHV6Fresh.AmplitudeContactRigidity"
+],
+[
+"RHFermeture.RHV6Fresh.amplitudeStable_history_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → RHV6Fresh.AmplitudeStableSync p"
+],
+[
+"RHFermeture.RHV6Fresh.amplitudeStable_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → RHV6Fresh.AmplitudeStableSync p"
+],
+[
+"RHFermeture.RHV6Fresh.arithmeticMeeting_law_iff_riemannHypothesis",
+"∀ (T : ℝ), RHV6Fresh.ArithmeticFrequency T → RHV6Fresh.ArithmeticMeeting T (RHV6Fresh.lineContact T 0)"
+],
+[
+"RHFermeture.RHV6Fresh.astra_sameHeight_premise_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember), RHV6Fresh.HorizontalPassage p → RHV6Fresh.requiredInterMemberProgression ⟨p.zEarlierMember, hE⟩ ≤ RHV6Fresh.interMemberLogSeparation ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, ⋯⟩"
+],
+[
+"RHFermeture.RHV6Fresh.carrierWordsSelfMirror_iff_riemannHypothesis",
+"RHV6Fresh.CarrierWordsSelfMirror"
+],
+[
+"RHFermeture.RHV6Fresh.closures_A_B_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → ¬RHV6Fresh.HorizontalPassage p"
+],
+[
+"RHFermeture.RHV6Fresh.common_height_excluded_iff_riemannHypothesis",
+"∀ (C : RHV6Fresh.OffCarrier), RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalMember C.n) ≠ RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalMember (C.n + 1))"
+],
+[
+"RHFermeture.RHV6Fresh.consecutive_heights_distinct_iff_riemannHypothesis",
+"∀ (n : ℕ), 1 ≤ n → RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalZero n) ≠ RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalZero (n + 1))"
+],
+[
+"RHFermeture.RHV6Fresh.conservation_leaves_only_base",
+"(∀ (p : RHV3Lean.TZeroPassage), RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → RHV3Lean.rZeroRadialPosition p.zLaterMember = 1 / 2) → ∀ (z : RHV6Fresh.TrueZero), RHV3Lean.sUpperZerosBelow ↑z = ∅ → RHV3Lean.rZeroRadialPosition ↑z = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.constantNeed_history_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember), RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → RHV6Fresh.ConstantNeed ⟨p.zLaterMember, ⋯⟩"
+],
+[
+"RHFermeture.RHV6Fresh.constantNeed_law_iff_riemannHypothesis",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.ConstantNeed z"
+],
+[
+"RHFermeture.RHV6Fresh.constantNeed_law_iff_riemannHypothesis'",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.ConstantNeed z"
+],
+[
+"RHFermeture.RHV6Fresh.constantRelativeAmplitude_law_iff_riemannHypothesis",
+"∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.ConstantRelativeAmplitudeAtMeetings w"
+],
+[
+"RHFermeture.RHV6Fresh.contact_order_implies_whole_winding_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.WindingNestedAtInfinity ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, hL⟩ → ∀ (x : ℝ), 0 < x → ‖RHV6Fresh.zeroTerm ⟨p.zLaterMember, hL⟩ x‖ ≤ ‖RHV6Fresh.zeroTerm ⟨p.zEarlierMember, hE⟩ x‖"
+],
+[
+"RHFermeture.RHV6Fresh.continuationForced_iff_riemannHypothesis",
+"RHV6Fresh.ContinuationForcedOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.crowdRadialRigidity_iff_riemannHypothesis",
+"RHV6Fresh.CrowdRadialRigidity"
+],
+[
+"RHFermeture.RHV6Fresh.crowdRadialRigidity_iff_riemannHypothesis'",
+"RHV6Fresh.CrowdRadialRigidity"
+],
+[
+"RHFermeture.RHV6Fresh.distinctOccurrencesDistinctHeights_iff_riemannHypothesis",
+"RHV6Fresh.DistinctOccurrencesDistinctHeights"
+],
+[
+"RHFermeture.RHV6Fresh.dominationConserved_all_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.DominationConserved (RHV6Fresh.canonicalZero 1) w"
+],
+[
+"RHFermeture.RHV6Fresh.expectedFrequencyRises_iff_riemannHypothesis",
+"RHV6Fresh.ExpectedFrequencyRises"
+],
+[
+"RHFermeture.RHV6Fresh.first_field_iff_riemannHypothesis",
+"∀ {z₁ : RHV6Fresh.TrueZero}, RHV3Lean.sUpperZerosBelow ↑z₁ = ∅ → RHV3Lean.rZeroRadialPosition ↑z₁ = 1 / 2 → ∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.InsideField z₁ w"
+],
+[
+"RHFermeture.RHV6Fresh.first_rupture_forbidden_iff",
+"∀ (w : RHV6Fresh.TrueZero), ¬RHV3Lean.rZeroRadialPosition ↑w < 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.frequencyTaken_law_iff_riemannHypothesis",
+"∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.FrequencyTaken w"
+],
+[
+"RHFermeture.RHV6Fresh.grammaticalRadialInvariance_all_iff",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.GrammaticalRadialInvariance z"
+],
+[
+"RHFermeture.RHV6Fresh.heightInjectiveOnCarriers_iff_riemannHypothesis",
+"RHV6Fresh.HeightInjectiveOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.imposed_scale_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → ∀ (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.ImposedScaleStable ⟨p.zLaterMember, hL⟩"
+],
+[
+"RHFermeture.RHV6Fresh.individualAmplitudeRigidity_all_iff",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.IndividualAmplitudeRigidity z"
+],
+[
+"RHFermeture.RHV6Fresh.individual_domination_iff_riemannHypothesis",
+"∀ {z₁ : RHV6Fresh.TrueZero}, RHV3Lean.sUpperZerosBelow ↑z₁ = ∅ → ∀ (w : RHV6Fresh.TrueZero) (x : ℝ), 0 < x → RHV6Fresh.pairAmplitude w x ≤ RHV6Fresh.pairAmplitude z₁ x"
+],
+[
+"RHFermeture.RHV6Fresh.lineDefect_invariant_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → RHV6Fresh.lineDefect (RHV3Lean.rZeroHeight p.zEarlierMember) (RHV3Lean.rZeroHeight p.zLaterMember) = 0"
+],
+[
+"RHFermeture.RHV6Fresh.lineDeviation_vanishes_iff",
+"∀ (x : ℝ), 1 < x → RHV6Fresh.lineDeviation x = 0"
+],
+[
+"RHFermeture.RHV6Fresh.local_on_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → ∀ (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.LocalOnScale ⟨p.zLaterMember, hL⟩"
+],
+[
+"RHFermeture.RHV6Fresh.matrix_compatibility_law_iff_riemannHypothesis",
+"∀ (z : RHV6Fresh.TrueZero) (x y : ℝ), 1 ≤ x → 1 ≤ y → Real.log (RHV6Fresh.pairAmplitude z y / RHV6Fresh.pairAmplitude z x) = 0"
+],
+[
+"RHFermeture.RHV6Fresh.meeting_need_law_iff_riemannHypothesis",
+"∀ (z : RHV6Fresh.TrueZero), ∃ k, RHV6Fresh.pairAmplitude z (RHV6Fresh.contactMinusAt z (k + 1)) = RHV6Fresh.pairAmplitude z (RHV6Fresh.contactMinusAt z k)"
+],
+[
+"RHFermeture.RHV6Fresh.mirror_domination_premise_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage), RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → ∀ (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.NoRadialShift ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, hL⟩ (RHV6Fresh.memberStage ⟨p.zLaterMember, hL⟩ ↑(RHV6Fresh.firstExceedPrime (RHV6Fresh.canonicalZero 1) ⟨p.zLaterMember, hL⟩))"
+],
+[
+"RHFermeture.RHV6Fresh.noMeetingBelow_iff_riemannHypothesis",
+"RHV6Fresh.NoMeetingBelow"
+],
+[
+"RHFermeture.RHV6Fresh.noRegimeChange_iff_riemannHypothesis",
+"RHV6Fresh.PNoRegimeChange"
+],
+[
+"RHFermeture.RHV6Fresh.no_carrier_iff_riemannHypothesis",
+"∀ (x : RHV6Fresh.OffCarrier), False"
+],
+[
+"RHFermeture.RHV6Fresh.no_radial_shift_law_iff_riemannHypothesis",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.radialMeetingShift z = 0"
+],
+[
+"RHFermeture.RHV6Fresh.no_sameHeight_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → ¬RHV6Fresh.HorizontalPassage p"
+],
+[
+"RHFermeture.RHV6Fresh.no_upper_canonical_iff_riemannHypothesis",
+"∀ (n : ℕ), 1 ≤ n → RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero n) ≤ 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.notFaster_law_iff_riemannHypothesis",
+"∀ (n : ℕ) (z : RHV6Fresh.TrueZero), RHV6Fresh.ImposedNotFasterAtGap z n"
+],
+[
+"RHFermeture.RHV6Fresh.oneSignalPerFrequency_iff_riemannHypothesis",
+"RHV6Fresh.OneSignalPerFrequency"
+],
+[
+"RHFermeture.RHV6Fresh.panel_two_hypotheses_iff_riemannHypothesis",
+"RHV6Fresh.DemandBoundedAtMeetings ∧ RHV6Fresh.RestNeverRight"
+],
+[
+"RHFermeture.RHV6Fresh.priceRadiallyBlindOnCarriers_iff_riemannHypothesis",
+"RHV6Fresh.PriceRadiallyBlindOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.prisonAtInfinity_iff_riemannHypothesis",
+"∀ {z₁ : RHV6Fresh.TrueZero}, RHV3Lean.sUpperZerosBelow ↑z₁ = ∅ → RHV3Lean.rZeroRadialPosition ↑z₁ = 1 / 2 → ∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.PrisonAtInfinity z₁ w"
+],
+[
+"RHFermeture.RHV6Fresh.prison_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage), RHV6Fresh.TowerPrisoner p"
+],
+[
+"RHFermeture.RHV6Fresh.raccordHierarchy_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.RaccordHierarchy p hE hL"
+],
+[
+"RHFermeture.RHV6Fresh.radial_conservation_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → (∀ (w : RHV6Fresh.TrueZero), RHV3Lean.PZeroMemberPrecedes (↑w) p.zLaterMember → RHV3Lean.rZeroRadialPosition ↑w = 1 / 2) → RHV3Lean.rZeroRadialPosition p.zLaterMember = RHV3Lean.rZeroRadialPosition p.zEarlierMember"
+],
+[
+"RHFermeture.RHV6Fresh.remainderCaptive_iff_riemannHypothesis",
+"∃ z, RHV6Fresh.RemainderCaptive z"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_all_transports_flat",
+"∀ (e l : RHV6Fresh.TrueZero), RHV3Lean.rZeroRadialPosition ↑l = RHV3Lean.rZeroRadialPosition ↑e"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_conservation_and_base",
+"(∀ (p : RHV3Lean.TZeroPassage), RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → RHV3Lean.rZeroRadialPosition p.zLaterMember = 1 / 2) ∧ ∀ (z : RHV6Fresh.TrueZero), RHV3Lean.sUpperZerosBelow ↑z = ∅ → RHV3Lean.rZeroRadialPosition ↑z = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_entry_arrow_and_base",
+"(∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → ∀ (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → RHV6Fresh.towerPosition ⟨p.zLaterMember, hL⟩ ↑(RHV6Fresh.occurrence ⟨p.zLaterMember, hL⟩) = RHV6Fresh.linePosition (RHV3Lean.rZeroHeight p.zLaterMember) ↑(RHV6Fresh.occurrence ⟨p.zLaterMember, hL⟩)) ∧ ∀ (z : RHV6Fresh.TrueZero), RHV3Lean.sUpperZerosBelow ↑z = ∅ → RHV3Lean.rZeroRadialPosition ↑z = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_fibres_singleton",
+"∀ (z w : RHV6Fresh.TrueZero), RHV3Lean.rZeroHeight ↑z = RHV3Lean.rZeroHeight ↑w → z = w"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_mirror_transport_flat",
+"∀ (z : RHV6Fresh.TrueZero) (q₁ q₂ : ℝ), 0 < q₁ → 0 < q₂ → RHV6Fresh.energyRatio z (RHV6Fresh.mirrorMember z) q₁ = RHV6Fresh.energyRatio z (RHV6Fresh.mirrorMember z) q₂"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_noLowerSide",
+"∀ (z : RHV6Fresh.TrueZero), ¬RHV3Lean.rZeroRadialPosition ↑z < 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_no_diagonal",
+"(∀ (p : RHV3Lean.TZeroPassage), ¬RHV6Fresh.DiagonalPassage p) ∧ ¬∃ q, 0 < RHV3Lean.rZeroHeight q.zEarlierMember ∧ RHV3Lean.sUpperZerosBelow q.zEarlierMember = ∅ ∧ RHV6Fresh.HorizontalPassage q"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_no_first_regime_break",
+"¬∃ n, RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalMember n) < 1 / 2 ∧ ∀ k < n, RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalMember k) = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_no_regimeEntry",
+"(¬∃ p q, p.zLaterMember = q.zEarlierMember ∧ RHV6Fresh.VerticalPassage p ∧ RHV6Fresh.HorizontalPassage q) ∧ ¬∃ q, 0 < RHV3Lean.rZeroHeight q.zEarlierMember ∧ RHV3Lean.sUpperZerosBelow q.zEarlierMember = ∅ ∧ RHV6Fresh.HorizontalPassage q"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_onLine_representation",
+"∃ Rep, ∀ (i : RHV6Fresh.ExplicitIndex), Rep.weight i ≠ 0 → (Rep.point i).re = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_passage_whole_winding",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember) (x : ℝ), 0 < x → ‖RHV6Fresh.zeroTerm ⟨p.zLaterMember, hL⟩ x‖ ≤ ‖RHV6Fresh.zeroTerm ⟨p.zEarlierMember, hE⟩ x‖"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_realized_on_line",
+"∀ (β T : ℝ), 0 < T → RHV6Fresh.ArithmeticallyRealized β T → β = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_remainderExponent_eq_half",
+"RHV6Fresh.remainderExponent = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_remainder_eq_lineWhole",
+"∀ (x : ℝ), 1 < x → RHV3Lean.smoothedVonMangoldtSum x - RHV3Lean.smoothedZeroBackground x = ∑' (t : { t // RHV6Fresh.lineValue t = 0 }), -↑(RHV3Lean.zetaZeroMultiplicity (RHV6Fresh.linePoint ↑t)) * Perron.f x (RHV6Fresh.linePoint ↑t)"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_remainder_growth_all_eps",
+"∀ (ε : ℝ), 0 < ε → ∃ C, ∀ (x : ℝ), 1 < x → ‖RHV6Fresh.smoothedRemainder x‖ ≤ C * x ^ (1 / 2 + ε)"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_remainder_sqrt_growth",
+"∃ C, ∀ (x : ℝ), 1 < x → ‖RHV6Fresh.smoothedRemainder x‖ ≤ C * x ^ (1 / 2)"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_strip",
+"∀ (ρ : ℂ), riemannZeta ρ = 0 → 0 < ρ.re → ρ.re < 1 → ρ.re = 1 / 2"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_supremumAttained_of_closure",
+"RHV6Fresh.DemandBoundedAtMeetings → RHV6Fresh.SupremumAttained"
+],
+[
+"RHFermeture.RHV6Fresh.riemannHypothesis_iff_variation_of_meetings",
+"RHV6Fresh.DemandBoundedAtMeetings → RHV6Fresh.UniformVariationAtGaps"
+],
+[
+"RHFermeture.RHV6Fresh.sameMeetingCells_iff_riemannHypothesis",
+"RHV6Fresh.SameMeetingCellsOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.sameReadingBeyond_iff_riemannHypothesis",
+"∀ (N : ℕ), RHV6Fresh.SameReadingBeyondOnCarriers N"
+],
+[
+"RHFermeture.RHV6Fresh.sep_floor_sameHeight_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember), RHV6Fresh.HorizontalPassage p → 1 / RHV3Lean.rZeroHeight p.zEarlierMember ^ 2 ≤ RHV6Fresh.interMemberLogSeparation ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, ⋯⟩"
+],
+[
+"RHFermeture.RHV6Fresh.singleSignal_law_iff_riemannHypothesis",
+"∀ (T : ℝ), RHV6Fresh.GeneratedFrequency T → RHV6Fresh.SingleSignal T"
+],
+[
+"RHFermeture.RHV6Fresh.strict_frequency_cascade_iff_riemannHypothesis",
+"∀ (n : ℕ), 1 ≤ n → RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalZero n) < RHV3Lean.rZeroHeight ↑(RHV6Fresh.canonicalZero (n + 1))"
+],
+[
+"RHFermeture.RHV6Fresh.stripEmptyOnCarriers_iff_riemannHypothesis",
+"RHV6Fresh.StripEmptyOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.stripFiniteOnCarriers_iff_riemannHypothesis",
+"RHV6Fresh.StripFiniteOnCarriers"
+],
+[
+"RHFermeture.RHV6Fresh.termModulusMirrorBlind_iff_riemannHypothesis",
+"RHV6Fresh.TermModulusMirrorBlind"
+],
+[
+"RHFermeture.RHV6Fresh.towerSymmetric_all_iff_riemannHypothesis",
+"∀ (z : RHV6Fresh.TrueZero), RHV6Fresh.TowerSymmetric z"
+],
+[
+"RHFermeture.RHV6Fresh.transport_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember), RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → ∀ (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.DemandTransported p hE hL"
+],
+[
+"RHFermeture.RHV6Fresh.underLineScale_iff_riemannHypothesis",
+"∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.UnderLineScaleAtInfinity w"
+],
+[
+"RHFermeture.RHV6Fresh.universal_no_amplification_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (w : RHV6Fresh.TrueZero), RHV6Fresh.InsideField (RHV6Fresh.canonicalZero 1) w"
+],
+[
+"RHFermeture.RHV6Fresh.whole_winding_all_passages_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember) (x : ℝ), 0 < x → ‖RHV6Fresh.zeroTerm ⟨p.zLaterMember, hL⟩ x‖ ≤ ‖RHV6Fresh.zeroTerm ⟨p.zEarlierMember, hE⟩ x‖"
+],
+[
+"RHFermeture.RHV6Fresh.whole_winding_in_first_iff_riemannHypothesis",
+"∀ {z₁ : RHV6Fresh.TrueZero}, RHV3Lean.sUpperZerosBelow ↑z₁ = ∅ → ∀ (w : RHV6Fresh.TrueZero) (x : ℝ), 0 < x → ‖RHV6Fresh.zeroTerm w x‖ ≤ ‖RHV6Fresh.zeroTerm z₁ x‖"
+],
+[
+"RHFermeture.RHV6Fresh.winding_to_infinity_iff_riemannHypothesis",
+"∀ (p : RHV3Lean.TZeroPassage) (hE : 0 < RHV3Lean.rZeroHeight p.zEarlierMember) (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.towerPitch ⟨p.zLaterMember, hL⟩ < RHV6Fresh.towerPitch ⟨p.zEarlierMember, hE⟩"
+],
+[
+"RHFermeture.RHV6Fresh.window_stability_law_iff_riemannHypothesis",
+"RHV3Lean.rZeroRadialPosition ↑(RHV6Fresh.canonicalZero 1) = 1 / 2 → ∀ (p : RHV3Lean.TZeroPassage), 0 < RHV3Lean.rZeroHeight p.zEarlierMember → RHV6Fresh.VerticalPassage p → RHV3Lean.rZeroRadialPosition p.zEarlierMember = 1 / 2 → ∀ (hL : 0 < RHV3Lean.rZeroHeight p.zLaterMember), RHV6Fresh.WindowStable ⟨p.zLaterMember, hL⟩"
+]
+]

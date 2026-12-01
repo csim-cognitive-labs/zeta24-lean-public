@@ -273,7 +273,7 @@ RHV6Fresh/CleanTerminal.lean                     [imports finaux]
 
 ```
 lake build
-→ error: no configuration file with a supported extension: /opt/NeuroSymbolicModel/lakefile.lean
+→ error: no configuration file with a supported extension: /opt/workspace/lakefile.lean
 ```
 
 **Action:** Vérifier lakefile dans repo parent.

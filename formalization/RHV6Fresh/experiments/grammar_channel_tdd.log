@@ -1,0 +1,7 @@
+'RHV6Fresh.GrammarChannelAudit.four_transition_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.GrammarChannelAudit.common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.GrammarChannelAudit.positive_common_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.GrammarChannelAudit.authentic_common_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.GrammarChannelAudit.weighted_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.GrammarChannelAudit.monotone_defect_countermodel' depends on axioms: [propext]
+'RHV6Fresh.GrammarChannelAudit.cofinal_subunit_defect' depends on axioms: [propext, Classical.choice, Quot.sound]

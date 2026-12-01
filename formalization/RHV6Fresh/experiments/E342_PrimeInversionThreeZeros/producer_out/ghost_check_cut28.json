@@ -1,0 +1,308 @@
+[
+ {
+  "window": [
+   2,
+   41
+  ],
+  "K": 2,
+  "quantum": 1.132659332304136,
+  "n_peaks": 5,
+  "peaks": [
+   {
+    "omega": 7.2200000000000015,
+    "abs_over_quantum": 0.004672373045893467,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 1.0038611967858726,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 20.510000000000005,
+    "abs_over_quantum": 0.8877181779110441,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 26.240000000000006,
+    "abs_over_quantum": 0.9737709120961752,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 31.560000000000006,
+    "abs_over_quantum": 1.6017678494888032,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 0.02310961856707816,
+  "fourth_mode_ON_excluded_fraction": 0.7256521739130435,
+  "fourth_pair_excluded_fraction": 0.7704347826086957,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    21.69,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    22.72,
+    27.99
+   ]
+  ]
+ },
+ {
+  "window": [
+   2,
+   167
+  ],
+  "K": 3,
+  "quantum": 1.382764572455253,
+  "n_peaks": 4,
+  "peaks": [
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 0.9999396601069435,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 21.420000000000005,
+    "abs_over_quantum": 1.058911336251056,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 24.600000000000005,
+    "abs_over_quantum": 1.0593675315558497,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 31.670000000000005,
+    "abs_over_quantum": 1.3990902247214585,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 0.008251665189261164,
+  "fourth_mode_ON_excluded_fraction": 0.7760869565217391,
+  "fourth_pair_excluded_fraction": 0.8008695652173913,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    22.85,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    23.42,
+    27.99
+   ]
+  ]
+ },
+ {
+  "window": [
+   2,
+   617
+  ],
+  "K": 4,
+  "quantum": 1.5672676915397694,
+  "n_peaks": 4,
+  "peaks": [
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 1.0000147863032958,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 21.020000000000003,
+    "abs_over_quantum": 0.9985786537388447,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 25.020000000000007,
+    "abs_over_quantum": 0.9986817807861444,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 29.900000000000006,
+    "abs_over_quantum": 0.8140411146065674,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 0.00327681092079975,
+  "fourth_mode_ON_excluded_fraction": 0.7947826086956522,
+  "fourth_pair_excluded_fraction": 0.8117391304347826,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    23.28,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    23.67,
+    27.99
+   ]
+  ]
+ },
+ {
+  "window": [
+   2,
+   10067
+  ],
+  "K": 6,
+  "quantum": 1.92286539596206,
+  "n_peaks": 4,
+  "peaks": [
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 0.9999938008949111,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 21.040000000000006,
+    "abs_over_quantum": 1.003333638431827,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 24.990000000000006,
+    "abs_over_quantum": 1.0033344838166334,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 31.680000000000007,
+    "abs_over_quantum": 1.2722200576194485,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 0.00045504150233045067,
+  "fourth_mode_ON_excluded_fraction": 0.8139130434782609,
+  "fourth_pair_excluded_fraction": 0.8243478260869566,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    23.72,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    23.96,
+    27.99
+   ]
+  ]
+ },
+ {
+  "window": [
+   2,
+   100019
+  ],
+  "K": 6,
+  "quantum": 2.4408326850876496,
+  "n_peaks": 4,
+  "peaks": [
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 0.9999898343950894,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 21.020000000000003,
+    "abs_over_quantum": 1.0000091874447992,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 25.010000000000005,
+    "abs_over_quantum": 1.0000113587469421,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 30.330000000000005,
+    "abs_over_quantum": 0.964932344640119,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 4.61172198569123e-05,
+  "fourth_mode_ON_excluded_fraction": 0.8386956521739131,
+  "fourth_pair_excluded_fraction": 0.8478260869565217,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    24.29,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    24.5,
+    27.99
+   ]
+  ]
+ },
+ {
+  "window": [
+   2,
+   999959
+  ],
+  "K": 6,
+  "quantum": 2.9602113954943743,
+  "n_peaks": 4,
+  "peaks": [
+   {
+    "omega": 14.130000000000003,
+    "abs_over_quantum": 0.9999850473422919,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 21.020000000000003,
+    "abs_over_quantum": 0.9999965853408032,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 25.010000000000005,
+    "abs_over_quantum": 0.9999988778474066,
+    "in_band": true,
+    "explained_by_3_modes": true
+   },
+   {
+    "omega": 30.450000000000006,
+    "abs_over_quantum": 1.0065915683667315,
+    "in_band": false,
+    "explained_by_3_modes": null
+   }
+  ],
+  "max_resid_over_B_band": 0.00016497799114899474,
+  "fourth_mode_ON_excluded_fraction": 0.8539130434782609,
+  "fourth_pair_excluded_fraction": 0.8621739130434782,
+  "fourth_ON_not_excluded_intervals": [
+   [
+    24.64,
+    27.99
+   ]
+  ],
+  "fourth_pair_not_excluded_intervals": [
+   [
+    24.83,
+    27.99
+   ]
+  ]
+ }
+]

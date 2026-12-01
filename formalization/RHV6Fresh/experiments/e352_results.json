@@ -1,0 +1,71 @@
+{
+  "horizons": [
+    {
+      "horizon_gaps": 256,
+      "shuffle_mean_low_frequency_energy": 0.056550194375596996,
+      "shuffle_mean_peak_to_median": 2.845261675605467,
+      "true": {
+        "low_frequency_energy": 0.06264734687235207,
+        "peak_to_median": 2.336222652867524
+      }
+    },
+    {
+      "horizon_gaps": 512,
+      "shuffle_mean_low_frequency_energy": 0.04597635808285864,
+      "shuffle_mean_peak_to_median": 3.2035389953730387,
+      "true": {
+        "low_frequency_energy": 0.056805110969881924,
+        "peak_to_median": 2.982746219307999
+      }
+    },
+    {
+      "horizon_gaps": 1024,
+      "shuffle_mean_low_frequency_energy": 0.04707677052768997,
+      "shuffle_mean_peak_to_median": 3.0990324391424275,
+      "true": {
+        "low_frequency_energy": 0.05307668845729772,
+        "peak_to_median": 3.2206904779935854
+      }
+    },
+    {
+      "horizon_gaps": 2048,
+      "shuffle_mean_low_frequency_energy": 0.05141308734584335,
+      "shuffle_mean_peak_to_median": 3.3687027379932557,
+      "true": {
+        "low_frequency_energy": 0.04889360982802574,
+        "peak_to_median": 4.19735216711491
+      }
+    },
+    {
+      "horizon_gaps": 4096,
+      "shuffle_mean_low_frequency_energy": 0.04921051519959392,
+      "shuffle_mean_peak_to_median": 3.532294675648167,
+      "true": {
+        "low_frequency_energy": 0.0477941532347668,
+        "peak_to_median": 5.364140219117624
+      }
+    },
+    {
+      "horizon_gaps": 5000,
+      "shuffle_mean_low_frequency_energy": 0.04614794958206173,
+      "shuffle_mean_peak_to_median": 3.487598311545284,
+      "true": {
+        "low_frequency_energy": 0.046132650748975705,
+        "peak_to_median": 5.660148480105525
+      }
+    }
+  ],
+  "last_prime": 49999,
+  "prime_count": 5133,
+  "status": "mesure contr\u00f4l\u00e9e; aucune preuve uniforme",
+  "transition_true": {
+    "counts": {
+      "1->1": 994,
+      "1->5": 1489,
+      "5->1": 1490,
+      "5->5": 1025
+    },
+    "entropy_bits": 1.9731521058776043,
+    "transitions": 4998
+  }
+}

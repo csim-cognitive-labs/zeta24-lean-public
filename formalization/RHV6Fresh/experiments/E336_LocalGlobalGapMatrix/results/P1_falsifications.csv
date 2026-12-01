@@ -1,0 +1,25 @@
+phi,variante,erreur,rapport_a_erreur_correcte_N5000
+bosse[0.5;2.6],signe +1/2 sur les atomes,1.00603610852,4.0558955147e+12
+bosse[0.5;2.6],jacobien e^u applique aux atomes,-2.320896242,9.35683379384e+12
+bosse[0.5;2.6],densite du fond sans jacobien (b e^{-u}),-0.401233444028,1.61759693534e+12
+bosse[0.5;2.6],facteur 2 cote spectral (conjugues comptes deux fois),-0.00490340572299,19768377208.6
+bosse[0.5;2.6],normalisation e^{+u/2} cote premier seul,0.0254088104477,102437158524
+bosse[0.5;2.6],controle : e^{+u/2} des deux cotes (identite invariante),4.16391573999e-12,16.7870785456
+bosse[1.5;4.5],signe +1/2 sur les atomes,3.11694694387,1.05434961915e+12
+bosse[1.5;4.5],jacobien e^u applique aux atomes,-42.1953208694,1.42731401239e+13
+bosse[1.5;4.5],densite du fond sans jacobien (b e^{-u}),-1.48169916299,501204857294
+bosse[1.5;4.5],facteur 2 cote spectral (conjugues comptes deux fois),-0.000830132792008,280803686.704
+bosse[1.5;4.5],normalisation e^{+u/2} cote premier seul,0.0384069167131,12991660987
+bosse[1.5;4.5],controle : e^{+u/2} des deux cotes (identite invariante),1.7842731459e-10,60.355461473
+bosse[3;7],signe +1/2 sur les atomes,11.6974950076,5.19805801699e+12
+bosse[3;7],jacobien e^u applique aux atomes,-1532.06960129,6.80811290662e+14
+bosse[3;7],densite du fond sans jacobien (b e^{-u}),-5.80926582292,2.58148439168e+12
+bosse[3;7],facteur 2 cote spectral (conjugues comptes deux fois),7.37524038691e-05,32773621.5281
+bosse[3;7],normalisation e^{+u/2} cote premier seul,-0.0993265597698,44138101360.9
+bosse[3;7],controle : e^{+u/2} des deux cotes (identite invariante),-1.25303585563e-09,556.816059399
+bosse_modulee[1;5],signe +1/2 sur les atomes,4.12819836228,1.94639214957e+12
+bosse_modulee[1;5],jacobien e^u applique aux atomes,-70.9143001302,3.34351755785e+13
+bosse_modulee[1;5],densite du fond sans jacobien (b e^{-u}),-1.95823014967,923280195349
+bosse_modulee[1;5],facteur 2 cote spectral (conjugues comptes deux fois),3.48234514127e-05,16418807.0685
+bosse_modulee[1;5],normalisation e^{+u/2} cote premier seul,-0.0480949480043,22676146108.9
+bosse_modulee[1;5],controle : e^{+u/2} des deux cotes (identite invariante),2.3163955476e-10,109.215054934
