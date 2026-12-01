@@ -1,0 +1,46 @@
+# E213 — sortie
+
+42 PASS, 0 FAIL
+
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) A_ON_simple 0->1
+- PASS arrivée = partie réelle minimale de sa fibre A_ON_simple 0->1
+- PASS ΔD = 2·fibre_BASSE A_ON_simple 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) A_ON_simple 1->2
+- PASS arrivée = partie réelle minimale de sa fibre A_ON_simple 1->2
+- PASS ΔD = 2·fibre_BASSE A_ON_simple 1->2
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) B_ON_double 0->1
+- PASS arrivée = partie réelle minimale de sa fibre B_ON_double 0->1
+- PASS ΔD = 2·fibre_BASSE B_ON_double 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) B_ON_double 1->2
+- PASS arrivée = partie réelle minimale de sa fibre B_ON_double 1->2
+- PASS ΔD = 2·fibre_BASSE B_ON_double 1->2
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) C_paire_OFF 0->1
+- PASS arrivée = partie réelle minimale de sa fibre C_paire_OFF 0->1
+- PASS ΔD = 2·fibre_BASSE C_paire_OFF 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) C_paire_OFF 2->3
+- PASS arrivée = partie réelle minimale de sa fibre C_paire_OFF 2->3
+- PASS ΔD = 2·fibre_BASSE C_paire_OFF 2->3
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) D_mixte_ON_paire 0->1
+- PASS arrivée = partie réelle minimale de sa fibre D_mixte_ON_paire 0->1
+- PASS ΔD = 2·fibre_BASSE D_mixte_ON_paire 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) D_mixte_ON_paire 3->4
+- PASS arrivée = partie réelle minimale de sa fibre D_mixte_ON_paire 3->4
+- PASS ΔD = 2·fibre_BASSE D_mixte_ON_paire 3->4
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) E_deux_paires 0->1
+- PASS arrivée = partie réelle minimale de sa fibre E_deux_paires 0->1
+- PASS ΔD = 2·fibre_BASSE E_deux_paires 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) E_deux_paires 4->5
+- PASS arrivée = partie réelle minimale de sa fibre E_deux_paires 4->5
+- PASS ΔD = 2·fibre_BASSE E_deux_paires 4->5
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) E2_mixte_deux_paires_ON_double 0->1
+- PASS arrivée = partie réelle minimale de sa fibre E2_mixte_deux_paires_ON_double 0->1
+- PASS ΔD = 2·fibre_BASSE E2_mixte_deux_paires_ON_double 0->1
+- PASS A⇔B⇔C⇔ΔD=0 (vertical, sans historique) E2_mixte_deux_paires_ON_double 5->6
+- PASS arrivée = partie réelle minimale de sa fibre E2_mixte_deux_paires_ON_double 5->6
+- PASS ΔD = 2·fibre_BASSE E2_mixte_deux_paires_ON_double 5->6
+- PASS fibre mixte : le membre ON n'est jamais l'arrivée d'un passage vertical D_mixte_ON_paire
+- PASS fibre mixte : « membre ON ⇒ fibre ON » (sonde C′) est FAUX D_mixte_ON_paire
+- PASS fibre mixte : le membre ON n'est jamais l'arrivée d'un passage vertical E2_mixte_deux_paires_ON_double
+- PASS fibre mixte : « membre ON ⇒ fibre ON » (sonde C′) est FAUX E2_mixte_deux_paires_ON_double
+- PASS B : ON double, ΔN = 2, ΔD = 0 (pas < 2 plus fort que ON)
+- PASS C : paire OFF, ΔN = 2 = ΔN(B), ΔN0 = 0, ΔD = 2

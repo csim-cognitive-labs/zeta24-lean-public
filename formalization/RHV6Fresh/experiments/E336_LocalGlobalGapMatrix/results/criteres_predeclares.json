@@ -1,0 +1,44 @@
+{
+  "experience": "E336_LocalGlobalGapMatrix",
+  "ecrit_le": "2026-10-18, avant toute execution des scripts E336",
+  "regle": "Tout critere absent de ce fichier est marque a posteriori dans le journal. Les echecs sont conserves.",
+  "jeux_de_modes": {
+    "E334": "106 modes reconstruits depuis les seuls premiers (recovered.npz : tau, d, m, psi), beta = 1/2 + d",
+    "reference": "zeros publies (Odlyzko, 5000 premiers), beta = 1/2, etiquetes reference ; validation et classification a priori seulement"
+  },
+  "criteres": {
+    "P1a": {"enonce": "identite distributionnelle, reference N = 5000 : |<A,phi> - spectral_N| <= 1e-6 pour chaque fonction test", "type": "identite"},
+    "P1b": {"enonce": "convergence en N : erreur(N=1000) <= erreur(N=10)/10 pour chaque fonction test", "type": "mesure"},
+    "P1c": {"enonce": "falsifications (signe +1/2 des atomes, jacobien e^u sur les atomes, densite sans jacobien, facteur 2 cote spectral, normalisation e^{+u/2} cote premier seul) : chacune donne une erreur >= 100 x erreur correcte (N = 5000) sur au moins une fonction test, et >= 1e-3 en absolu", "type": "controle"},
+    "P1d": {"enonce": "modes E334 (106) : |erreur_E334 - erreur_reference(N=106)| <= 1e-5 pour chaque fonction test", "type": "mesure"},
+    "P2a": {"enonce": "integrale de la densite brute sur l'ecart = difference de Ei(rho log x) : ecart absolu <= 1e-9 sur l'echantillon (j, n)", "type": "identite"},
+    "P2b": {"enonce": "Ei complexe scipy contre mpmath : ecart absolu de Re <= 1e-12 sur l'echantillon", "type": "controle numerique"},
+    "P2c": {"enonce": "additivite sur les quatre transitions I1-I5 (D, chaque colonne, S_N, R_N) : ecart <= 1e-12", "type": "identite"},
+    "P2d": {"enonce": "complement par ecart, reference N = 5000 : max_n |R_{n,5000}| <= 0.05 sur I1-I5", "type": "mesure"},
+    "P2e": {"enonce": "max_n |R_{n,5000}| < max_n |R_{n,10}| sur I1-I5", "type": "mesure"},
+    "P2f": {"enonce": "saut porte par le complement : |R_N(p+eps) - R_N(p-eps) - 1| <= 1e-3 pour chaque premier p de [2,13] (p > 2 a gauche), eps = 1e-7 p, chaque N <= 5000", "type": "identite (colonnes continues)"},
+    "P2g": {"enonce": "modes E334 contre reference N = 106 : max_n |S^E334_n - S^ref_{n,106}| <= 1e-4 sur I1-I5", "type": "mesure"},
+    "P3a": {"enonce": "frequences classees identifiables (a priori) : >= 90 % retrouvees a FWHM/10 par la reconstruction locale", "type": "mesure"},
+    "P3b": {"enonce": "groupes classes fusionnes : nombre de pics detectes dans le groupe <= taille - 1 pour >= 80 % des groupes", "type": "mesure"},
+    "P3c": {"enonce": "aucun pic detecte a FWHM/10 d'une frequence classee hors resolution comme pic isole qui lui serait attribue (taux de fausses identifications <= 10 %)", "type": "mesure"},
+    "P3d": {"enonce": "pics parasites (a plus de FWHM/2 de toute hauteur de reference) : <= 10 % des pics detectes", "type": "mesure"},
+    "P4a": {"enonce": "un mode a parametres fixes verifie l'additivite des fenetres : ecart <= 1e-12", "type": "identite"},
+    "P4b": {"enonce": "rang des contraintes de transition au-dela du telescopage = 0", "type": "identite"},
+    "P4c": {"enonce": "ajustement conjoint (parametres communs) : residu relatif <= 2 x residu des ajustements independants, chaque fenetre", "type": "mesure"},
+    "P4d": {"enonce": "prediction de la fenetre k+1 avec les parametres de k sans reajustement : residu relatif <= 2 x residu independant de k+1", "type": "mesure"},
+    "P4e": {"enonce": "dispersion des T des modes identifiables entre fenetres <= FWHM/10", "type": "mesure"},
+    "P6a": {"enonce": "AUDIT_E334_REQUALIFICATION.md present, couvre C5, v1/v2, J1/J2 et les six echecs J1 C1 C2 C3 C4 C6", "type": "livrable"}
+  },
+  "parametres_fixes": {
+    "fonctions_test_P1": "bosses C^infini exp(-1/(1-t^2)) sur [0.5,2.6], [1.5,4.5], [3.0,7.0], et bosse modulee (1 + 0.5 sin 3u) sur [1.0,5.0]",
+    "N_liste": [1, 3, 10, 100, 1000, 5000],
+    "fenetres_I": [[2,3],[3,5],[5,7],[7,11],[11,13]],
+    "P3_fenetres_x": [[2,13],[2,100],[10,1000],[100,10000],[1000,100000],[10000,1000000],[100000,10000000],[2,10000000]],
+    "P3_fenetre": "gaussienne tronquee k = 5 sur [U0,U1] : sigma_u = L/10, FWHM_tau = 2.3548*10/L",
+    "P3_seuil_pic": 0.5,
+    "P3_tau": [1.0, 60.0],
+    "P3_classes": "hors resolution si T < FWHM ; fusionnee si distance au voisin de reference < FWHM ; identifiable sinon",
+    "P4_fenetres_x": [[10,10000],[100,100000],[1000,1000000],[10000,10000000]],
+    "P4_modes": "pics detectes (seuil 0.5) dans la premiere fenetre, tau <= 60"
+  }
+}

@@ -1,0 +1,21 @@
+/-
+Copyright © 2026 Charles S. Tous droits réservés.
+Enveloppe Soleau INPI n° DSO2026044645, déposée le 15/11/2026. Voir COPYRIGHT.md et THIRD_PARTY_NOTICES.md à la racine du dépôt.
+-/
+
+import RhGapCriterion.Round26ARRelationalRigidityRecovery
+import RhGapCriterion.Round26AQTerminalRigidityClosure
+import RhGapCriterion.Round26ASTerminalJunctionExhaustion
+import RhGapCriterion.Round26ASTerminalJunctionBoundary
+import RhGapCriterion.Round26ATCompiledTerminalJunctionAudit
+import RhGapCriterion.Round26AUReflectedDefectEventuality
+import RhGapCriterion.Round26AVReflectedDifferenceClosedForm
+import RhGapCriterion.Round26AWMultiLevelDisturbanceLadder
+import RhGapCriterion.Round26AXPsiConjugationRigidity
+import RhGapCriterion.Round26AXCarrierValueFreedom
+import RhGapCriterion.Round26AYReflectedPairMirrorInvariance
+import RhGapCriterion.Round26AZZeroGapGrammarRigidity
+import RhGapCriterion.Round26BASemanticPassageRaccord
+import RhGapCriterion.Round26BASemanticIntruderChain
+import RhGapCriterion.Round26BASemanticGlobalClosure
+import RhGapCriterion.Round26BBLocalPassageRigidityAudit

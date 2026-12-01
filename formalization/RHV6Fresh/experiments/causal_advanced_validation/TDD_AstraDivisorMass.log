@@ -1,0 +1,8 @@
+'RHV6Fresh.AstraDivisorMass.mangoldt_divisor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.AstraDivisorMass.quotient_mass_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.AstraDivisorMass.quotient_fraction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.AstraDivisorMass.quotient_fraction_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.AstraDivisorMass.quotient_mass_floor_plus_exact_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RHV6Fresh.AstraDivisorMass.quotient_fraction_mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

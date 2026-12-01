@@ -1,0 +1,130 @@
+/-
+Copyright © 2026 Charles S. Tous droits réservés.
+Enveloppe Soleau INPI n° DSO2026044645, déposée le 15/11/2026. Voir COPYRIGHT.md et THIRD_PARTY_NOTICES.md à la racine du dépôt.
+-/
+
+import RHV4Lean.Tower.TowerTravel
+import RHV4Lean.Tower.AuthenticAddress
+import RHV4Lean.Tower.AuthenticContactLocalization
+import RHV4Lean.Prime.GapEvent
+import RHV4Lean.Prime.HeightEventPrimeGap
+import RHV4Lean.Prime.ContactPrimeBlock
+import RHV4Lean.Prime.TwoSidedCorrespondence
+import RHV4Lean.Prime.ContactProgression
+import RHV4Lean.Prime.PassageRankObstruction
+import RHV4Lean.Global.M9Port
+import RHV4Lean.Bridge.MemberHeightEventWeld
+import RHV4Lean.Off.TrueMirrorOccurrence
+import RHV4Lean.Off.OffSameHeightPassage
+
+/-!
+# RHV4 kernel and signature audit — variable EVENT/GAP route
+
+`π/T` is audited only as an internal Tower/contact width identity.  It is not
+audited as the grammatical bond between successive zero events.  The active
+bond is `TPrimeGapEvent.gap = rightPrime-leftPrime`.
+-/
+
+namespace RHV4Lean
+
+#check thm_towerTravel_q_formula
+#check thm_consecutiveTowerIncidence_logDisplacement
+#check thm_sameHeight_generalShift
+
+#check TPrimeGapEvent.gap
+#check thm_gapEvent_gap_positive
+#check thm_gapEvent_gap_eq_primeDifference
+#check thm_gapEvent_next_left_eq_current_right
+
+#check heightEventOf
+#check heightEventPrimeEvent
+#check heightGapPrimeEvent
+#check thm_rhv4_sameHeight_sameHeightEvent
+#check thm_rhv4_betaChange_does_not_increment_primeEvent
+#check thm_rhv4_sameHeight_samePrimeEvent
+#check thm_rhv4_consecutiveHeightEvents_rank_succ
+#check thm_rhv4_heightGap_entryPrime
+#check thm_rhv4_heightGap_exitPrime
+#check thm_rhv4_heightGap_eventBond_positive
+#check thm_rhv4_offMirror_sameHeightEvent
+#check thm_rhv4_offMirror_cannot_consume_primeGap
+
+#check thm_sameHeightPassage_sameHeightPrimeEvent
+#check thm_sameHeightPassage_sameHeightEventOccurrence
+#check thm_memberSensitivePassage_occurrence_succ
+#check thm_memberSensitivePassage_entryOccurrence
+#check thm_sameHeightPassage_false_of_memberHeightEventWeld
+
+#check thm_reflexiveTransition_not_memberPrimeRank_succ
+#check thm_rhv4_MZ_eq_M_and_mem_ownFiber
+#check thm_zeroSource_twoPassages_twoAdjacentPrimeEvents
+#check thm_rhv4_sameMember
+#check thm_rhv4_sameFiber
+#check thm_rhv4_twoPassages_memberSensitiveProgression
+#check thm_rhv4_distinctMembers_distinctMZOccurrences
+#check thm_rhv4_trueMirror_ownMZOccurrence
+#check memberMZOccurrence
+#check memberCanonicalAnchor
+
+#check stateContactMinus
+#check stateContactPlus
+#check thm_stateContacts_logWidth
+#check thm_stateContacts_tangentLaw
+#check PStateContactsBilateralAtRank
+#check PStateContactsStraddleM9Anchor
+#check thm_stateWindow_pivot_eq_M9Occurrence
+
+#check thm_M9_memberOccurrence_eq_canonicalAnchor
+#check thm_M9_memberOccurrence_injective
+#check memberGrammarRank
+#check thm_memberGrammarRank_succ_of_passage
+#check thm_memberGrammar_sameEvent_of_passage
+#check thm_memberGrammar_sameEvent_boundary
+#check thm_memberGrammar_sameEvent_leftBoundary
+
+#check contactBlockLeftRank
+#check contactBlockRightRank
+#check contactPrimeBlockCount
+#check thm_contactPrimeBlock_count_eq_rankDifference
+#check thm_contactPrimeBlock_primeAtRank_iff_between
+#check thm_contactPrimeBlock_readOnly
+
+#check thm_rhv4_off_exists_sameHeight_consecutivePassage
+#check thm_rhv4_off_exists_positive_sameHeight_distinctRadial_passage
+
+#print axioms thm_towerTravel_q_formula
+#print axioms thm_sameHeight_generalShift
+#print axioms thm_gapEvent_gap_positive
+#print axioms thm_gapEvent_gap_eq_primeDifference
+#print axioms thm_rhv4_sameHeight_sameHeightEvent
+#print axioms thm_rhv4_betaChange_does_not_increment_primeEvent
+#print axioms thm_rhv4_sameHeight_samePrimeEvent
+#print axioms thm_rhv4_consecutiveHeightEvents_rank_succ
+#print axioms thm_rhv4_heightGap_entryPrime
+#print axioms thm_rhv4_heightGap_exitPrime
+#print axioms thm_rhv4_heightGap_eventBond_positive
+#print axioms thm_rhv4_offMirror_cannot_consume_primeGap
+#print axioms thm_sameHeightPassage_sameHeightPrimeEvent
+#print axioms thm_sameHeightPassage_sameHeightEventOccurrence
+#print axioms thm_memberSensitivePassage_occurrence_succ
+#print axioms thm_memberSensitivePassage_entryOccurrence
+#print axioms thm_sameHeightPassage_false_of_memberHeightEventWeld
+#print axioms thm_reflexiveTransition_not_memberPrimeRank_succ
+#print axioms thm_rhv4_MZ_eq_M_and_mem_ownFiber
+#print axioms thm_zeroSource_twoPassages_twoAdjacentPrimeEvents
+#print axioms thm_rhv4_sameMember
+#print axioms thm_rhv4_sameFiber
+#print axioms thm_rhv4_twoPassages_memberSensitiveProgression
+#print axioms thm_rhv4_distinctMembers_distinctMZOccurrences
+#print axioms thm_rhv4_trueMirror_ownMZOccurrence
+#print axioms thm_stateWindow_pivot_eq_M9Occurrence
+#print axioms thm_M9_memberOccurrence_injective
+#print axioms thm_memberGrammarRank_succ_of_passage
+#print axioms thm_memberGrammar_sameEvent_of_passage
+#print axioms thm_contactPrimeBlock_count_eq_rankDifference
+#print axioms thm_contactPrimeBlock_primeAtRank_iff_between
+#print axioms thm_contactPrimeBlock_readOnly
+#print axioms thm_rhv4_off_exists_sameHeight_consecutivePassage
+#print axioms thm_rhv4_off_exists_positive_sameHeight_distinctRadial_passage
+
+end RHV4Lean

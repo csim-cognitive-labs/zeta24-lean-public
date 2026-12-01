@@ -1,0 +1,29 @@
+E344 — X_MAX=10000000, DU=0.0002
+fréquences engendrées (E343 lt_1e5, 6 premières) : [14.135, 21.017, 25.008, 30.428, 32.927, 37.58]
+[MESURE] a_B_estimates_E343: {'14.135': -0.0007, '21.017': -0.0057, '25.008': 0.0032, '30.428': 0.0004, '32.927': 0.0049, '37.58': 0.0045}
+[MESURE] fenetre_11: {'r0': 4, 'p_fin': 179, 'L_min': 0.01333, 'L_max': 0.26826, 'changements': 24, 'maintiens': 12}
+[MESURE] fenetre_29: {'r0': 9, 'p_fin': 199, 'L_min': 0.0101, 'L_max': 0.17693, 'changements': 25, 'maintiens': 11}
+[MESURE] fenetre_53: {'r0': 15, 'p_fin': 239, 'L_min': 0.00877, 'L_max': 0.1168, 'changements': 24, 'maintiens': 12}
+[MESURE] fenetre_101: {'r0': 25, 'p_fin': 293, 'L_min': 0.00709, 'L_max': 0.1168, 'changements': 24, 'maintiens': 12}
+[MESURE] fenetre_211: {'r0': 46, 'p_fin': 431, 'L_min': 0.00476, 'L_max': 0.05531, 'changements': 25, 'maintiens': 11}
+[PASS] symbole_minore_par_plancher_classes: σ_G(δ) ≥ Σ w (δ log(1+plancher/p))² sur toutes les fenêtres/poids/δ
+[PASS] symbole_nul_en_ligne: True
+[MESURE] symbole_uniforme_11: {'0.01': 3.5e-05, '0.1': 0.003528, '0.25': 0.022051}
+[MESURE] constantes_fond: {'log2pi': 1.8378770664093453, 'logderiv_m1': 1.9850537244054114}
+[MESURE] signal_zeta_rms_par_decade: {'2': 0.009, '4': 0.0082, '6': 0.0087, '9': 0.0086, '11': 0.0086, '13': 0.0085}
+[MESURE] signal_temoin_delta_0.1_rms_par_decade: {'2': 0.0443, '4': 0.0195, '6': 0.0235, '9': 0.0274, '11': 0.0332, '13': 0.0402}
+[MESURE] signal_temoin_delta_0.25_rms_par_decade: {'2': 0.0485, '4': 0.0382, '6': 0.0691, '9': 0.1197, '11': 0.213, '13': 0.3695}
+[MESURE] a_A_zeta_pentes: {'min': -0.0046, 'max': 0.0057, 'mediane': 0.001}
+[MESURE] a_A_temoin_0.1_pentes: {'min': 0.0215, 'max': 0.0614, 'mediane': 0.0332, 'delta': 0.1}
+[PASS] operateur_sensible_temoin_0.1: pente témoin 0.0332 (δ = 0.1), pente ζ 0.0010
+[MESURE] a_A_temoin_0.25_pentes: {'min': 0.221, 'max': 0.2432, 'mediane': 0.2289, 'delta': 0.25}
+[PASS] operateur_sensible_temoin_0.25: pente témoin 0.2289 (δ = 0.25), pente ζ 0.0010
+[MESURE] a_A_vs_a_B: {'a_A_mediane_zeta': 0.001, 'a_B_max_abs': 0.0057}
+[MESURE] pente_Q_zeta: {'mediane': 0.0005, 'borne_exposant_1': 0.5}
+[PASS] identite_D_G_=_paire+complement: {'N=3|T=14.135': 1.4444212627618476e-14, 'N=3|T=21.017': 4.2449746655377586e-15, 'N=3|T=25.008': 3.22887508445314e-15}
+[MESURE] validation_modes_ON_vs_complement: {'N=3|T=14.135': {'identite_split_max': 1.4444212627618476e-14, 'rms_D_modes_ON': 0.0258342, 'rms_D_complement': 0.0076385, 'rms_D_G': 0.0269345, 'pente_D_modes_ON': 0.002, 'pente_D_complement': -0.01}, 'N=3|T=21.017': {'identite_split_max': 4.2449746655377586e-15, 'rms_D_modes_ON': 0.0213684, 'rms_D_complement': 0.0095206, 'rms_D_G': 0.0234055, 'pente_D_modes_ON': -0.001, 'pente_D_complement': -0.0036}, 'N=3|T=25.008': {'identite_split_max': 3.22887508445314e-15, 'rms_D_modes_ON': 0.0228086, 'rms_D_complement': 0.0078086, 'rms_D_G': 0.0241048, 'pente_D_modes_ON': -0.0007, 'pente_D_complement': -0.0073}, 'N=300|T=14.135': {'identite_split_max': 1.1498825615322053e-14, 'rms_D_modes_ON': 0.0269359, 'rms_D_complement': 0.0001542, 'rms_D_G': 0.0269345, 'pente_D_modes_ON': 0.0019, 'pente_D_complement': -0.3417}, 'N=300|T=21.017': {'identite_split_max': 4.90641236957681e-15, 'rms_D_modes_ON': 0.023411, 'rms_D_complement': 0.0001363, 'rms_D_G': 0.0234055, 'pente_D_modes_ON': -0.0016, 'pente_D_complement': -0.3249}, 'N=300|T=25.008': {'identite_split_max': 3.751732399827914e-15, 'rms_D_modes_ON': 0.0241107, 'rms_D_complement': 0.0001243, 'rms_D_G': 0.0241048, 'pente_D_modes_ON': -0.0011, 'pente_D_complement': -0.3138}, 'N=5000|T=14.135': {'identite_split_max': 1.216847754088467e-14, 'rms_D_modes_ON': 0.0269363, 'rms_D_complement': 0.0001545, 'rms_D_G': 0.0269345, 'pente_D_modes_ON': 0.0019, 'pente_D_complement': -1.0537}, 'N=5000|T=21.017': {'identite_split_max': 4.718842404204203e-15, 'rms_D_modes_ON': 0.023411, 'rms_D_complement': 0.0001359, 'rms_D_G': 0.0234055, 'pente_D_modes_ON': -0.0015, 'pente_D_complement': -1.0313}, 'N=5000|T=25.008': {'identite_split_max': 3.2191596743926726e-15, 'rms_D_modes_ON': 0.0241107, 'rms_D_complement': 0.0001243, 'rms_D_G': 0.0241048, 'pente_D_modes_ON': -0.0011, 'pente_D_complement': -1.0142}}
+[PASS] annulation_mode_ON_propre_frequence: {'max_abs': 1.7763721320222947e-15, 'T1_certifie': 14.13472514173469}
+[MESURE] controle_paire_synthetique_delta_0.01: {'pente': 0.0009, 'delta': 0.01, 'symbole': 3.5e-05}
+[MESURE] controle_paire_synthetique_delta_0.1: {'pente': 0.0698, 'delta': 0.1, 'symbole': 0.003528}
+PASS=6 FAIL=0 MESURES=19
+done

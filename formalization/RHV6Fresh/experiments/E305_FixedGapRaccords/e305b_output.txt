@@ -1,0 +1,14 @@
+zeta_1 dβ=2.22e-16 dT=1.24e-14
+zeta_2 dβ=0.00e+00 dT=0.00e+00
+zeta_3 dβ=0.00e+00 dT=0.00e+00
+zeta_10 dβ=0.00e+00 dT=0.00e+00
+zeta_100 dβ=1.98e-14 dT=8.53e-14
+DH_off_1 dβ=2.24e-14 dT=0.00e+00
+DH_off_2 dβ=2.04e-13 dT=0.00e+00
+DH_off_3 dβ=0.00e+00 dT=0.00e+00
+DH_off_4 dβ=8.88e-16 dT=1.42e-13
+DH_on_1 dβ=2.89e-15 dT=7.11e-14
+DH_on_2 dβ=0.00e+00 dT=0.00e+00
+DH_on_3 dβ=1.11e-16 dT=0.00e+00
+zeta_300_HORS_COUVERTURE dβ=1.76e-01 dT=2.75e+02
+T3b PASS

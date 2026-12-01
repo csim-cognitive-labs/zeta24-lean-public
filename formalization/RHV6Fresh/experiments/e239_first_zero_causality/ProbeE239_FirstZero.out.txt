@@ -1,0 +1,51 @@
+experiments/e239_first_zero_causality/ProbeE239_FirstZero.lean:18:81: error: unsolved goals
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hFirstBounded : ∃ C, ∀ (t : ℝ), ‖complexMode (zeroDepth (canonicalZero 1)) (rZeroHeight ↑(canonicalZero 1)) t‖ ≤ C
+hFirstCurrentFlat :
+  ∀ (t₁ t₂ : ℝ),
+    currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth (canonicalZero 1)) t₁ =
+      currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth (canonicalZero 1)) t₂
+hTransportFromFirst :
+  ∀ {t₁ t₂ : ℝ},
+    t₁ ≠ t₂ →
+      (currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth ⟨p.zLaterMember, hL⟩) t₁ =
+          currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth ⟨p.zLaterMember, hL⟩) t₂ ↔
+        radialFactor ⟨p.zLaterMember, hL⟩ = 1)
+hDepartureTransport :
+  ∀ {t₁ t₂ : ℝ},
+    t₁ ≠ t₂ →
+      (currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t₁ =
+          currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t₂ ↔
+        radialFactor ⟨p.zLaterMember, hL⟩ = 1)
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1
+h₁ : rZeroRadialPosition ↑(canonicalZero 1) = 1 / 2
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hFirstBounded : ∃ C, ∀ (t : ℝ), ‖complexMode (zeroDepth (canonicalZero 1)) (rZeroHeight ↑(canonicalZero 1)) t‖ ≤ C
+hFirstCurrentFlat :
+  ∀ (t₁ t₂ : ℝ),
+    currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth (canonicalZero 1)) t₁ =
+      currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth (canonicalZero 1)) t₂
+hTransportFromFirst :
+  ∀ {t₁ t₂ : ℝ},
+    t₁ ≠ t₂ →
+      (currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth ⟨p.zLaterMember, hL⟩) t₁ =
+          currentRatio (zeroDepth (canonicalZero 1)) (zeroDepth ⟨p.zLaterMember, hL⟩) t₂ ↔
+        radialFactor ⟨p.zLaterMember, hL⟩ = 1)
+hDepartureTransport :
+  ∀ {t₁ t₂ : ℝ},
+    t₁ ≠ t₂ →
+      (currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t₁ =
+          currentRatio (zeroDepth ⟨p.zEarlierMember, hE⟩) (zeroDepth ⟨p.zLaterMember, hL⟩) t₂ ↔
+        radialFactor ⟨p.zLaterMember, hL⟩ = 1)
+⊢ radialFactor ⟨p.zLaterMember, hL⟩ = 1

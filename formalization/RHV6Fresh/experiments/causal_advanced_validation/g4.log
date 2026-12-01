@@ -1,0 +1,4 @@
+'RHV6Fresh.AstraGrammarG4.weighted_orientation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHV6Fresh.AstraGrammarG4.weighted_orientation_variation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

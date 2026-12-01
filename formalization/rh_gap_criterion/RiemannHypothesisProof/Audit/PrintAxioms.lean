@@ -1,0 +1,54 @@
+/-
+Copyright © 2026 Charles S. Tous droits réservés.
+Enveloppe Soleau INPI n° DSO2026044645, déposée le 15/11/2026. Voir COPYRIGHT.md et THIRD_PARTY_NOTICES.md à la racine du dépôt.
+-/
+
+/-
+# AUDIT — axiomes des théorèmes canoniques réellement démontrés
+-/
+import RiemannHypothesisProof
+import RiemannHypothesisProof.NonCompensation
+import RiemannHypothesisProof.PrimeBlockFirstReturn
+
+open RiemannHypothesisProof
+
+#print axioms PrimeGrammarGapIsStrictlyPositive
+#print axioms PrimeGrammarExcludesNullGap
+#print axioms PrimeHistoryFromZerosEqualsPrimeHistory
+#print axioms ZerosReconstructPrimeCount
+#print axioms ZerosReconstructPrimePositions
+#print axioms ZerosReconstructGapForPrime
+#print axioms PrimeHistoryFromZerosInheritsStrictPositivity
+#print axioms NonCentralFunctionalMirrorCreatesActualZeroGrammarNullPassage
+#print axioms False_of_SamePassageNullityFidelity
+#print axioms SamePassageGrammaticalRelationIsPreserved_iff_RiemannHypothesis
+#print axioms PrimeAtIndexStrictlyIncreasing
+#print axioms ContactsRecoverGamma
+#print axioms ContactsRecoverBeta
+#print axioms ContactsRecoverZeroIdentity
+#print axioms ZeroNonTrivial_eq_canonical
+#print axioms ZeroTrivial_eq_canonical
+#print axioms MultiplicityForZero_eq_canonical
+#print axioms PrimeAtIndex_eq_canonical
+#print axioms SameRealContactPairGivesSameZero
+#print axioms NonCentralFunctionalMirrorCannotShareSameContacts
+#print axioms FunctionalMirrorForZeroIsZeroNonTrivial
+#print axioms FunctionalMirrorPreservesMultiplicity
+#print axioms NonCentralFunctionalQuartetHasFourDistinctZeros
+#print axioms NonCentralFunctionalMirrorCreatesZeroHeightGap
+#print axioms FunctionalMirrorHasOppositeRadialDeformation
+#print axioms RadialDeformationPersistsInHarmonicTower
+#print axioms CentralPrimeForZeroIsPrime
+#print axioms CenterForZeroIsOccupiedByCentralPrimeForZero
+#print axioms CanonicalPrimeEvent.centerPrime_ofTwoTransitionStart
+#print axioms ZeroTrivialMultiplicityIsOne
+#print axioms ZeroTrivialHasNoContactGeometry
+#print axioms FunctionalQuartetDoesNotModifyZeroTrivialFamily
+#print axioms TwoTransitionPrimeBlockHasUniqueCentralPrime
+#print axioms CentralPrimeForZeroBelongsToSamePrimeBlock
+#print axioms VonMangoldtRelationRigidifiesPrimeHistory
+#print axioms CollectiveCompensationDoesNotEraseIndividualZero
+#print axioms RiemannHypothesis_of_SamePassageGrammaticalRelationIsPreserved
+#print axioms noRealZetaZeroInOpenUnitSegment
+#print axioms riemannHypothesis_of_ZeroNonTrivialIsCentral
+#print axioms ZeroNonTrivialIsCentral_iff_riemannHypothesis

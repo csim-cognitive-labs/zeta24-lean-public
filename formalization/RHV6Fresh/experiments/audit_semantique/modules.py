@@ -1,5 +1,5 @@
 import os,sys,glob
-F='/opt/NeuroSymbolicModel/formalization'
+F='/opt/workspace/formalization'
 D=F+'/RHV6Fresh/experiments/audit_semantique/data'
 PROJ={
  'RHV6Fresh':dict(libs={'RHV6Fresh':True,'RHV6Demonstration':True},base='RHV3Lean'),

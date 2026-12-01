@@ -1,5 +1,5 @@
 import re,json,sys
-F='/opt/NeuroSymbolicModel/formalization'; D=F+'/RHV6Fresh/experiments/audit_semantique/data'
+F='/opt/workspace/formalization'; D=F+'/RHV6Fresh/experiments/audit_semantique/data'
 for p in ['RHV6Fresh','rhv3_lean','rhv2_fresh','rhv4_lean','RHV5Fresh','rh_gap_criterion']:
     comp=[l.strip().split('\t') for l in open(f'{D}/{p}_modules.tsv')][1:]
     comp=[c for c in comp if c[2].startswith('compilé')]

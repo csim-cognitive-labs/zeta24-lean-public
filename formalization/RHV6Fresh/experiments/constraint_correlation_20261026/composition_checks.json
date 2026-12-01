@@ -1,0 +1,442 @@
+[
+  {
+    "theorem": "dwell_character_variation",
+    "required_proof_dependencies": [
+      "weighted_dwell_balance",
+      "weighted_character_channel",
+      "weighted_orientation_abs_le"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G11"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G55"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.W1"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.W5"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_character_channel"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G15"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G51"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_dwell_balance"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_orientation_abs_le"
+      }
+    ]
+  },
+  {
+    "theorem": "prime_orientation_mass_bound",
+    "required_proof_dependencies": [
+      "weighted_orientation_eq_abel",
+      "AstraGrammarG4.weighted_orientation_log_mul_sub_bound"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G15"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeStates"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeMass"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G51"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.fnPrimeAtRank"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_orientation_eq_abel"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarWeightedG4",
+        "name": "RHV6Fresh.AstraGrammarG4.weighted_orientation_log_mul_sub_bound"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.thm_primeAtRank_isPrime"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.thm_primeAtRank_strictMono"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.prime_orientation_mass_bound._proof_1_1"
+      }
+    ]
+  },
+  {
+    "theorem": "prime_dwell_character_mass_bound",
+    "required_proof_dependencies": [
+      "ConstraintCorrelation.prime_orientation_mass_bound",
+      "weighted_dwell_balance",
+      "weighted_character_channel"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G11"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeStates"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeMass"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G55"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.fnPrimeAtRank"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.W1"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.W5"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_character_channel"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G15"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.G51"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarDwellDecomposition",
+        "name": "RHV6Fresh.weighted_dwell_balance"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.prime_orientation_mass_bound"
+      }
+    ]
+  },
+  {
+    "theorem": "passage_magnitude_radial_ledger",
+    "required_proof_dependencies": [
+      "expectedMinimumPrime_eq_laterOccurrence",
+      "passage_ledger_radial",
+      "primeGapLogRatio_eq_log_one_add"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV3Lean.Objects.Passage",
+        "name": "RHV3Lean.TZeroPassage"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.rZeroHeight"
+      },
+      {
+        "module": "RHV3Lean.Objects.Passage",
+        "name": "RHV3Lean.TZeroPassage.zEarlierMember"
+      },
+      {
+        "module": "RHV3Lean.Objects.Passage",
+        "name": "RHV3Lean.TZeroPassage.zLaterMember"
+      },
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.TrueZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.TNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.PIsNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.MemberZeroSourceOccurrence",
+        "name": "RHV3Lean.nZeroSourceIndex"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.occurrencePosition"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.heightShift"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.FirstGainPremise",
+        "name": "RHV6Fresh.gapMagnitude"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.FirstGainPremise",
+        "name": "RHV6Fresh.eventClass"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.fnPrimeAtRank"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.DiagonalPassage",
+        "name": "RHV6Fresh.radialFactor"
+      },
+      {
+        "module": "RHV3Lean.Objects.TowerPrimeGapSpan",
+        "name": "RHV3Lean.rPrimeGapLogRatio"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.passage_ledger_radial"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.ExpectedMinimum",
+        "name": "RHV6Fresh.expectedMinimumPrime"
+      },
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.occurrence"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.ExpectedMinimum",
+        "name": "RHV6Fresh.expectedMinimumPrime_eq_laterOccurrence"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.FirstGainPremise",
+        "name": "RHV6Fresh.primeGapLogRatio_eq_log_one_add"
+      }
+    ]
+  },
+  {
+    "theorem": "occurrence_expected_cells_separated",
+    "required_proof_dependencies": [
+      "coordinate_lt_of_gap_ge_pi"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.TrueZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.rZeroHeight"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.TNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.PIsNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.ExpectedMinimum",
+        "name": "RHV6Fresh.expectedMinimumPrime"
+      },
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.occurrence"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ReadingArithmetic",
+        "name": "RHV6Fresh.coordinate_lt_of_gap_ge_pi"
+      },
+      {
+        "module": "RHV6Fresh.Direct.Raccords",
+        "name": "RHV6Fresh.occurrence_prime"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.ExpectedMinimum",
+        "name": "RHV6Fresh.expectedMinimumPrime_prime"
+      }
+    ]
+  },
+  {
+    "theorem": "cell_separation_with_exact_synchronization",
+    "required_proof_dependencies": [
+      "ConstraintCorrelation.occurrence_expected_cells_separated",
+      "localSynchronization"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.TrueZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.rZeroHeight"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.TNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.PIsNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.ExpectedMinimum",
+        "name": "RHV6Fresh.expectedMinimumPrime"
+      },
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.occurrence"
+      },
+      {
+        "module": "RHV6Fresh.Direct.PivotCell",
+        "name": "RHV6Fresh.pivotCoordinate"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.localArithmeticTarget"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.PrimeGapInterval.mk"
+      },
+      {
+        "module": "RHV3Lean.Objects.MemberZeroSourceOccurrence",
+        "name": "RHV3Lean.nZeroSourceIndex"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.HeightPacket",
+        "name": "RHV6Fresh.ExplicitIndex"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.smoothedLocalContribution"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.occurrence_expected_cells_separated"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.localSynchronization"
+      }
+    ]
+  },
+  {
+    "theorem": "chain_states_match",
+    "required_proof_dependencies": [
+      "ZeroChain.occurrence_eq"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.ZeroChain"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeStates"
+      },
+      {
+        "module": "RHV3Lean.Objects.MemberZeroSourceOccurrence",
+        "name": "RHV3Lean.nZeroSourceIndex"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.TNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV3Lean.Objects.TrueZero",
+        "name": "RHV3Lean.PIsNonTrivialZetaZero"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.ZeroChain.member"
+      },
+      {
+        "module": "RHV6Fresh.Grammar.Mod6Rigidity",
+        "name": "RHV6Fresh.state6"
+      },
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.occurrence"
+      },
+      {
+        "module": "RHV3Lean.Objects.PrimeGapGrammar",
+        "name": "RHV3Lean.fnPrimeAtRank"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.GrammarKinematics",
+        "name": "RHV6Fresh.ZeroChain.occurrence_eq"
+      }
+    ]
+  },
+  {
+    "theorem": "spectral_dwell_character_variation",
+    "required_proof_dependencies": [
+      "ConstraintCorrelation.dwell_character_variation"
+    ],
+    "verified": true,
+    "actual_body_dependencies": [
+      {
+        "module": "RHV6Fresh.CleanTerminal",
+        "name": "RHV6Fresh.TrueZero"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.dwell_character_variation"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+        "name": "RHV6Fresh.ConstraintCorrelation.primeStates"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.smoothedLocalContribution"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.HeightPacket",
+        "name": "RHV6Fresh.memberIndex"
+      },
+      {
+        "module": "RHV6Fresh.Terminal.LocalPrimeGapSynchronization",
+        "name": "RHV6Fresh.PrimeGapInterval.mk"
+      }
+    ]
+  }
+]

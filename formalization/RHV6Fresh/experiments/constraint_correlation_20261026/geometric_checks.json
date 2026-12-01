@@ -1,0 +1,33 @@
+[
+  {
+    "theorem": "pivot_upper_contact_lt_exp_width",
+    "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+    "required_proof_dependencies": [
+      "pivotPair_lastRayContact",
+      "Int.ceil_lt_add_one",
+      "Real.exp_lt_exp",
+      "Real.exp_log"
+    ],
+    "verified": true,
+    "semantic_role": "strict upper contact bound for the authentic pivot, including the integral-position boundary"
+  },
+  {
+    "theorem": "pivot_upper_below_expected_of_exp_margin",
+    "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+    "required_proof_dependencies": [
+      "pivot_upper_contact_lt_exp_width"
+    ],
+    "verified": true,
+    "semantic_role": "same-anchor implication S*exp(pi/T)<=P -> C+<P"
+  },
+  {
+    "theorem": "pivot_phase_residual_threshold",
+    "module": "RHV6Fresh.Terminal.ConstraintCorrelation",
+    "required_proof_dependencies": [
+      "pivot_upper_contact_lt_exp_width",
+      "Real.strictMonoOn_log"
+    ],
+    "verified": true,
+    "semantic_role": "coarse logarithmic cell-width bound only; no residual phase in this statement"
+  }
+]

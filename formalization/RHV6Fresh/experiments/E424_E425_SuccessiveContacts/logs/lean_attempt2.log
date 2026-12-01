@@ -1,0 +1,69 @@
+✖ [9041/9041] Building RHV6Fresh.Terminal.SuccessiveContactConstraints (8.9s)
+trace: .> LEAN_PATH=/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/Cli/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/batteries/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/Qq/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/aesop/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/importGraph/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/packages/plausible/.lake/build/lib/lean:/opt/zeta24-lean/formalization/rhv2_fresh/.lake/packages/mathlib/.lake/build/lib/lean:/opt/zeta24-lean/formalization/rhv3_lean/.lake/build/lib/lean:/opt/zeta24-lean/formalization/RHV6Fresh/.lake/build/lib/lean /home/user/.elan/toolchains/leanprover--lean4---v4.33.0-rc2/bin/lean /opt/zeta24-lean/formalization/RHV6Fresh/RHV6Fresh/Terminal/SuccessiveContactConstraints.lean -o /opt/zeta24-lean/formalization/RHV6Fresh/.lake/build/lib/lean/RHV6Fresh/Terminal/SuccessiveContactConstraints.olean -i /opt/zeta24-lean/formalization/RHV6Fresh/.lake/build/lib/lean/RHV6Fresh/Terminal/SuccessiveContactConstraints.ilean -c /opt/zeta24-lean/formalization/RHV6Fresh/.lake/build/ir/RHV6Fresh/Terminal/SuccessiveContactConstraints.c --setup /opt/zeta24-lean/formalization/RHV6Fresh/.lake/build/ir/RHV6Fresh/Terminal/SuccessiveContactConstraints.setup.json --json
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:142:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:209:50: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?b * ?c
+in the target expression
+  ↑(x ^ β') * Complex.exp (Complex.I * (↑T * ↑(Real.log x))) =
+    ↑(x ^ β') / ↑‖{ re := β', im := T }‖ *
+      (Complex.exp (Complex.I * (↑T * ↑(Real.log x) - ↑(towerPhase β' T))) *
+        (Complex.exp (↑(towerPhase β' T) * Complex.I) * ↑‖{ re := β', im := T }‖))
+
+β' T : ℝ
+hβ' : 0 < β'
+x : ℝ
+hx : 0 < x
+hρ : { re := β', im := T } ≠ 0
+hn : ↑‖{ re := β', im := T }‖ ≠ 0
+hpolar : { re := β', im := T } = ↑‖{ re := β', im := T }‖ * Complex.exp (↑(towerPhase β' T) * Complex.I)
+hre : { re := β', im := T }.re = β'
+him : { re := β', im := T }.im = T
+key :
+  Complex.exp (Complex.I * ↑(T * Real.log x - towerPhase β' T)) * Complex.exp (↑(towerPhase β' T) * Complex.I) =
+    Complex.exp (Complex.I * (↑T * ↑(Real.log x)))
+⊢ ↑(x ^ β') * Complex.exp (Complex.I * (↑T * ↑(Real.log x))) =
+    ↑(x ^ β') / ↑‖{ re := β', im := T }‖ *
+      (Complex.exp (Complex.I * (↑T * ↑(Real.log x) - ↑(towerPhase β' T))) *
+        (Complex.exp (↑(towerPhase β' T) * Complex.I) * ↑‖{ re := β', im := T }‖))
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:214:37: Variable name `hβ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:237:57: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `?m.67` is a value of type
+  ?m.66
+error: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:270:8: `RHV6Fresh.zeroPoint_ne_zero` has already been declared
+warning: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:319:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:334:0: 'RHV6Fresh.towerValue_step_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:335:0: 'RHV6Fresh.crossRatios_eq_iff_same_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:336:0: 'RHV6Fresh.pair_axis_at_contact_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:337:0: 'RHV6Fresh.OffCarrier.arrival_crossRatio_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:338:0: 'RHV6Fresh.OffCarrier.radialShift_read_at_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RHV6Fresh/Terminal/SuccessiveContactConstraints.lean:339:0: 'RHV6Fresh.OffCarrier.pair_not_on_axis_at_zero_contact' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- RHV6Fresh.Terminal.SuccessiveContactConstraints
+error: build failed

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "H1",
+  "status": "PASS",
+  "detail": "parite en d de la contribution du quadruplet (identite : meme ensemble) : 0.0e+00"
+ },
+ {
+  "id": "H2",
+  "status": "PASS",
+  "detail": "ecart a d = 0 d'ordre d^2 : rapport median defaut(2d)/defaut(d) = 4.0071"
+ },
+ {
+  "id": "H3",
+  "status": "PASS",
+  "detail": "insertion : defaut non nul sur chacun des 1228 ecarts (min |q_n| = 7.73e-05) ; identite insertTwo_not_reconstruct, pas une contradiction avec une arrivee OFF authentique"
+ },
+ {
+  "id": "R1",
+  "status": "PASS",
+  "detail": "d = 0.1 : RMS(q)/RMS(R_5000) sur I1..I5 = T=29.0: 233.6, T=39.0: 286.9 ; sommes par fenetre jamais nulles (min 6.88e-03)"
+ },
+ {
+  "id": "R2",
+  "status": "FAIL",
+  "detail": "(b) K=20, 10 fenetres : residu dans 1.61e-01, hors 1.32e-01 (defaut non compense hors 8.05e-02)"
+ },
+ {
+  "id": "R3",
+  "status": "PASS",
+  "detail": "(c) K=100, 8 fenetres : 96 equations, 200 inconnues, rang 96, residu dans 8.6e-16"
+ },
+ {
+  "id": "R4",
+  "status": "PASS",
+  "detail": "(c) hors des fenetres d'ajustement : residu 2.63e-01 contre defaut non compense 8.33e-02"
+ },
+ {
+  "id": "R5",
+  "status": "PASS",
+  "detail": "C(x) = J0 - F sur [2, 1e4] : sup |S_5000 - C| = 0.110, avec quadruplet (T=29, d=0.1) non compense 1.648"
+ },
+ {
+  "id": "R6",
+  "status": "PASS",
+  "detail": "inversion restitue (1/2 +- 0.1, 29) a 4.4e-13 ; contacts distincts de ceux de la ligne a la meme hauteur (ecart min 1.25e-04)"
+ },
+ {
+  "id": "R7",
+  "status": "PASS",
+  "detail": "residu des premiers (X=1e8) pres de T_off contre hauteur d'un membre hypothetique (d = 0.01) : T=29.0: 9.9e-08 / 0.91, T=39.0: 1.1e-07 / 0.91 (mesure ; certificat d'absence sous 28 = comptage Lean)"
+ }
+]

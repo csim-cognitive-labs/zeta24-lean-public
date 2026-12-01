@@ -1,0 +1,1537 @@
+[
+ {
+  "id": "R1",
+  "sem": "Zéros non triviaux dans la bande ouverte ; existence par la théorie analytique.",
+  "math": "`0 < Re ρ < 1` ; ensemble infini. Non isolée dans MATH.",
+  "lean": [
+   "riemannHypothesis_iff_strip",
+   "explicitIndex_infinite",
+   "trueZero_infinite",
+   "nontrivial_of_zero_im_pos"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R2",
+  "sem": "Un zéro hors ligne en donne quatre, de même multiplicité.",
+  "math": "`m(ρ) = m(ρ̄) = m(1−ρ̄) = m(1−ρ)`. Non isolée dans MATH.",
+  "lean": [
+   "zetaZeroMultiplicity_conj",
+   "zetaZeroMultiplicity_zetaReflect",
+   "zetaZeroMultiplicity_mirrorPoint",
+   "mirrorPoint_nontrivial"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R3",
+  "sem": "Le miroir d'un hors-ligne est distinct, même hauteur, partie réelle complémentaire.",
+  "math": "`ρ* = 1−ρ̄`, `ρ* = ρ ⟺ β = 1/2`, `Im ρ* = Im ρ`. Non isolée dans MATH.",
+  "lean": [
+   "mirror_fixed_iff_onLine",
+   "mirror_pair_center",
+   "mirror_precedes"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION pour `ρ* = ρ`)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R4",
+  "sem": "La ligne est le lieu fixe de la réflexion ; fonction complétée réelle sur la ligne.",
+  "math": "`Λ(1/2+it) ∈ ℝ`. Non isolée dans MATH.",
+  "lean": [
+   "completedZeta_real_onLine",
+   "onLine_zero_iff_lineValue"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R5",
+  "sem": "Un changement de signe de la fonction réelle garantit un membre en ligne.",
+  "math": "`L(a)·L(b) < 0 ⟹ ∃ t ∈ ]a,b[, ζ(1/2+it) = 0`. Non isolée dans MATH.",
+  "lean": [
+   "onLine_member_of_sign_change"
+  ],
+  "statut": "COMPILÉ (détecteur par existence)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R6",
+  "sem": "Entre les deux hauteurs d'un passage, la fonction réelle ne s'annule pas et garde son signe.",
+  "math": "`∀ t ∈ ]T_e,T_l[, L(t) ≠ 0`, signe constant. MATH bloc « Bit de changement » [C].",
+  "lean": [
+   "lineValue_ne_zero_between",
+   "lineValue_sign_constant_between"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R7",
+  "sem": "Sur tout passage : place + 1, hauteur ne recule pas, occurrence avance strictement.",
+  "math": "`EV_l = EV_e + 1`, `T_e ≤ T_l`, `Occ(e) < Occ(l)`. Non isolée dans MATH.",
+  "lean": [
+   "passage_height_le",
+   "eventIndex_succ_of_passage",
+   "passage_direction_rigid"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R8",
+  "sem": "Le membre suivant est unique et, depuis la ligne, fonction de la hauteur de départ seule.",
+  "math": "`∃! l`, `l = G(T_e)` si `β_e = 1/2`. MATH bloc « Inventaire au point engagé » [C].",
+  "lean": [
+   "passage_successor_unique",
+   "engaged_successor_determined_by_height"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R9",
+  "sem": "Une Tour par zéro, trace de son terme ; jamais deux zéros.",
+  "math": "`Z_ρ(x) = x^ρ/ρ` ; `(β,T,m)` retrouvés. Non isolée dans MATH.",
+  "lean": [
+   "zeroTerm",
+   "spectral_organism_member",
+   "recovers_member"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R10",
+  "sem": "Un contact à chaque demi-tour, sans fin, côté alterné.",
+  "math": "`Im Z_ρ(C_k) = 0`, `C_k = e^{(φ+kπ)/T}`, `k ∈ ℤ`. Non isolée dans MATH.",
+  "lean": [
+   "zeroTerm_real_iff_ray",
+   "zeroTerm_im_eq_sin_towerPosition",
+   "contact_below_of_height"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R11",
+  "sem": "Le rapport de deux contacts consécutifs ne dépend que de la hauteur.",
+  "math": "`log(C_{k+1}/C_k) = π/T`. Non isolée dans MATH.",
+  "lean": [
+   "contact_log_step",
+   "towerPitch",
+   "authentic_contacts"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R12",
+  "sem": "Tout nombre positif a une cellule unique dans la Tour de tout zéro.",
+  "math": "grille infinie `k ↦ [C_k, C_{k+1}[`. MATH bloc « Grille infinie » [C].",
+  "lean": [
+   "every_prime_in_every_tower",
+   "tower_grid_normal_form"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R13",
+  "sem": "L'origine canonique est obtenue sans premier, sans rang, sans comptage.",
+  "math": "position `πΠ = T log x − φ`. Non isolée dans MATH ; à préciser (nom porteur).",
+  "lean": [
+   "pi_mul_towerPosition",
+   "towerPosition_eq_line_add_residue"
+  ],
+  "statut": "COMPILÉ (à préciser : énoncé de portée)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R14",
+  "sem": "Dans une même Tour, l'écart de position entre deux nombres ne dépend que de la hauteur.",
+  "math": "`Π(q') − Π(q) = T log(q'/q)/π`. MATH bloc « Double rigidité » [C].",
+  "lean": [
+   "gap_reading_height_only",
+   "tower_relative_position"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R15",
+  "sem": "Toute Tour est la Tour de ligne translatée ; facteur radial = 1 exactement sur la ligne.",
+  "math": "`C_k(ρ) = λ·C_k^{ligne}(T)`, `λ = 1 ⟺ β = 1/2`. MATH bloc « Grille infinie » [C].",
+  "lean": [
+   "contact_eq_line_mul_radial",
+   "radialFactor_eq_one_iff",
+   "tower_offset_rigid"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R16",
+  "sem": "Le résidu de changement tient dans une fenêtre ~ 1/T ; nul exactement sur la ligne.",
+  "math": "`D = arctan 2T − arctan(T/β)`, `−1/(2T) < D < 1/T`, `D = 0 ⟺ β = 1/2`. MATH bloc « Résidu de changement » [C].",
+  "lean": [
+   "changeResidueAt_window",
+   "changeResidue_eq_radial",
+   "change_detector"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R17",
+  "sem": "La partie réelle a deux signatures et deux seulement : translation de grille, puissance d'amplitude.",
+  "math": "`λ` et `x^{β−1/2}`. MATH bloc « Grille infinie » [C].",
+  "lean": [
+   "energyRatio_flat_iff",
+   "grid_translation_readings",
+   "engaged_transport_flat_iff_arrival_onLine"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R18",
+  "sem": "Deux contacts consécutifs redonnent le zéro ; deux zéros distincts n'en partagent jamais deux.",
+  "math": "`T = π/log(C_{k+1}/C_k)`, `β = T cot(T log C_k)`. Non isolée dans MATH.",
+  "lean": [
+   "inversion_from_consecutive_contacts",
+   "inversion_radial",
+   "mirror_contacts_never_coincide"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R19",
+  "sem": "À numéro fixé, le contact descend quand la hauteur monte ; anneaux emboîtés.",
+  "math": "`T < T' ⟹ C_k(T') < C_k(T)` (`k ≥ 1`). Non isolée dans MATH.",
+  "lean": [
+   "windingContact_strictAnti_height",
+   "windingSegment_nested"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R20",
+  "sem": "Un anneau de numéro fixé est vide de tout premier au-delà d'une hauteur finie.",
+  "math": "`T > ((k+1)π+π/2)/log 2 ⟹` cellule `k` sans réel `≥ 2`. Non isolée dans MATH.",
+  "lean": [
+   "cell_empty_above_height"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R21",
+  "sem": "Au contact, la projection réelle du terme a la taille de son rayon.",
+  "math": "`(Re Z)² = ‖Z‖²` au contact ; `Re Z(C_k) = (−1)^k C_k^β/‖ρ‖`. Non isolée dans MATH.",
+  "lean": [
+   "contact_energy_exposed",
+   "zeroTerm_re_at_contact"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R22",
+  "sem": "Une cellule est un demi-tour du terme propre ; incrément ≥ 2 C_k^β/‖ρ‖.",
+  "math": "`ownCellIncrement = −(−1)^k(C_{k+1}^β + C_k^β)/‖ρ‖`. Non isolée dans MATH.",
+  "lean": [
+   "ownCellIncrement_eq",
+   "ownCellIncrement_abs_ge"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R23",
+  "sem": "Énergie propre par unité de largeur égale d'une cellule à la suivante exactement sur la ligne.",
+  "math": "facteur `e^{(2β−1)π/T}` par cellule, `= 1 ⟺ β = 1/2`. Non isolée dans MATH.",
+  "lean": [
+   "ownCellEnergyDensity_succ",
+   "ownCellEnergyDensity_flat_iff"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R24",
+  "sem": "Position et amplitude : deux coordonnées séparées (hauteur seule / partie réelle seule).",
+  "math": "`Π` ne lit que `T`, `log‖Z‖ − β log x` ne lit que `β`. Non isolée dans MATH.",
+  "lean": [
+   "member_coordinates_separate",
+   "amplitude_ratio_eq_rpow"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R25",
+  "sem": "L'amplitude ramenée à √x est constante exactement sur la ligne.",
+  "math": "`x^{β−1/2}/‖ρ‖` constante `⟺ β = 1/2`. Non isolée dans MATH.",
+  "lean": [
+   "rescaled_amplitude_flat_iff"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R26",
+  "sem": "L'occurrence est une étiquette de rang, injective.",
+  "math": "`Occ(z) = p_{rang(z)}`. MATH bloc « Premiers pointés » [C].",
+  "lean": [
+   "occurrence_is_rank_label"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R27",
+  "sem": "Le minimum attendu est le premier qui suit l'occurrence ; deux membres distincts, deux minimums distincts.",
+  "math": "`p_min(z) = p_{rang+1}`. MATH bloc « Premiers pointés » [C].",
+  "lean": [
+   "expectedMinimumPrime_eq_laterOccurrence"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R28",
+  "sem": "La cellule de l'état propre est unique et contient le pivot.",
+  "math": "cellule unique de `Direct/PivotCell.lean`. Non isolée dans MATH ; à préciser (nom porteur).",
+  "lean": [],
+  "statut": "COMPILÉ (à préciser)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R29",
+  "sem": "L'occurrence du membre suivant est le minimum attendu du précédent.",
+  "math": "`Occ(l) = p_min(e)`. MATH bloc « Flèche canonique » [C].",
+  "lean": [
+   "expectedMinimumPrime_eq_laterOccurrence",
+   "towerRaccordOf"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R30",
+  "sem": "Le comptage lu à tout contact est la fonction de Tchebychev en ce contact.",
+  "math": "`⌊C⌋ ↦ ψ`. Non isolée dans MATH.",
+  "lean": [
+   "countedPrime_eq_vonMangoldt"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R31",
+  "sem": "La grammaire reconstruite depuis les zéros est la grammaire première.",
+  "math": "événement reconstruit = événement premier. Non isolée dans MATH.",
+  "lean": [
+   "reconstructedEvent_eq_primalEvent",
+   "passage_history_step"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R32",
+  "sem": "Le premier partagé d'un passage est unique et déterminé par le rang.",
+  "math": "`M = p_min(e) = Occ(l)`. MATH bloc « Flèche canonique » [C].",
+  "lean": [
+   "towerRaccordOf",
+   "towerRaccord_eq"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R33",
+  "sem": "Tout premier > 3 est dans l'un de deux états mod 6.",
+  "math": "`p ≡ 1 ∨ 5 (mod 6)`. MATH bloc « Premiers pointés » [C].",
+  "lean": [
+   "eventClass"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R34",
+  "sem": "L'écart entre deux tels premiers n'a que trois classes.",
+  "math": "`g ≡ 0, 2, 4 (mod 6)`. MATH bloc « Premiers pointés » [C].",
+  "lean": [
+   "eventClass",
+   "primeGap_eq_magnitude_class"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R35",
+  "sem": "Les changements d'état effectifs alternent : 2, 4, 2, 4.",
+  "math": "alternance des classes `2, 4`. Non isolée dans MATH.",
+  "lean": [
+   "eventClass_alternates"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R36",
+  "sem": "Deux transitions consécutives avancent d'au moins six.",
+  "math": "`p_{n+2} ≥ p_n + 6`. MATH bloc « Composition » [C].",
+  "lean": [
+   "primeAtRank_two_step_ge_six",
+   "alternating_two_step_gap"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R37",
+  "sem": "L'écart s'écrit d'une seule façon `6a + r` (écriture compilée ; vérification à 2·10⁶ numérique).",
+  "math": "`g = 6·a + r`, `r ∈ {0,2,4}`. Non isolée dans MATH.",
+  "lean": [
+   "primeGap_eq_magnitude_class",
+   "gapMagnitude"
+  ],
+  "statut": "COMPILÉ (écriture) + OBSERVATION (table)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R38",
+  "sem": "Magnitude et classe sont des fonctions du rang seul, aveugles à la partie réelle.",
+  "math": "`a, r = f(n)`. MATH bloc « Premiers pointés » [C].",
+  "lean": [
+   "pointed_primes_rank_only",
+   "pointed_gapClass6_rank_only",
+   "grammar_step_regime_blind"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R39",
+  "sem": "L'écart logarithmique entre deux premiers est la différence de leurs poids exacts.",
+  "math": "`log q − log p = Λ(q) − Λ(p)`. Non isolée dans MATH.",
+  "lean": [
+   "prime_gap_eq_weight_difference"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R40",
+  "sem": "Une Tour lit le même écart trois fois : demi-tours, amplitude, énergie.",
+  "math": "`T·g/π`, `β·g`, `2β·g`. Non isolée dans MATH.",
+  "lean": [
+   "exact_gap_three_readings"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R41",
+  "sem": "Toute lecture cumulée le long d'une chaîne d'écarts se télescope.",
+  "math": "`Σ = f(q_m) − f(q_0)`. Non isolée dans MATH.",
+  "lean": [
+   "chain_reading_telescopes",
+   "chain_reading_endpoint_only",
+   "chain_reading_gap_order_blind"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R42",
+  "sem": "Deux régimes de passage, vertical et horizontal, exclusifs et exhaustifs.",
+  "math": "`T_e < T_l ∨ T_e = T_l`. Non isolée dans MATH.",
+  "lean": [
+   "passage_regime_dichotomy"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R43",
+  "sem": "Vertical ⟺ pas contracté ; horizontal ⟺ pas conservé ⟺ translation rigide.",
+  "math": "`π/T_l < π/T_e` ; `λ`-translation. Non isolée dans MATH.",
+  "lean": [
+   "vertical_iff_pitch_contracts",
+   "horizontal_iff_tower_translation"
+  ],
+  "statut": "COMPILÉ (caractérisation du régime)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R44",
+  "sem": "Deux passages verticaux de suite forcent la ligne au membre commun.",
+  "math": "`VV ⟹ β = 1/2`. MATH bloc « démonstration de l'auteur » [C].",
+  "lean": [
+   "junction_vertical_vertical"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R45",
+  "sem": "Aucun changement de régime sur la ligne.",
+  "math": "`β_e = β_l = 1/2 ⟹` même régime. Non isolée dans MATH.",
+  "lean": [
+   "onLine_keeps_regime"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R46",
+  "sem": "Un hors-ligne exige une entrée en régime horizontal, précédée d'un passage diagonal.",
+  "math": "`∃ off ⟹ ∃ VH`, `VH` précédé de `V` à arrivée hors ligne. Non isolée dans MATH.",
+  "lean": [
+   "off_forces_regime_entry",
+   "regime_entry_diagonal"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R47",
+  "sem": "Sur la ligne, poussée horizontale nulle ; tout passage entre deux membres en ligne est vertical.",
+  "math": "`β_e = β_l = 1/2 ⟹ T_e < T_l`. Non isolée dans MATH.",
+  "lean": [
+   "onLine_horizontal_push_zero",
+   "onLine_passage_vertical_signature"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R48",
+  "sem": "Un membre en ligne atteint verticalement est quitté verticalement.",
+  "math": "`V(o), o→e, β_e = 1/2 ⟹ V(p)`. MATH bloc « démonstration de l'auteur » [C].",
+  "lean": [
+   "engaged_regime_kept"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R49",
+  "sem": "À l'arrivée d'un vertical, facteur radial ≥ 1 ; ≤ 1 ⟺ régime gardé.",
+  "math": "`r' ≥ 1` ; `r' ≤ 1 ⟺ V(suivant)`. Non isolée dans MATH.",
+  "lean": [
+   "arrival_radial_ge_one",
+   "arrival_radial_le_one_iff_regime_kept"
+  ],
+  "statut": "COMPILÉ + CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R50",
+  "sem": "Le raccord existe et est unique sur tout passage, avec son transport exact.",
+  "math": "`TowerRaccord e l`, `‖Z_l(M)‖/‖Z_e(M)‖ = M^{β_l−β_e}‖ρ_e‖/‖ρ_l‖`. Non isolée dans MATH.",
+  "lean": [
+   "towerRaccordOf",
+   "towerRaccord_eq"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R51",
+  "sem": "Raccord orienté à hauteur croissante ; à même hauteur, transport > 1.",
+  "math": "`T_e < T_l ⟹ orienté` ; `T_e = T_l ≥ 2 ⟹ transport > 1`. Non isolée dans MATH.",
+  "lean": [
+   "towerRaccord_oriented_of_vertical",
+   "towerRaccord_oriented_of_height_lt",
+   "towerRaccord_reverses_of_sameHeight"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R52",
+  "sem": "Charge radiale d'une fibre neutre exactement sur la ligne, signe fixé par deux écarts.",
+  "math": "`(M₂²/(M₁M₃))^d`, `= 1 ⟺ d = 0`. Non isolée dans MATH.",
+  "lean": [
+   "fibre_transport_product_off",
+   "fibre_charge_eq_one_iff",
+   "fibre_charge_gt_one_iff"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R53",
+  "sem": "Registre = raccord + progression ; sommation d'Abel sur une chaîne.",
+  "math": "`Π(l) − Π(e) = (ΔT log M − Δφ) + T_e log(p_{n+1}/p_n)`. MATH bloc « Composition » [C].",
+  "lean": [
+   "passage_ledger",
+   "chain_ledger",
+   "grammar_kinematics_abel"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R54",
+  "sem": "Excès d'une transition : `= H` en ligne, `< H` diagonale, `> 0` même hauteur ; déficit remboursé.",
+  "math": "`X = H + T_e log r_e − T_l log r_l`. MATH bloc « Excès » [C].",
+  "lean": [
+   "transitionExcess",
+   "transition_kinematics_by_configuration"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R55",
+  "sem": "Miroir annulé exactement sur la ligne ; mouvement radial exactement s'il y a un hors-ligne.",
+  "math": "`ρ* = ρ ⟺ β = 1/2` ; `Δβ ≠ 0 ⟺ ∃ off`. Non isolée dans MATH.",
+  "lean": [
+   "mirror_annulled_iff_onLine",
+   "radial_motion_iff_off"
+  ],
+  "statut": "CARACTÉRISATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R56",
+  "sem": "Un changement de régime crée un mouvement radial et une jonction hors ligne.",
+  "math": "`VH ∨ HV ⟹ Δβ ≠ 0 ∧ β_jonction ≠ 1/2`. Non isolée dans MATH.",
+  "lean": [
+   "regime_change_creates_radial_motion"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R57",
+  "sem": "Cellule VHV : membres centraux miroirs, phase verrouillée, charge jamais neutre.",
+  "math": "`RegimeCell`, `e* = l`, rotation constante, charge `≠ 1`. Non isolée dans MATH.",
+  "lean": [
+   "RegimeCell",
+   "horizontal_term_phase_lock",
+   "charge_reads_translation"
+  ],
+  "statut": "COMPILÉ (sur une cellule donnée, dont l'existence n'est pas dérivée)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R58",
+  "sem": "Contacts de deux miroirs hors ligne ne coïncident jamais ; translation uniforme.",
+  "math": "`C_k(ρ) ≠ C_k(ρ*)`, facteur unique. Non isolée dans MATH.",
+  "lean": [
+   "mirror_contacts_never_coincide",
+   "sameHeight_grid_rigid_translation",
+   "mirror_contacts_interlace"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R59",
+  "sem": "La seconde Tour est la première Tour du miroir lue à rebours ; existe aussi sur la ligne.",
+  "math": "`rfl`. Non isolée dans MATH.",
+  "lean": [
+   "secondTower_ring_eq_mirror_firstTower"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R60",
+  "sem": "Depuis la ligne, la composante radiale de l'arrivée est portée par la seule position d'entrée, la même pour tout nombre.",
+  "math": "position = ligne `+ D/π`. MATH bloc « Flèche canonique » [C].",
+  "lean": [
+   "entry_position_determines_radial",
+   "entry_position_window",
+   "towerPosition_eq_line_add_residue"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION de `D = 0`)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R61",
+  "sem": "La Tour est le terme du zéro dans la formule explicite.",
+  "math": "`Z_ρ = x^ρ/ρ`. Non isolée dans MATH.",
+  "lean": [
+   "spectral_organism_member"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R62",
+  "sem": "La somme explicite ne dépend d'aucun ordre.",
+  "math": "invariance par réindexation. Non isolée dans MATH.",
+  "lean": [
+   "explicitSum_reindex_invariant"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R63",
+  "sem": "L'organisme spectral reconstruit le reste exact et toute l'histoire première.",
+  "math": "`ψ` reconstruite. Non isolée dans MATH.",
+  "lean": [
+   "spectral_organism_reconstructs"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R64",
+  "sem": "Le reste arithmétique est défini par les seuls premiers ; poids = poids de l'événement.",
+  "math": "`A(x) = Σ_{n<x}Λ(n)(1−n/x) −` fond ; `Λ(p) = log p`. MATH bloc « Routes » [C].",
+  "lean": [
+   "smoothedRemainder",
+   "vonMangoldt_prime_eq_event_weight"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R65",
+  "sem": "Le résidu arithmétique égale le résidu spectral.",
+  "math": "`exactRemainder N = Σ_ρ …`. Non isolée dans MATH.",
+  "lean": [
+   "arithmetic_eq_spectral"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R66",
+  "sem": "Aucun membre n'est retirable : son terme ne s'annule nulle part.",
+  "math": "`x^ρ/ρ ≠ 0`. Non isolée dans MATH.",
+  "lean": [
+   "no_member_removable"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R67",
+  "sem": "Les profils d'exposants distincts sont indépendants.",
+  "math": "indépendance linéaire finie des `x^s`. Non isolée dans MATH.",
+  "lean": [
+   "cpow_finite_independent"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R68",
+  "sem": "La décomposition en profils est unique, somme infinie comprise.",
+  "math": "Mellin + lecture du pôle. Non isolée dans MATH.",
+  "lean": [
+   "cpow_series_fibre_sum_zero"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R69",
+  "sem": "Toute représentation contient chaque zéro avec sa multiplicité ; aucun intrus n'a de poids.",
+  "math": "`SpectralRepresentation`. Non isolée dans MATH.",
+  "lean": [
+   "contains_member",
+   "no_intruder"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R70",
+  "sem": "`β`, `T`, `m` de chaque membre retrouvés dans toute représentation.",
+  "math": "`recovers_member`. Non isolée dans MATH.",
+  "lean": [
+   "recovers_member"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R71",
+  "sem": "L'identité d'un hors-ligne n'est effacée par aucune compensation.",
+  "math": "—",
+  "lean": [
+   "off_identity_not_erased"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R72",
+  "sem": "Le canal se découpe en paquet de hauteur + complément ; compensation = complément.",
+  "math": "`canal = paquet + complément`, `K = complément`. Non isolée dans MATH.",
+  "lean": [
+   "channel_eq_packet_add_complement",
+   "compensation_eq_complement"
+  ],
+  "statut": "COMPILÉ (identité, aucune borne)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R73",
+  "sem": "Entre deux événements, la différence du reste se lit côté premiers et côté zéros.",
+  "math": "`remainderBetween`. Non isolée dans MATH.",
+  "lean": [
+   "remainderBetween_arithmetic",
+   "remainderBetween_eq_spectral"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R74",
+  "sem": "Le reste = tout en ligne + écart, qu'aucune repondération des membres en ligne n'imite.",
+  "math": "`R = lineWhole + dev`. Non isolée dans MATH.",
+  "lean": [
+   "remainder_eq_lineWhole_add_deviation",
+   "lineDeviation_not_absorbed"
+  ],
+  "statut": "COMPILÉ (« écart nul » ⟺ RH, non inclus dans la rigidité)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R75",
+  "sem": "La demande d'une marche pure = poids du premier atteint − avance du fond.",
+  "math": "`log q −` fond. Non isolée dans MATH.",
+  "lean": [
+   "pure_step_weight_sum",
+   "pure_step_demand"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R76",
+  "sem": "L'écart entre dans la demande par magnitude et classe.",
+  "math": "`g = 6a + r`. Non isolée dans MATH.",
+  "lean": [
+   "pure_step_demand_magnitude"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R77",
+  "sem": "La réponse collective égale la demande sur toute marche.",
+  "math": "identité de la formule explicite par marche. Non isolée dans MATH.",
+  "lean": [
+   "pure_step_weight_sum",
+   "spectral_organism_reconstructs"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R78",
+  "sem": "Carré de la réponse = diagonale + croisés.",
+  "math": "`(Σc)² = D + X`. MATH bloc « Routes (E154) » [C].",
+  "lean": [
+   "stepCross_eq_offDiagonal"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R79",
+  "sem": "Croisés forcés par la demande ; compensation nette ⟺ `D > S²`.",
+  "math": "`X < 0 ⟺ S² < D`. Non isolée dans MATH.",
+  "lean": [
+   "stepCross_forced_by_demand",
+   "stepCross_neg_iff"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R80",
+  "sem": "Des contributions de même signe ne se compensent pas.",
+  "math": "alignés `⟹ X ≥ 0`. Non isolée dans MATH.",
+  "lean": [
+   "stepCross_nonneg_of_aligned"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R81",
+  "sem": "La diagonale ne voit pas les signes.",
+  "math": "`D` invariant par signes. Non isolée dans MATH.",
+  "lean": [
+   "stepDiagonal_sign_invariant",
+   "diagonal_sign_blind"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R82",
+  "sem": "Un monde de poids `±Λ` a même diagonale et même borne critique.",
+  "math": "`signedWorld`. Non isolée dans MATH.",
+  "lean": [
+   "signedWorld_abs_weight",
+   "signedWorld_diagonal_linear"
+  ],
+  "statut": "COMPILÉ (garde-fou)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R83",
+  "sem": "Une paire hors ligne pèse plus que la paire en ligne (forme nue compilée ; numérique sinon).",
+  "math": "`x^β + x^{1−β} > 2√x` pour `β ≠ 1/2`. MATH bloc « Routes » [C].",
+  "lean": [
+   "off_pair_density_exceeds_line"
+  ],
+  "statut": "COMPILÉ (forme nue) + OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R84",
+  "sem": "Survie réglée par la magnitude (E137bis).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R85",
+  "sem": "Signes, phases ou ordre détruits : réponse ≠ demande (E137bis).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R86",
+  "sem": "Une croissance bornée du reste interdit tout exposant au-delà (lecture du pôle).",
+  "math": "`‖A‖ ≤ Cx^θ ⟹ ∀ρ, β ≤ θ`. MATH bloc « Routes » [C].",
+  "lean": [
+   "cpow_series_growth_fibre_zero",
+   "radial_le_of_remainder_growth"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R87",
+  "sem": "Le reste est borné par `C·x` depuis les premiers seuls ; bande fermée.",
+  "math": "`‖A(x)‖ ≤ Cx`. MATH bloc « Routes (E153) » [C].",
+  "lean": [
+   "smoothedRemainder_linear_growth"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R88",
+  "sem": "L'exposant de croissance est entre 1/2 et 1.",
+  "math": "`1/2 ≤ θ* ≤ 1`. MATH bloc « Routes » [C].",
+  "lean": [
+   "remainderExponent",
+   "remainderExponent_mem_bracket"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R89",
+  "sem": "`max(β, 1−β) ≤ θ*`.",
+  "math": "idem. MATH bloc « Routes » [C].",
+  "lean": [
+   "mirror_pair_exponent_le_remainderExponent"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R90",
+  "sem": "Une dérive radiale porte `θ*` strictement au-dessus de 1/2.",
+  "math": "`∃ off ⟹ θ* > 1/2`. Non isolée dans MATH.",
+  "lean": [
+   "off_debt_visible_in_exponent"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R91",
+  "sem": "Transport radial borné par `2θ − 1`.",
+  "math": "`",
+  "lean": [],
+  "statut": "≤ 2θ − 1`. MATH bloc « Routes (E152) » [C].",
+  "dep_rh": "`radial_transport_le_of_remainder_growth` ✓"
+ },
+ {
+  "id": "R92",
+  "sem": "`Σ Λ²` a l'exposant critique depuis les premiers seuls.",
+  "math": "`Σ_{n≤x}Λ(n)² ≤ (log 4 + 4)x log x`. MATH bloc « Routes (E154) » [C].",
+  "lean": [
+   "vonMangoldt_sq_sum_linear"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R93",
+  "sem": "Le paquet nu d'un membre et de son miroir ne descend pas sous la loi critique ; égalité sur la ligne.",
+  "math": "`x^β + x^{1−β} ≥ 2√x`, `= ⟺ β = 1/2`. MATH bloc « Routes (E152) » [C].",
+  "lean": [
+   "off_pair_density_exceeds_line"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R94",
+  "sem": "Un membre déplacé n'émerge d'un reste critique qu'au-delà d'un horizon croissant avec la hauteur.",
+  "math": "`x ≥ (cT)^{1/d}`. Non isolée dans MATH.",
+  "lean": [
+   "visibility_horizon"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R95",
+  "sem": "Deux changements d'état consécutifs avancent de `6(a + a' + 1)`.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "alternating_two_step_gap"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R96",
+  "sem": "Retour à l'état de départ ⟺ avance ≡ 0 mod 6.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "state_return_iff_two_step_mod6"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R97",
+  "sem": "`#AB − #BA = 1[fin B] − 1[début B]`, `",
+  "math": "·",
+  "lean": [],
+  "statut": "idem. Non isolée dans MATH.",
+  "dep_rh": "`ab_ba_channel_lock` ✓, `prime_ab_ba_channel_lock` ✓"
+ },
+ {
+  "id": "R98",
+  "sem": "Dette énergétique d'une paire miroir sur un mot : `4d·log(q_m/q_0)`, non nulle exactement hors ligne.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "mirror_word_energy_debt",
+   "mirror_word_debt_pos_iff",
+   "alternating_two_step_mirror_debt"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R99",
+  "sem": "Maintiens moins fréquents et plus grands que les changements (E157).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R100",
+  "sem": "Régularité de ζ revient avec les magnitudes à leur rang (E157).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R101",
+  "sem": "Par canal, ζ plus régulière que le hasard ; compensations entre canaux (E157).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R102",
+  "sem": "> 2/3 des zéros asymptotiquement simples en ligne ; > 5/6 distincts (zeta23).",
+  "math": "proportions asymptotiques. Non isolée dans MATH.",
+  "lean": [],
+  "statut": "EXTERNE",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R103",
+  "sem": "Le côté premier borne ses hors-diagonale par `Σ` des carrés des poids (zeta23).",
+  "math": "Montgomery–Vaughan.",
+  "lean": [],
+  "statut": "EXTERNE",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R104",
+  "sem": "Inégalité rang–trace tendue : double en ligne et paire proche coûtent le même prix (zeta23).",
+  "math": "`lemmaR_tight_two`.",
+  "lean": [],
+  "statut": "EXTERNE",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R105",
+  "sem": "Unité minimale : 4 membres, 3 passages, un premier partagé par passage, 3 premiers consécutifs.",
+  "math": "`RegimeCell`, `p_{n+1} < p_{n+2} < p_{n+3}`. Non isolée dans MATH.",
+  "lean": [
+   "RegimeCell.rank_span",
+   "RegimeCell.heights_three_for_four"
+  ],
+  "statut": "COMPILÉ (« 6 passages » non dérivé, signalé)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R106",
+  "sem": "La cellule consomme un rang sans hauteur nouvelle : 4 membres pour 3 hauteurs.",
+  "math": "idem.",
+  "lean": [
+   "RegimeCell.heights_three_for_four"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R107",
+  "sem": "Membres centraux : même phase, amplitudes `(q/p)^{1/2∓d}` ; sommé sur un mot, extrémités seules.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "central_amplitude_readings"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R108",
+  "sem": "Charge de la cellule `d(log(M₂/M₁) − log(M₃/M₂))`, impaire en `d`, bornée.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "log_charge_eq",
+   "abs_log_charge_le"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R109",
+  "sem": "Le côté premier ne lit la profondeur d'une paire qu'à l'ordre 2 (paire en `d`).",
+  "math": "`mirrorPairTerm(−d) = mirrorPairTerm(d)`, dérivée nulle en 0. Non isolée dans MATH.",
+  "lean": [
+   "mirrorPairTerm_even",
+   "mirrorPairTerm_first_order_blind",
+   "RegimeCell.central_pair_term"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R110",
+  "sem": "Charge amplifiante ≈ 51,6 % ; défaut `∝ d²` ; horizon ≫ mot (E158).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R111",
+  "sem": "Paire − double `= q^{s₀}κ_q(d)`, `κ ≥ (d log q)²`, croissante en `q`.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "pairOverDouble_eq",
+   "radialCurvature_ge_sq",
+   "radialCurvature_mono",
+   "radialCurvature_eq_zero_iff"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R112",
+  "sem": "Toute lecture linéaire jusqu'à `X` sépare paire et double au plus de `κ_X(d)·Σ‖a_n‖√n`.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "finite_horizon_separation_le"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R113",
+  "sem": "Paire en ligne serrée : courbure négative ; les deux continuations = signes d'un paramètre, sélectionné par rien.",
+  "math": "`2(cos(h log q) − 1) ∈ [−(h log q)², 0]`. Non isolée dans MATH.",
+  "lean": [
+   "lineSplitOverDouble_eq",
+   "lineSplitCurvature_bounds",
+   "regime_sign_of_curvature"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R114",
+  "sem": "Comptage et signes de `Z` identiques pour paire et double ; horizon suit la courbure (E159).",
+  "math": "—",
+  "lean": [],
+  "statut": "OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R115",
+  "sem": "Changement d'interaction = courbure × interaction du double ; paire en `d`.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "interaction_change_family",
+   "interaction_change_even",
+   "interaction_changes_opposite"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R116",
+  "sem": "Avec une Tour de hauteur différente, l'interaction du double change de signe au-delà de tout horizon.",
+  "math": "`q^{1+d'}cos((T−T')log q)`. Non isolée dans MATH.",
+  "lean": [
+   "referenceCross_eq",
+   "referenceCross_sign_changes"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R117",
+  "sem": "Seul terme de signe fixe : le terme propre (radiale plus d'énergie, verticale moins).",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "self_energy_order"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R118",
+  "sem": "Courbure verticale bornée `∈ [−4, 0]`, radiale non bornée ; signe fixé par la présence d'un membre à la hauteur (E160).",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "lineSplitCurvature_ge_neg_four",
+   "radialCurvature_unbounded"
+  ],
+  "statut": "COMPILÉ (bornes) + OBSERVATION (signe contre tout le côté premier)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R119",
+  "sem": "Paire invariante par la réflexion critique : écart recentré de carré réel ; classement d'un déplacement, rien sur la Tour.",
+  "math": "`(écart)² ∈ ℝ`. Non isolée dans MATH.",
+  "lean": [
+   "pair_offset_sq_real",
+   "continuations_same_center"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R120",
+  "sem": "À l'échelle √x, la Tour est invariante par opposition centrale / réflexion arithmétique / réflexion critique chacune ⟺ en ligne ; plan brut jamais (E161).",
+  "math": "`a e^{du}e^{i(Tu−φ)}`, `d = 0`. Non isolée dans MATH.",
+  "lean": [
+   "rescaledTower_eq",
+   "towerCurve_central",
+   "towerCurve_arith_reflect",
+   "towerCurve_crit_reflect",
+   "raw_tower_not_centrally_invariant",
+   "arith_reflect_exchanges_depth",
+   "reflection_forward_is_conjugate"
+  ],
+  "statut": "CARACTÉRISATION + OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R121",
+  "sem": "Une Tour est une trajectoire : vitesse angulaire `T`, taux radial `d` ; rayon croît/décroît/constant ⟺ β ≷ 1/2.",
+  "math": "`Γ' = (ρ−1/2)Γ`. Non isolée dans MATH.",
+  "lean": [
+   "pointCurve_hasDerivAt",
+   "pointCurve_norm_lt_iff",
+   "pointCurve_norm_gt_iff",
+   "pointCurve_norm_eq_iff"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION du signe)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R122",
+  "sem": "Boucle miroir : Tour du miroir × étalon `g`, `‖g‖ = 1 ⟺ β = 1/2` ; sur toute famille stable, même famille (E162).",
+  "math": "`conj Γ_ρ(−u) = g(ρ)Γ_{ρ*}(u)`. Non isolée dans MATH.",
+  "lean": [
+   "mirrorLoop_eq",
+   "norm_loopGauge_eq_one_iff",
+   "mirrorLoop_family",
+   "mirrorLoop_onLine",
+   "mirrorLoop_offLine"
+  ],
+  "statut": "CARACTÉRISATION + OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R123",
+  "sem": "Paire miroir = deux trajectoires de dérives opposées ; différence nulle exactement en ligne ; le côté arithmétique de ζ ne voit que la somme ; `W_δ` porte la différence (E163).",
+  "math": "`A_ρ = Γ_ρ − Γ_{ρ*}`. Non isolée dans MATH.",
+  "lean": [
+   "pairAntisym_onLine",
+   "pairAntisym_ne_zero_of_offLine",
+   "mirror_antisym_collective_zero",
+   "mirror_odd_entire_weight_zero",
+   "antisym_channel_not_forced"
+  ],
+  "statut": "COMPILÉ (CARACTÉRISATION) + OBSERVATION",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R124",
+  "sem": "Variation d'énergie d'une fenêtre = excès propre `> 0` + 2⟨atome, complément⟩ ; reste fixé, le croisé devient la lecture du reste à la fréquence de la paire, non fixée par l'algèbre.",
+  "math": "`q(4κ + κ²)`, `⟨K,R⟩`. Non isolée dans MATH.",
+  "lean": [
+   "windowVariation_split",
+   "pair_self_excess_eq_zero_iff",
+   "remainder_cross_curvature",
+   "remainder_cross_even",
+   "cross_term_unconstrained"
+  ],
+  "statut": "COMPILÉ (le croisé libre = NON DÉRIVÉ, signalé)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R125",
+  "sem": "Champ du premier membre en ligne ; tout membre en ligne plus haut y reste ; membre + miroir dans le champ ⟹ en ligne ; « aucun ne dépasse » ⟺ cible ; enroulement à indice fixé pour toute β.",
+  "math": "`InsideField z₁ w := ∀ x ≥ 1, ‖Z_w‖ ≤ ‖Z_{z₁}‖`. MATH bloc « démonstration de l'auteur » (champ).",
+  "lean": [
+   "firstField",
+   "InsideField",
+   "inside_field_of_onLine",
+   "inside_field_forces_line",
+   "first_field_iff_riemannHypothesis",
+   "riemannHypothesis_of_first_field",
+   "prime_axis_nesting_any_depth"
+  ],
+  "statut": "COMPILÉ (parties) + ⟺RH (« aucun membre ne dépasse son champ »)",
+  "dep_rh": "indépendant / équivalent (dernière partie)"
+ },
+ {
+  "id": "R126",
+  "sem": "Tour prisonnière de la précédente ; rapport = une puissance ; même β ⟹ dans le champ ; β fixé plus grand sort ; témoin ; prisonnière ⟹ hauteur avance ; « toutes prisonnières » ⟺ cible ; la grammaire ne force pas l'avance.",
+  "math": "`Z_w/Z_{z₁} = x^{β_w−β₁}·…`. MATH blocs hiérarchie/horizon.",
+  "lean": [
+   "tower_field_ratio",
+   "riemannHypothesis_of_same_exponent",
+   "fixed_exponent_escapes",
+   "regimeWitness_fixed_exponent_escapes",
+   "prisoner_exponent_le",
+   "prisoner_forces_height",
+   "prison_iff_riemannHypothesis"
+  ],
+  "statut": "COMPILÉ (parties) + ⟺RH (« chaque Tour prisonnière ») ; « même β pour tous » NON DÉRIVÉ",
+  "dep_rh": "indépendant / équivalent"
+ },
+ {
+  "id": "R127",
+  "sem": "L'évasion se paie dans le reste ; mur démontré à l'exposant 1 ; règle `RemainderCaptive` (un côté ⟹ sommet ; deux ⟹ ligne) ⟺ cible ; témoin la viole ; mauvais objet (correction de l'auteur).",
+  "math": "`‖A‖ ≤ Cx^θ ⟹` mur ; `RemainderCaptive z`. MATH bloc « Routes ».",
+  "lean": [
+   "escape_exceeds_any_multiple",
+   "tower_captive_of_remainder_wall",
+   "escape_must_be_financed",
+   "financing_ledger",
+   "RemainderCaptive",
+   "captive_one_side_summit",
+   "remainderCaptive_iff_riemannHypothesis"
+  ],
+  "statut": "COMPILÉ (mur `x¹`) + ⟺RH (règle) + OBSERVATION (E164)",
+  "dep_rh": "indépendant / équivalent"
+ },
+ {
+  "id": "R128",
+  "sem": "Hiérarchie de Tour à Tour au raccord : entre deux ON la plus haute est plus faible, pas plus petit, phase plus rapide ; sur tout passage qui monte, toute β, hiérarchie au raccord ; tombe à même hauteur ; à tous les raccords ⟺ cible ; hiérarchie au raccord d'après NON dérivée.",
+  "math": "`RaccordHierarchy p`. MATH bloc hiérarchie [C]/[⟺RH].",
+  "lean": [
+   "onLine_tower_hierarchy",
+   "RaccordHierarchy",
+   "raccordHierarchy_of_height_advance",
+   "sameHeight_breaks_hierarchy",
+   "engaged_step_of_next_hierarchy",
+   "raccordHierarchy_iff_riemannHypothesis",
+   "raccordHierarchy_of_engaged_departure"
+  ],
+  "statut": "COMPILÉ (parties) + ⟺RH (tous les raccords) + NON DÉRIVÉ (raccord d'après) + OBSERVATION (E165)",
+  "dep_rh": "indépendant / équivalent"
+ },
+ {
+  "id": "R129",
+  "sem": "Ce que les seuls paramètres fixent : comparaison = paramètres ; horizon garanti `(T_w/‖ρ₁‖)²` ; membre bas prisonnier pour toujours ; membre haut : horizon exact, interdit toute borne globale `< β` ; ne lit ni `Λ`, ni phases, ni reste.",
+  "math": "`x^{β_w−β_z}‖ρ_z‖ ≤ ‖ρ_w‖`. MATH bloc horizon [C].",
+  "lean": [
+   "tower_le_iff_parameters",
+   "inside_field_of_parameters",
+   "onLine_energy_order_iff_height",
+   "tower_inside_below_horizon",
+   "lower_member_prisoner",
+   "mirror_pair_has_prisoner",
+   "upper_member_exact_horizon",
+   "upper_member_escapes_iff",
+   "upper_member_gain_must_be_financed"
+  ],
+  "statut": "COMPILÉ + OBSERVATION (E166)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R130",
+  "sem": "Double rigidité : liaison premiers–Tour sur tout passage ; lecture des écarts par la hauteur (différence seulement) ; énoncé de l'auteur « écarts par la hauteur seule en régime ON » NON démontré ; même hauteur satisfait les deux ; « aucun passage de même hauteur » ⟺ cible ; tentative : but `False`.",
+  "math": "`πΠ_l(M) = T_l log M − arctan(T_l/β_l)`. MATH bloc « Double rigidité » [C].",
+  "lean": [
+   "passage_prime_tower_bond",
+   "gap_readings_agree_iff_height",
+   "height_recovered_from_gap_reading",
+   "height_advance_concurs",
+   "sameHeight_satisfies_both_rigidities",
+   "parameter_model_twin_escapes",
+   "no_sameHeight_iff_riemannHypothesis"
+  ],
+  "statut": "COMPILÉ (parties) + NON DÉRIVÉ (énoncé de l'auteur) + ⟺RH",
+  "dep_rh": "indépendant / équivalent"
+ },
+ {
+  "id": "R131",
+  "sem": "Captivité locale au raccord exact (budget coût/disponible) ; ⟺ avance de hauteur ; chaîne : produit `≥ 1` ; transition première exacte ; lemme cible ⟺ « aucun même hauteur » ; composition enroulement + captivité + succession ⟺ non-translation ; fenêtre de `λ` ; place des Tours ; enroulement à l'infini compilé pour toute β ; capture renouvelée ⟺ non-translation ; évasion individuelle en un premier ; multiples buts ouverts signalés.",
+  "math": "`(β_l−β_e)log q ≤ log‖ρ_l‖ − log‖ρ_e‖`. MATH blocs captivité / plancher / enroulement imposé.",
+  "lean": [
+   "LocalCaptivity",
+   "localCaptivity_iff_budget",
+   "local_captivity_computed",
+   "sameHeight_local_budget_refuted",
+   "captivity_renewed_along_chain",
+   "ExactPrimeTransition",
+   "exactPrimeTransitionOf",
+   "sameHeight_exactPrimeTransition_reversed",
+   "sameHeight_capture_target_iff",
+   "engaged_step_combined",
+   "WindingNested",
+   "windingNested_iff_translation_bound",
+   "translation_of_not_nested",
+   "conservation_iff_nested_and_noTranslation",
+   "tower_room_two_sided",
+   "no_translation_iff_next_winds",
+   "next_winding_forces_no_translation",
+   "winding_to_infinity_iff_riemannHypothesis",
+   "windingNestedAtInfinity_of_precedes",
+   "towerRoomAtInfinity",
+   "TowerRoom",
+   "renewed_captivity_iff_no_translation",
+   "transported_energy_ratio",
+   "zeroTerm_norm_transport",
+   "horizontal_escape_at_prime",
+   "sameHeight_successor_translates_inward",
+   "engaged_radial_floor_target_iff",
+   "engaged_regime_kept"
+  ],
+  "statut": "COMPILÉ (identités, budget, enroulement à l'infini) + CARACTÉRISATION (non-translation, capture renouvelée) + COMPILÉ-CONDITIONNEL (`next_winding_forces_no_translation`, `TowerRoom` à `k ≥ 1`) + ⟺RH (enroulement à tous les pas, « aucun même hauteur ») + NON DÉRIVÉ (transmission de la contraction, capture du raccord suivant)",
+  "dep_rh": "indépendant / équivalent / conditionnel selon la partie"
+ },
+ {
+  "id": "R132",
+  "sem": "Le monde décalé a même support premier, même grammaire, poids positifs plus grands, tous zéros hors ligne.",
+  "math": "`ζ(s−δ)ζ(s+δ)`, poids `Λ(n)(n^δ + n^{−δ})`. Non isolée dans MATH.",
+  "lean": [
+   "shiftedWorld_weight_ge"
+  ],
+  "statut": "COMPILÉ (garde-fou)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R133",
+  "sem": "Son poids ≥ 2Λ, carré ≥ 4Λ², égalité ⟺ δ = 0.",
+  "math": "idem. Non isolée dans MATH.",
+  "lean": [
+   "shiftedWorld_weight_ge",
+   "shiftedWorld_weight_eq_iff",
+   "shiftedWorld_weight_sq_eq_iff"
+  ],
+  "statut": "COMPILÉ",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R134",
+  "sem": "Le monde de rupture engagée porte un membre en ligne puis deux jumeaux ; la fonction fixe sans premiers change de régime.",
+  "math": "`engagedBreakWorld`, `regimeWitness`. Non isolée dans MATH.",
+  "lean": [
+   "engagedBreakWorld_line_then_twins",
+   "regimeWitness_regime_changes"
+  ],
+  "statut": "COMPILÉ (garde-fou ; consécutivité non compilée pour `engagedBreakWorld`)",
+  "dep_rh": "indépendant"
+ },
+ {
+  "id": "R135",
+  "sem": "Prémisse unique, conservation + amorce, représentation en ligne, borne √x, exposant 1/2 : chacune ⟺ cible.",
+  "math": "cinq équivalences. MATH bloc « démonstration de l'auteur » [⟺RH].",
+  "lean": [
+   "noRegimeChange_iff_riemannHypothesis",
+   "riemannHypothesis_iff_conservation_and_base",
+   "riemannHypothesis_iff_onLine_representation",
+   "riemannHypothesis_iff_remainder_sqrt_growth",
+   "riemannHypothesis_iff_remainderExponent_eq_half",
+   "PNoRegimeChange"
+  ],
+  "statut": "⟺RH (COMPILÉ comme équivalences)",
+  "dep_rh": "équivalent"
+ },
+ {
+  "id": "R136",
+  "sem": "La cible ⟺ absence de toute dette dans l'histoire exacte (`θ* = 1/2`) : caractérisée, non dérivée.",
+  "math": "`RH ⟺ θ* = 1/2`. MATH bloc « Routes » [⟺RH].",
+  "lean": [
+   "riemannHypothesis_iff_remainderExponent_eq_half"
+  ],
+  "statut": "⟺RH, NON DÉRIVÉ (le côté `θ* = 1/2`)",
+  "dep_rh": "équivalent"
+ },
+ {
+  "id": "C126",
+  "sem": "Synchronisation locale des contributions des zéros sur chaque écart premier : pour chaque écart de deux premiers consécutifs, l'incrément du reste arithmétique est la somme, sur tous les vrais zéros, de leurs contributions exactes à cet écart ; chaque contribution est isolable ; la famille complète est identifiable depuis ses contributions.",
+  "math": "`R(p_{n+1}) − R(p_n) = Σ_ρ (−m_ρ/(ρ+1)) ∫_{log p_n}^{log p_{n+1}} e^{ρt} dt` (canal lissé) ; contribution d'une Tour `∫_a^b e^{ρt}dt = 2h e^{ρm} sinh(ρh)/(ρh)`.",
+  "lean": [
+   "prime_gap_synchronization",
+   "smoothed_gap_synchronization",
+   "gap_sum_linear",
+   "gapTerm",
+   "gapTerm_sinh",
+   "common_amplitude_iff"
+  ],
+  "statut": "Identité par écart : COMPILÉE, canal lissé, pour toute position radiale de tous les membres. Forme « contributions ON / amplitude commune des densités » : CARACTÉRISATION du but `:399` (`common_amplitude_iff`, `amplitudeStableSync_iff` ✓ : amplitude commune ⟺ même `β`). Identifiabilité : déjà COMPILÉE globalement par l'unicité spectrale (R68–R70) ; sa forme locale « par écart » n'est pas encore dans le dépôt.",
+  "dep_rh": "L'identité est indépendante de RH et vraie pour toute `β` (comme R61–R65, R77). La forme qui fermerait le but (chaque contribution locale d'amplitude ON, ou borne du complément d'exposant `< 1/2 + d`) est ⟺ RH quantifiée (`amplitudeStable_law_iff_riemannHypothesis` ✓)."
+ }
+]

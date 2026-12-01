@@ -1,0 +1,6 @@
+{
+ "script_sha256": "c3d4bbd3bcd6d9cc85ab1e1bae46e9661a9e7585aa1acebde2faceb30c3c25de",
+ "python": "3.12.3",
+ "XMAX": 1100000,
+ "inputs": "crible des entiers seulement"
+}

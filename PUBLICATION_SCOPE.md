@@ -6,6 +6,10 @@ Public export dated 15 November 2026, with a fresh history, of the private resea
 
 Only files tracked by git in the private repository were copied (`git ls-files`), without links, preserving the files. No history is carried over.
 
+## Addition of 30 November and 1 December 2026
+
+At the author's request, the tracked experiment and TDD material that the export of 15 November had left out was added: `formalization/RHV6Fresh/experiments/` (all campaigns), `formalization/rh_gap_criterion`, `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`, `docs/experiments/`, the other TDD documents of `docs/`, the E478 to E482 modules, results and logs, and the package `formalization/RHClosure/` (ported copy of the library for Lean 4.35 and bridge files to the external proof by Alpöge with Claude, which is not included). This supersedes the corresponding exclusions listed below and in `PUBLICATION_EXCLUSIONS.tsv`. List and sizes: `PUBLICATION_ADDITION_20261201.tsv`. Redactions: personal e-mail address and name, names of unrelated applications, local home paths, user name and workspace path. Still excluded: `research/`, the folder and file `INVENTAIRE_REVISION_20261028`, internal prompts and directives, campaigns E377 and E378 (code derived from an unrelated application), `.github/` workflow files, one file of 50 MB or more and one unreadable archive. The older trees were not rebuilt here. A copy of the Apache 2.0 licence was added in `rh_gap_criterion/RhGapCriterion/P4Port/` and `PerronPort/`; the `LICENSE`, `NOTICE` and `PROVENANCE.md` files of `Zeta23Port` and `PNTPort` were copied into their ported copies under `formalization/RHClosure/RHV6Fresh/`.
+
 ## Included
 
 - `formalization/RHV6Fresh/`: library `RHV6Fresh/` (including `Zeta23Port` and `PNTPort` with their `LICENSE`, `NOTICE`, `PROVENANCE.md` intact), `RHV6Fresh.lean`, `RHV6FreshCertificates.lean`, `lakefile.toml`, `lean-toolchain`, `scripts/`, `audits_compilation/`, the three master documents `RHV6final_STRATEGIE_*.md` (and the older `RHV6_STRATEGIE_*.md`), `HANDOVER_20261107_LIGNE.md`, the `AUDIT_*.md` files and other documents of this folder, `README.md`.

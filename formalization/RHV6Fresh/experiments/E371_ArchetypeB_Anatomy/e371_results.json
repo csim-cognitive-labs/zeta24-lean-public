@@ -1,0 +1,290 @@
+{
+ "seed": 20261025,
+ "horizons": {
+  "1000000": {
+   "n_primes_gt3": 78496,
+   "n_transitions": 78495,
+   "final": {
+    "N11": 16394,
+    "N15": 22837,
+    "N51": 22837,
+    "N55": 16427,
+    "D": -33,
+    "O": -33,
+    "N15_minus_N51": 0
+   },
+   "checkpoints": {
+    "100000": {
+     "N11": 1915,
+     "N15": 2868,
+     "N51": 2869,
+     "N55": 1937,
+     "D": -22,
+     "O": -23,
+     "n_transitions": 9589
+    },
+    "1000000": {
+     "N11": 16394,
+     "N15": 22837,
+     "N51": 22837,
+     "N55": 16427,
+     "D": -33,
+     "O": -33,
+     "n_transitions": 78495
+    }
+   },
+   "max_abs_D": 135,
+   "argmax_abs_D_transition": 62749,
+   "sign_changes_D": 0,
+   "longest_excursion_without_zero": 78447,
+   "zero_returns_D": 18,
+   "max_abs_O": 136,
+   "blocks_state1": {
+    "n": 22837,
+    "mean": 1.7178701230459343,
+    "max": 11,
+    "internal_sum": 16394
+   },
+   "blocks_state5": {
+    "n": 22838,
+    "mean": 1.7192836500569226,
+    "max": 10,
+    "internal_sum": 16427
+   },
+   "sum_gap_by_type": {
+    "11": 232914,
+    "15": 286300,
+    "51": 249554,
+    "55": 231210
+   },
+   "sum_dlog_by_type": {
+    "11": 2.3494326679931175,
+    "15": 4.137289465101939,
+    "51": 3.2218357303727454,
+    "55": 2.4974977819178705
+   },
+   "max_abs_Dg_prefix": 1974,
+   "Dg_final": 1704,
+   "permutation_control": {
+    "n_perm": 100,
+    "preserved_exactly": "N11,N15,N51,N55,D, O, serie des classes, sommes de g par type (asserts)",
+    "not_preserved": "positions des premiers, sommes de dlog par type, extremum prefixe de D_g",
+    "stats": {
+     "max_abs_Dg_prefix": {
+      "real": 1974,
+      "perm_mean": 2129.28,
+      "perm_std": 309.4991463639278,
+      "perm_q05": 1799.1,
+      "perm_q50": 2064.0,
+      "perm_q95": 2659.5,
+      "frac_perm_le_real": 0.4
+     },
+     "dlog11": {
+      "real": 2.3494326679931175,
+      "perm_mean": 1.9697855456585478,
+      "perm_std": 0.13936960398617515,
+      "perm_q05": 1.781552097431061,
+      "perm_q50": 1.9638023471435302,
+      "perm_q95": 2.241294229529399,
+      "frac_perm_le_real": 0.99
+     },
+     "dlog15": {
+      "real": 4.137289465101939,
+      "perm_mean": 3.951497910616914,
+      "perm_std": 0.4515940445173596,
+      "perm_q05": 3.2637570802743205,
+      "perm_q50": 3.922022722506723,
+      "perm_q95": 4.716279670721728,
+      "frac_perm_le_real": 0.64
+     },
+     "dlog51": {
+      "real": 3.2218357303727454,
+      "perm_mean": 4.110551733721136,
+      "perm_std": 0.5211486723345397,
+      "perm_q05": 3.2531301662757994,
+      "perm_q50": 4.152901291056738,
+      "perm_q95": 4.996239665562871,
+      "frac_perm_le_real": 0.05
+     },
+     "dlog55": {
+      "real": 2.4974977819178705,
+      "perm_mean": 2.1742204553890736,
+      "perm_std": 0.1702498634576237,
+      "perm_q05": 1.919647312088757,
+      "perm_q50": 2.143516911987345,
+      "perm_q95": 2.463323088201426,
+      "frac_perm_le_real": 0.95
+     },
+     "dlog_D": {
+      "real": -0.14806511392475308,
+      "perm_mean": -0.2044349097305256,
+      "perm_std": 0.22049894465876657,
+      "perm_q05": -0.5442009469443236,
+      "perm_q50": -0.22649380809849884,
+      "perm_q95": 0.1330874517881063,
+      "frac_perm_le_real": 0.57
+     }
+    }
+   }
+  },
+  "10000000": {
+   "n_primes_gt3": 664577,
+   "n_transitions": 664576,
+   "final": {
+    "N11": 142910,
+    "N15": 189283,
+    "N51": 189284,
+    "N55": 143099,
+    "D": -189,
+    "O": -190,
+    "N15_minus_N51": -1
+   },
+   "checkpoints": {
+    "100000": {
+     "N11": 1915,
+     "N15": 2868,
+     "N51": 2869,
+     "N55": 1937,
+     "D": -22,
+     "O": -23,
+     "n_transitions": 9589
+    },
+    "1000000": {
+     "N11": 16394,
+     "N15": 22837,
+     "N51": 22837,
+     "N55": 16427,
+     "D": -33,
+     "O": -33,
+     "n_transitions": 78495
+    },
+    "10000000": {
+     "N11": 142910,
+     "N15": 189283,
+     "N51": 189284,
+     "N55": 143099,
+     "D": -189,
+     "O": -190,
+     "n_transitions": 664576
+    }
+   },
+   "max_abs_D": 362,
+   "argmax_abs_D_transition": 495112,
+   "sign_changes_D": 0,
+   "longest_excursion_without_zero": 664528,
+   "zero_returns_D": 18,
+   "max_abs_O": 363,
+   "blocks_state1": {
+    "n": 189284,
+    "mean": 1.7550030641786944,
+    "max": 13,
+    "internal_sum": 142910
+   },
+   "blocks_state5": {
+    "n": 189284,
+    "mean": 1.7560015637877475,
+    "max": 12,
+    "internal_sum": 143099
+   },
+   "sum_gap_by_type": {
+    "11": 2378538,
+    "15": 2777272,
+    "51": 2476528,
+    "55": 2367648
+   },
+   "sum_dlog_by_type": {
+    "11": 2.8965071956024855,
+    "15": 4.77798618342634,
+    "51": 3.790642638967794,
+    "55": 3.043520820527196
+   },
+   "max_abs_Dg_prefix": 11556,
+   "Dg_final": 10890,
+   "permutation_control": {
+    "n_perm": 100,
+    "preserved_exactly": "N11,N15,N51,N55,D, O, serie des classes, sommes de g par type (asserts)",
+    "not_preserved": "positions des premiers, sommes de dlog par type, extremum prefixe de D_g",
+    "stats": {
+     "max_abs_Dg_prefix": {
+      "real": 11556,
+      "perm_mean": 12620.52,
+      "perm_std": 1146.450439225351,
+      "perm_q05": 11267.1,
+      "perm_q50": 12438.0,
+      "perm_q95": 15017.4,
+      "frac_perm_le_real": 0.2
+     },
+     "dlog11": {
+      "real": 2.8965071956024855,
+      "perm_mean": 2.470596210110003,
+      "perm_std": 0.12916522181648732,
+      "perm_q05": 2.272307152514728,
+      "perm_q50": 2.4583138610074413,
+      "perm_q95": 2.6812904003989595,
+      "frac_perm_le_real": 1.0
+     },
+     "dlog15": {
+      "real": 4.77798618342634,
+      "perm_mean": 4.522114076387528,
+      "perm_std": 0.5070240457486055,
+      "perm_q05": 3.7615112375195348,
+      "perm_q50": 4.483371903757233,
+      "perm_q95": 5.467016678823443,
+      "frac_perm_le_real": 0.74
+     },
+     "dlog51": {
+      "real": 3.790642638967794,
+      "perm_mean": 4.794424150220257,
+      "perm_std": 0.513134865763303,
+      "perm_q05": 3.9253504910537815,
+      "perm_q50": 4.866464932466355,
+      "perm_q95": 5.513747597070325,
+      "frac_perm_le_real": 0.04
+     },
+     "dlog55": {
+      "real": 3.043520820527196,
+      "perm_mean": 2.7215224018060282,
+      "perm_std": 0.18053202917931424,
+      "perm_q05": 2.4813724176484486,
+      "perm_q50": 2.710694581028136,
+      "perm_q95": 2.9831708795319796,
+      "frac_perm_le_real": 0.96
+     },
+     "dlog_D": {
+      "real": -0.14701362492471048,
+      "perm_mean": -0.25092619169602537,
+      "perm_std": 0.2342434146995454,
+      "perm_q05": -0.654549722036458,
+      "perm_q50": -0.23841097805541578,
+      "perm_q95": 0.09458486747953737,
+      "frac_perm_le_real": 0.65
+     }
+    }
+   }
+  }
+ },
+ "reference": {
+  "expected": {
+   "N11": 18415,
+   "N15": 25572,
+   "N51": 25571,
+   "N55": 18497
+  },
+  "obtained": {
+   "N11": 18415,
+   "N15": 25573,
+   "N51": 25573,
+   "N55": 18497
+  },
+  "n_transitions": 88058,
+  "diff": {
+   "N11": 0,
+   "N15": 1,
+   "N51": 2,
+   "N55": 0
+  },
+  "last_prime": 1132487,
+  "n_transitions_expected": 88055
+ },
+ "duration_s": 3.86
+}

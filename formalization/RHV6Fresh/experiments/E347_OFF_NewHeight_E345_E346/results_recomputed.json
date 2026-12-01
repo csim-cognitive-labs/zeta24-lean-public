@@ -1,0 +1,12 @@
+{
+  "scenario": "synthetic new-height OFF; no substitution",
+  "beta": 0.3,
+  "mirror_beta": 0.7,
+  "T": 35.5,
+  "prime_gaps": 128,
+  "rms_off_gap": 0.31053634818203635,
+  "max_abs_off_gap": 0.8632493839886699,
+  "rms_residual_5on": 0.44568849240534486,
+  "rms_required_residual": 0.5538331614356398,
+  "figures_generated": 13
+}

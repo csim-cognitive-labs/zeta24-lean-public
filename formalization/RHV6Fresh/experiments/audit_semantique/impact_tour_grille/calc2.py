@@ -1,5 +1,5 @@
 import math,bisect,statistics
-Z=[float(l) for l in open('/opt/NeuroSymbolicModel/formalization/RHV6Fresh/experiments/data/odlyzko_zeros1_first300.txt') if l.strip()]
+Z=[float(l) for l in open('/opt/workspace/formalization/RHV6Fresh/experiments/data/odlyzko_zeros1_first300.txt') if l.strip()]
 N=200000
 s=bytearray([1])*(N+1); s[0]=s[1]=0
 for i in range(2,int(N**.5)+1):

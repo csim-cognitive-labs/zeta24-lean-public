@@ -1,0 +1,165 @@
+experiments/E351_GapDemandStability/lean/ProbeE351_GapDemand.lean:23:2: error: unsolved goals
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+r : ℕ
+hProfile :
+  mirrorMember ⟨p.zEarlierMember, hE⟩ = ⟨p.zEarlierMember, hE⟩ ∧
+    zeroPoint ⟨p.zEarlierMember, hE⟩ = 1 - (starRingEnd ℂ) (zeroPoint ⟨p.zEarlierMember, hE⟩) ∧
+      rZeroRadialPosition p.zLaterMember ≤ 1 / 2 ∧
+        (nZeroSourceIndex p.zLaterMember = nZeroSourceIndex p.zEarlierMember + 1 ∧
+            expectedMinimumPrime ⟨p.zEarlierMember, hE⟩ = occurrence ⟨p.zLaterMember, hL⟩ ∧
+              towerPitch ⟨p.zLaterMember, hL⟩ < towerPitch ⟨p.zEarlierMember, hE⟩ ∧
+                linePhase (rZeroHeight p.zLaterMember) ≤ (towerMotionOf ⟨p.zLaterMember, hL⟩).phase ∧
+                  (towerMotionOf ⟨p.zLaterMember, hL⟩).phase - linePhase (rZeroHeight p.zLaterMember) <
+                      1 / (2 * rZeroHeight p.zLaterMember) ∧
+                    1 ≤ radialFactor ⟨p.zLaterMember, hL⟩ ∧
+                      ∀ (k : ℤ),
+                        contactMinusAt ⟨p.zLaterMember, hL⟩ k =
+                          lineContact (rZeroHeight p.zLaterMember) k * radialFactor ⟨p.zLaterMember, hL⟩) ∧
+          (occurrence ⟨p.zLaterMember, hL⟩ = expectedMinimumPrime ⟨p.zEarlierMember, hE⟩ ∧
+              Nat.Prime (occurrence ⟨p.zLaterMember, hL⟩) ∧
+                ArithmeticFunction.vonMangoldt (occurrence ⟨p.zLaterMember, hL⟩) =
+                    Real.log ↑(occurrence ⟨p.zLaterMember, hL⟩) ∧
+                  occurrencePosition ⟨p.zLaterMember, hL⟩ - occurrencePosition ⟨p.zEarlierMember, hE⟩ =
+                    raccordShift ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, hL⟩ +
+                      rZeroHeight p.zEarlierMember * rPrimeGapLogRatio (nZeroSourceIndex p.zEarlierMember)) ∧
+            (∀ (k : ℤ),
+                contactMinusAt ⟨p.zLaterMember, hL⟩ k =
+                    Real.exp
+                      ((Real.arctan (rZeroHeight p.zLaterMember / rZeroRadialPosition p.zLaterMember) + ↑k * Real.pi) /
+                        rZeroHeight p.zLaterMember) ∧
+                  Real.log (contactMinusAt ⟨p.zLaterMember, hL⟩ (k + 1)) -
+                      Real.log (contactMinusAt ⟨p.zLaterMember, hL⟩ k) =
+                    Real.pi / rZeroHeight p.zLaterMember) ∧
+              (∀ (x : ℝ),
+                  0 < x →
+                    pairAmplitude ⟨p.zEarlierMember, hE⟩ x = 2 / √(1 / 4 + rZeroHeight p.zEarlierMember ^ 2) ∧
+                      pairAmplitude ⟨p.zEarlierMember, hE⟩ x =
+                          2 *
+                            (towerPitch ⟨p.zEarlierMember, hE⟩ /
+                              √(Real.pi ^ 2 + towerPitch ⟨p.zEarlierMember, hE⟩ ^ 2 / 4)) ∧
+                        pairAmplitude ⟨p.zLaterMember, hL⟩ x / pairAmplitude ⟨p.zEarlierMember, hE⟩ x =
+                          x ^ (rZeroRadialPosition p.zLaterMember - 1 / 2) *
+                            (‖zeroPoint ⟨p.zEarlierMember, hE⟩‖ / ‖zeroPoint ⟨p.zLaterMember, hL⟩‖)) ∧
+                (∀ (r : ℕ),
+                    3 < fnPrimeAtRank r →
+                      phaseIncrement ⟨p.zLaterMember, hL⟩ r = rZeroHeight p.zLaterMember * rPrimeGapLogRatio r ∧
+                        pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeSuccessor r) /
+                              pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeAtRank r) =
+                            Real.exp ((rZeroRadialPosition p.zLaterMember - 1 / 2) * rPrimeGapLogRatio r) ∧
+                          classFloor (eventClass r) ≤ nPrimeGap r) ∧
+                  (radialFactor ⟨p.zLaterMember, hL⟩ = 1 ↔ rZeroRadialPosition p.zLaterMember = 1 / 2)
+hNonpos : windowDrift ⟨p.zLaterMember, hL⟩ r 1 ≤ 0
+hTele : windowDrift ⟨p.zLaterMember, hL⟩ r 1 = (rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ - 1 / 2) * gapBudget r 1
+hImposed :
+  ∀ {x : ℝ},
+    1 < x →
+      nontrivialZeroResidueTerm x (memberIndex ⟨p.zLaterMember, hL⟩) =
+        smoothedRemainder x - othersSum ⟨p.zLaterMember, hL⟩ x
+hSync : ∀ (I : PrimeGapInterval), localArithmeticTarget I = ∑' (ρ : ExplicitIndex), smoothedLocalContribution ρ I
+hBudget : 0 < gapBudget r 1
+⊢ windowDrift ⟨p.zLaterMember, hL⟩ r 1 = 0
+experiments/E351_GapDemandStability/lean/ProbeE351_GapDemand.lean:37:2: error: unsolved goals
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+hDepartStable : WindowStable ⟨p.zEarlierMember, hE⟩
+hProfile :
+  mirrorMember ⟨p.zEarlierMember, hE⟩ = ⟨p.zEarlierMember, hE⟩ ∧
+    zeroPoint ⟨p.zEarlierMember, hE⟩ = 1 - (starRingEnd ℂ) (zeroPoint ⟨p.zEarlierMember, hE⟩) ∧
+      rZeroRadialPosition p.zLaterMember ≤ 1 / 2 ∧
+        (nZeroSourceIndex p.zLaterMember = nZeroSourceIndex p.zEarlierMember + 1 ∧
+            expectedMinimumPrime ⟨p.zEarlierMember, hE⟩ = occurrence ⟨p.zLaterMember, hL⟩ ∧
+              towerPitch ⟨p.zLaterMember, hL⟩ < towerPitch ⟨p.zEarlierMember, hE⟩ ∧
+                linePhase (rZeroHeight p.zLaterMember) ≤ (towerMotionOf ⟨p.zLaterMember, hL⟩).phase ∧
+                  (towerMotionOf ⟨p.zLaterMember, hL⟩).phase - linePhase (rZeroHeight p.zLaterMember) <
+                      1 / (2 * rZeroHeight p.zLaterMember) ∧
+                    1 ≤ radialFactor ⟨p.zLaterMember, hL⟩ ∧
+                      ∀ (k : ℤ),
+                        contactMinusAt ⟨p.zLaterMember, hL⟩ k =
+                          lineContact (rZeroHeight p.zLaterMember) k * radialFactor ⟨p.zLaterMember, hL⟩) ∧
+          (occurrence ⟨p.zLaterMember, hL⟩ = expectedMinimumPrime ⟨p.zEarlierMember, hE⟩ ∧
+              Nat.Prime (occurrence ⟨p.zLaterMember, hL⟩) ∧
+                ArithmeticFunction.vonMangoldt (occurrence ⟨p.zLaterMember, hL⟩) =
+                    Real.log ↑(occurrence ⟨p.zLaterMember, hL⟩) ∧
+                  occurrencePosition ⟨p.zLaterMember, hL⟩ - occurrencePosition ⟨p.zEarlierMember, hE⟩ =
+                    raccordShift ⟨p.zEarlierMember, hE⟩ ⟨p.zLaterMember, hL⟩ +
+                      rZeroHeight p.zEarlierMember * rPrimeGapLogRatio (nZeroSourceIndex p.zEarlierMember)) ∧
+            (∀ (k : ℤ),
+                contactMinusAt ⟨p.zLaterMember, hL⟩ k =
+                    Real.exp
+                      ((Real.arctan (rZeroHeight p.zLaterMember / rZeroRadialPosition p.zLaterMember) + ↑k * Real.pi) /
+                        rZeroHeight p.zLaterMember) ∧
+                  Real.log (contactMinusAt ⟨p.zLaterMember, hL⟩ (k + 1)) -
+                      Real.log (contactMinusAt ⟨p.zLaterMember, hL⟩ k) =
+                    Real.pi / rZeroHeight p.zLaterMember) ∧
+              (∀ (x : ℝ),
+                  0 < x →
+                    pairAmplitude ⟨p.zEarlierMember, hE⟩ x = 2 / √(1 / 4 + rZeroHeight p.zEarlierMember ^ 2) ∧
+                      pairAmplitude ⟨p.zEarlierMember, hE⟩ x =
+                          2 *
+                            (towerPitch ⟨p.zEarlierMember, hE⟩ /
+                              √(Real.pi ^ 2 + towerPitch ⟨p.zEarlierMember, hE⟩ ^ 2 / 4)) ∧
+                        pairAmplitude ⟨p.zLaterMember, hL⟩ x / pairAmplitude ⟨p.zEarlierMember, hE⟩ x =
+                          x ^ (rZeroRadialPosition p.zLaterMember - 1 / 2) *
+                            (‖zeroPoint ⟨p.zEarlierMember, hE⟩‖ / ‖zeroPoint ⟨p.zLaterMember, hL⟩‖)) ∧
+                (∀ (r : ℕ),
+                    3 < fnPrimeAtRank r →
+                      phaseIncrement ⟨p.zLaterMember, hL⟩ r = rZeroHeight p.zLaterMember * rPrimeGapLogRatio r ∧
+                        pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeSuccessor r) /
+                              pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeAtRank r) =
+                            Real.exp ((rZeroRadialPosition p.zLaterMember - 1 / 2) * rPrimeGapLogRatio r) ∧
+                          classFloor (eventClass r) ≤ nPrimeGap r) ∧
+                  (radialFactor ⟨p.zLaterMember, hL⟩ = 1 ↔ rZeroRadialPosition p.zLaterMember = 1 / 2)
+a m : ℕ
+hDepart : windowDrift ⟨p.zEarlierMember, hE⟩ a m = 0
+hNonpos : windowDrift ⟨p.zLaterMember, hL⟩ a m ≤ 0
+⊢ windowDrift ⟨p.zLaterMember, hL⟩ a m = 0
+experiments/E351_GapDemandStability/lean/ProbeE351_GapDemand.lean:50:2: error: unsolved goals
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+r : ℕ
+hDrift :
+  ‖smoothedRemainder ↑(fnPrimeSuccessor r) - othersSum ⟨p.zLaterMember, hL⟩ ↑(fnPrimeSuccessor r)‖ /
+        ‖smoothedRemainder ↑(fnPrimeAtRank r) - othersSum ⟨p.zLaterMember, hL⟩ ↑(fnPrimeAtRank r)‖ =
+      Real.exp (rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ * rPrimeGapLogRatio r) ∧
+    pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeSuccessor r) / pairAmplitude ⟨p.zLaterMember, hL⟩ ↑(fnPrimeAtRank r) =
+      Real.exp ((rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ - 1 / 2) * rPrimeGapLogRatio r)
+hle : rZeroRadialPosition p.zLaterMember ≤ 1 / 2
+⊢ Real.exp (rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ * rPrimeGapLogRatio r) = Real.exp (1 / 2 * rPrimeGapLogRatio r)
+experiments/E351_GapDemandStability/lean/ProbeE351_GapDemand.lean:62:2: error: unsolved goals
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+r : ℕ
+hNonpos : windowDrift ⟨p.zLaterMember, hL⟩ r 1 ≤ 0
+hBudget : 0 < gapBudget r 1
+hle : rZeroRadialPosition p.zLaterMember ≤ 1 / 2
+⊢ 0 ≤ (rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ - 1 / 2) * gapBudget r 1
+experiments/E351_GapDemandStability/lean/ProbeE351_GapDemand.lean:75:2: error: unsolved goals
+p : TZeroPassage
+hE : 0 < rZeroHeight p.zEarlierMember
+hV : VerticalPassage p
+hOn : rZeroRadialPosition p.zEarlierMember = 1 / 2
+hHist : ∀ (w : TrueZero), PZeroMemberPrecedes (↑w) p.zLaterMember → rZeroRadialPosition ↑w = 1 / 2
+hL : 0 < rZeroHeight p.zLaterMember
+I : PrimeGapInterval
+hDemand : gapDemand I = ∑' (ρ : ExplicitIndex), smoothedLocalContribution ρ I
+hResidual :
+  ∀ (s : Finset ExplicitIndex), localReconstructionResidual s I = ∑' (ρ : ↑(↑s)ᶜ), smoothedLocalContribution (↑ρ) I
+hNonpos : windowDrift ⟨p.zLaterMember, hL⟩ I.rank 1 ≤ 0
+⊢ (rZeroRadialPosition ↑⟨p.zLaterMember, hL⟩ - 1 / 2) * gapBudget I.rank 1 = 0

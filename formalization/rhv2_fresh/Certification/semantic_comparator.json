@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Certification.SemanticChallenge",
+  "solution_module": "Certification.SemanticSolution",
+  "theorem_names": [
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_tower_contacts_and_cell",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_tower_contacts_recover_same_member",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_terminalCell_uniquePrime_contract",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_centralPrime_isPrime",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_centralPrime_in_terminalCell",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_zetaZeros_reconstructPrimeHistory",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_order_contract",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_neighbourhood_contract",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_nullity_contract",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_passageCorrespondence_from_exact_relations",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_preservedPassage_hasSuccessivePrimes",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_preservedPassage_isNonNull",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_preservedPassage_hasPositiveHeightGap",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_offZero_impossible",
+    "RHV2Fresh.CertificationSemanticFinal.comparator_semantic_final_RH_from_exact_passage_relations"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

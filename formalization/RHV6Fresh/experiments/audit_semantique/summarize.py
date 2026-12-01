@@ -1,5 +1,5 @@
 import json,re,os,collections
-F='/opt/NeuroSymbolicModel/formalization'; A=F+'/RHV6Fresh/experiments/audit_semantique'; D=A+'/data'
+F='/opt/workspace/formalization'; A=F+'/RHV6Fresh/experiments/audit_semantique'; D=A+'/data'
 P=['RHV6Fresh','rhv3_lean','rhv2_fresh','rhv4_lean','RHV5Fresh','rh_gap_criterion']
 br={l.split()[0]:l.strip() for l in open(D+'/build_results.txt') if 'exit=' in l}
 gc=json.load(open(D+'/grepcounts.json')) if os.path.exists(D+'/grepcounts.json') else {}

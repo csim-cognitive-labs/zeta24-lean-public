@@ -54,3 +54,11 @@ Chaîne exacte jusqu'à `RHV6Fresh.lean` (la bibliothèque principale, cible `RH
 ## 5. Précision sur les noms dans les audits historiques
 
 Les noms « zeta23 », « Zeta23 », « Zeta23Port » et « anthropics/formal-math » qui apparaissent dans les audits et les documents historiques de ce dépôt désignent cette dépendance tierce (section 1) et rien d'autre. L'auteur ne revendique aucun droit sur elle.
+
+## 6. plotly.js
+
+Les deux fichiers `plotly.min.js` des dossiers `experiments/E302_*/figures/` et `E303_*/figures/` sont des copies non modifiées de plotly.js (licence MIT, Copyright Plotly, Inc.), en-tête de licence conservé. Ils ne sont pas couverts par la licence de ce dépôt.
+
+## 7. Preuve externe de l'hypothèse de Riemann
+
+Le paquet `formalization/RHClosure/` dépend de `https://github.com/lsernau/grh-lean` (commit `72fead10`, Apache 2.0, Copyright Anthropic, PBC), réécriture courte de la preuve de Levent Alpöge avec Claude, sans l'inclure. `Bridge/StepD.lean` reprend quelques lignes de preuve de son `New.grh` ; l'en-tête du fichier le dit.

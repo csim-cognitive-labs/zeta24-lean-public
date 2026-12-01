@@ -1,5 +1,5 @@
 import subprocess,sys,re,os,json
-F='/opt/NeuroSymbolicModel/formalization'
+F='/opt/workspace/formalization'
 A=F+'/RHV6Fresh/experiments/audit_semantique'; D=A+'/data'
 p=sys.argv[1]
 OWN={'RHV6Fresh':'RHV6Fresh,RHV6Demonstration','rhv3_lean':'RHV3Lean,Certification','rhv2_fresh':'RHV2Fresh,Certification',

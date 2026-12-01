@@ -1,0 +1,64 @@
+{
+ "checks_pass": 11,
+ "checks_fail": 0,
+ "gaps": 168,
+ "runtime_s": 3.3,
+ "scope": "ON authentique écart par écart ; contrôle OFF = remplacement hypothétique de ρ₁ dans la famille authentique, pas un zéro authentique",
+ "checks": [
+  {
+   "name": "exact_gap_contribution_keeps_beta",
+   "result": "PASS",
+   "detail": "Δb_ρ(écart) = −2∫ t^(β−1) cos(T log t)/log t dt pour β = 1/4, 1/2, 3/4 (écart max 8.1e-15) : facteur radial t^(β−1) conservé"
+  },
+  {
+   "name": "gap_contribution_reads_beta",
+   "result": "PASS",
+   "detail": "∂Δb₁/∂β ≠ 0 sur 168/168 écarts (min 4.71e-04)"
+  },
+  {
+   "name": "each_tower_present_on_every_gap",
+   "result": "PASS",
+   "detail": "chaque Tour ON apporte une contribution non nulle sur chacun des 168 écarts"
+  },
+  {
+   "name": "gap_interiors_followed_5000",
+   "result": "PASS",
+   "detail": "intérieurs : |résidu| ≤ échelle de Gibbs Σ_e w_e/(πT_N|log x − log e|) aux deux bords sur 168/168 écarts (rapport max 0.70) ; |résidu| médian 6.3e-02 contre |demande| médiane 0.769 ; signe suivi sur 100 % des écarts"
+  },
+  {
+   "name": "jumps_restart_5000",
+   "result": "PASS",
+   "detail": "sauts (redémarrage en chaque premier) : |résidu| ≤ échelle de Gibbs Σ_e w_e/(πT_N|log x − log e|) aux deux bords sur 168/168 ; demande médiane 0.835"
+  },
+  {
+   "name": "per_gap_residual_shrinks_with_N_every_band",
+   "result": "PASS",
+   "detail": "[2,30[ N=1000/2000/5000 : 5.3e-03/2.8e-03/5.1e-04 ; [30,100[ N=1000/2000/5000 : 2.6e-02/1.4e-02/3.9e-03 ; [100,300[ N=1000/2000/5000 : 1.2e-01/5.8e-02/3.1e-02 ; [300,1001[ N=1000/2000/5000 : 3.3e-01/1.5e-01/1.0e-01"
+  },
+  {
+   "name": "per_gap_residual_decreases_with_N",
+   "result": "PASS",
+   "detail": "résidu médian intérieurs 3/300/5000 : 7.340e-01 → 5.373e-01 → 6.344e-02 ; sauts : 8.292e-01 → 5.555e-01 → 6.150e-02"
+  },
+  {
+   "name": "off_replacement_d0.05_never_restored",
+   "result": "PASS",
+   "detail": "d = 0.05 : défaut du remplacement non nul sur 168/168 intérieurs et 168/168 sauts (résidu limite = −défaut ; ON : résidu limite 0) ; déjà plus grand que le résidu de troncature ON à 5000 zéros sur 10 % des intérieurs, 4 % des sauts ; défaut/contribution propre médiane 0.047, 20 derniers écarts 0.059"
+  },
+  {
+   "name": "off_replacement_d0.1_never_restored",
+   "result": "PASS",
+   "detail": "d = 0.1 : défaut du remplacement non nul sur 168/168 intérieurs et 168/168 sauts (résidu limite = −défaut ; ON : résidu limite 0) ; déjà plus grand que le résidu de troncature ON à 5000 zéros sur 20 % des intérieurs, 11 % des sauts ; défaut/contribution propre médiane 0.191, 20 derniers écarts 0.243"
+  },
+  {
+   "name": "off_replacement_d0.25_never_restored",
+   "result": "PASS",
+   "detail": "d = 0.25 : défaut du remplacement non nul sur 168/168 intérieurs et 168/168 sauts (résidu limite = −défaut ; ON : résidu limite 0) ; déjà plus grand que le résidu de troncature ON à 5000 zéros sur 49 % des intérieurs, 23 % des sauts ; défaut/contribution propre médiane 1.397, 20 derniers écarts 1.853"
+  },
+  {
+   "name": "off_defect_order_d2",
+   "result": "PASS",
+   "detail": "défaut(d = 0,1)/défaut(d = 0,05) médian 4.093 (ordre d², paire paire en d)"
+  }
+ ]
+}

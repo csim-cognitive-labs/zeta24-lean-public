@@ -1,0 +1,23 @@
+[
+ {
+  "id": "V0",
+  "status": "PASS",
+  "detail": "empreinte des criteres predeclares inchangee (a483235506eb3c30...)",
+  "source": "validate.py",
+  "statut_critere": "controle de validation"
+ },
+ {
+  "id": "P6a",
+  "status": "PASS",
+  "detail": "AUDIT_E334_REQUALIFICATION.md present ; couvre C5, J1, J2, C1, C2, C3, C4, C6, v1, v2",
+  "source": "validate.py",
+  "statut_critere": "predeclare"
+ },
+ {
+  "id": "V1",
+  "status": "PASS",
+  "detail": "modes E334 apparies a la reference : 106 hauteurs distinctes pour 106 modes ; hauteurs portant plusieurs modes : [] ; modes a plus de 1e-3 : ",
+  "source": "validate.py",
+  "statut_critere": "controle de validation"
+ }
+]

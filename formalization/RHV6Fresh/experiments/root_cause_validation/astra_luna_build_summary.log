@@ -1,0 +1,25 @@
+52293-warning: RHV6Fresh/Terminal/DemonstrationChain.lean:841:100: This line exceeds the 100 character limit, please shorten it!
+52294-
+52295-Note: This linter can be disabled with `set_option linter.style.longLine false`
+52296:error: RHV6Fresh/Terminal/DemonstrationChain.lean:854:39: unsolved goals
+52297-p : TZeroPassage
+52298-hHMR : HorizontalMirrorRealization p
+52299-hNot : ¬RiemannHypothesis
+--
+52604-warning: RHV6Fresh/Terminal/DemonstrationChain.lean:1057:100: This line exceeds the 100 character limit, please shorten it!
+52605-
+52606-Note: This linter can be disabled with `set_option linter.style.longLine false`
+52607:info: RHV6Fresh/Terminal/DemonstrationChain.lean:1067:0: 'RHV6Fresh.riemannHypothesis_terminal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+52608-info: RHV6Fresh/Terminal/DemonstrationChain.lean:1068:0: 'RHV6Fresh.radius_premise_iff_localRaccord_premise' depends on axioms: [propext, Classical.choice, Quot.sound]
+52609:info: RHV6Fresh/Terminal/DemonstrationChain.lean:1069:0: 'RHV6Fresh.mirror_domination_premise_iff_riemannHypothesis' depends on axioms: [propext,
+52610- sorryAx,
+52611- Classical.choice,
+52612- Quot.sound]
+--
+52698-
+52699-Note: This linter can be disabled with `set_option linter.style.longLine false`
+52700-info: RHV6Fresh/Terminal/DemonstrationChain.lean:1214:0: 'RHV6Fresh.low_zero_after_certified_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+52701:error: Lean exited with code 1
+52702-Some required targets logged failures:
+52703-- RHV6Fresh.Terminal.DemonstrationChain
+52704-error: build failed

@@ -1,0 +1,86 @@
+[
+ {
+  "experiment": "E346",
+  "key": "A.ratio_counting_vs_contact_sensitivity",
+  "old": 3609,
+  "new": 3608.758523999198,
+  "diff": 0.24147600080186749,
+  "justification": "contributions exactes contre contacts ; inchang\u00e9 ; la comparaison porte sur deux objets diff\u00e9rents (C contre B), elle n'est pas une contrainte"
+ },
+ {
+  "experiment": "E346",
+  "key": "B.max_R2_exact",
+  "old": 0.02,
+  "new": 0.02032598023683585,
+  "diff": 0.00032598023683584956,
+  "justification": "apports exacts ; inchang\u00e9 ; conclusion 'aucune loi bilat\u00e9rale' SUSPENDUE (port\u00e9e = cette r\u00e9gression)"
+ },
+ {
+  "experiment": "E346",
+  "key": "C.discriminating_margins",
+  "old": "0/220",
+  "new": "0/220",
+  "diff": "=",
+  "justification": "contacts ; inchang\u00e9 ; port\u00e9e limit\u00e9e aux marges examin\u00e9es"
+ },
+ {
+  "experiment": "E346",
+  "key": "C.min_delta_beta_to_close",
+  "old": 50.70864046241975,
+  "new": 50.70864046241973,
+  "diff": 2.1316282072803006e-14,
+  "justification": "contacts ; E346 ne lisait que la marge vers la Tour suivante ; ici min des deux c\u00f4t\u00e9s (valeur plus petite, m\u00eame verdict : > 1/2)"
+ },
+ {
+  "experiment": "E346",
+  "key": "D.rms_R_gt_5000.W1",
+  "old": 0.011115531818547072,
+  "new": 0.011115531818547072,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E346",
+  "key": "D.rms_R_gt_5000.W16",
+  "old": 0.008689884224680686,
+  "new": 0.008689884224680686,
+  "diff": 0.0,
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E346",
+  "key": "E.regime_I_best",
+  "old": [
+   14.2,
+   0.475
+  ],
+  "new": [
+   14.20000000000001,
+   0.47500000000000014
+  ],
+  "diff": "\u2260",
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E346",
+  "key": "E.regime_II_best",
+  "old": [
+   14.1,
+   0.525
+  ],
+  "new": [
+   14.10000000000001,
+   0.5250000000000001
+  ],
+  "diff": "\u2260",
+  "justification": "contributions exactes ; inchang\u00e9"
+ },
+ {
+  "experiment": "E346",
+  "key": "E.III_levels_Z2_T",
+  "old": 21.0,
+  "new": 21.000000000000018,
+  "diff": 1.7763568394002505e-14,
+  "justification": "contributions exactes ; inchang\u00e9"
+ }
+]

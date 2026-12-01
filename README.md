@@ -4,16 +4,74 @@
 
 > **Public repository: a dated export (15 November 2026) with a fresh history of the private research repository `zeta24-lean`; the selection is documented in `PUBLICATION_SCOPE.md`.** The mentions of "HEAD", commits and logs below refer to the history of the private research repository, which is not reproduced here (the cited hashes therefore cannot be found in the `git log` of this repository).
 
-> **State as of 15 November 2026 (HEAD `4d4114c6`).**
+> **State as of 15 November 2026 (HEAD `4d4114c6`), with the additions of 30 November and 1 December in section 0.**
 > **Update, 30 November 2026.** Levent Alpöge’s Lean proof, released on 20 November, was [independently verified by Lean FRO and Mathlib](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). Zeta24 explores an independent route through Towers and gaps between consecutive primes. Its terminal theorem remains conditional on `ExpectedFrequencyRises`.
 >
 > **Focused review.** [Q475 — an arithmetic constraint at the first shared prime](https://github.com/csim-cognitive-labs/zeta24-lean-public/issues/3).
 >
-> **Status of this export.** The results below describe zeta24 as of 15 November.
+> **Status of this export.** Sections 1 to 8 describe zeta24 as of 15 November. [Section 0](#0-added-on-30-november-2026-all-tests-and-experiments-grammar-towers-local-relations-meeting-point) describes what was added on 30 November and 1 December.
+>
 > **Nothing is assumed**: no axiom declaration and no `sorry` or `admit` in the project's Lean sources (pattern search run on 15 November 2026 in `formalization/RHV6Fresh/RHV6Fresh` and `formalization/rhv3_lean`, excluding `.lake`), and no premise equivalent to RH is used in a theorem presented as unconditional.
 > **What the build compiles.** Build reproduced in THIS public repository on 15 November 2026 (Mathlib dependency pinned to `51e6992efd06126df61a496bebf8f49482a4e129`, Mathlib cache downloaded): `lake update`, `lake exe cache get`, `lake build RHV6Fresh` end with "Build completed successfully (9064 jobs).", `EXIT=0`, from 19:15:15 to 19:49:58 UTC. Full log: `formalization/RHV6Fresh/experiments/audit_semantique/build_public_20261115.txt`. **This green build does not prove RH**: the only theorem whose conclusion is RH, `riemannHypothesis_terminal` (`formalization/RHV6Fresh/RHV6Fresh/Terminal/DemonstrationChain.lean`), takes as a hypothesis the "rise of the expected frequency" (`ExpectedFrequencyRises`), which `expectedFrequencyRises_iff_riemannHypothesis` (same file) proves equivalent to RH. It is therefore conditional, and it is declared as such. Axioms reported by `#print axioms` in this repository (exact output): `'RHV6Fresh.riemannHypothesis_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]` and `'RHV6Fresh.expectedFrequencyRises_iff_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]`: the three standard Lean axioms (propositional extensionality, classical choice, quotients), no `sorryAx`.
 > **What the build does not compile.** The rectangle certificates for ζ at heights 22 and 28 and the checks that depend on them are outside the default target (optional target `RHV6FreshCertificates`, not rebuilt in the log above). The isolated modules written since 29 October for experiments (for example `TentBreakObligation.lean`) are not imported by the root `RHV6Fresh.lean`; they were compiled individually, each with its logs in `attempts/` of the experiment folder.
 > **A documentation discrepancy to be aware of.** `formalization/RHV6Fresh/scripts/status.sh` rereads a log dated 27 October 2026 that still shows a failure; that log is stale (the terminal goal was transformed on 28 October, commit `1c2ef553`). We report the state actually observed, not the one asserted by that script.
+
+## 0. Added on 30 November 2026: all tests and experiments, grammar, Towers, local relations, meeting point
+
+### 0.1 What was added
+
+All tracked experiment and test-driven (TDD) material of the private research repository that was not yet public: the whole of `formalization/RHV6Fresh/experiments/` (including the campaigns earlier than E400), the earlier formalization trees (`formalization/rh_gap_criterion`, `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`), `docs/experiments/` and the other TDD documents of `docs/`. File-by-file list: `PUBLICATION_ADDITION_20261201.tsv`. Not published: `research/`, the internal revision inventory, internal prompts and directives, two campaigns (E377, E378) whose code derives from an unrelated application, and CI workflow files.
+
+Read these archives with the following reservations.
+- They contain negative results, abandoned routes and conclusions later retracted. The list of rejected conclusions in section 5 applies; in particular the E301 conclusions are declared false by the author.
+- Most of them are in French. The older trees were **not rebuilt** in this public copy, and some depend on local paths.
+- Among the added Lean files, one contains `sorry` (`formalization/rhv4_lean/RHV4Lean/Pending/ExperimentalInterMemberPiOverT.lean`, a pending experiment) and two use `native_decide` (`rh_gap_criterion/RhGapCriterion/ScientificRebuild20260828/Constraint{PreludeCoverage99,Registry99}.lean`); no `axiom` declaration was found (pattern search with comments removed). The "no `sorry`" statement of this README covers `RHV6Fresh/RHV6Fresh` and `rhv3_lean` only.
+- In the added copies, a personal e-mail address and name, the names of unrelated applications and local home paths were redacted; the count per file is in the TSV. Two further files are excluded (one of 50 MB or more, one unreadable archive). Local workspace paths were replaced by `/opt/workspace`.
+
+### 0.2 Compiled again on 30 November 2026
+
+The sixteen modules below were compiled in the private research repository, from sources identical to those published here (`lake build`, `EXIT=0` for each); `#print axioms` on the 27 theorems checked returns `propext`, `Classical.choice`, `Quot.sound` only. Logs: `formalization/RHV6Fresh/audits_compilation/E479_*`.
+
+**Grammar of consecutive primes modulo 6** (`formalization/RHV6Fresh/RHV6Fresh/Terminal/GrammarWeightedG4.lean`, `GrammarDwellDecomposition.lean`, `GrammarContactStability.lean`).
+- `weighted_orientation_identity`: for any two-state word and any real weights, the signed balance of the transitions 1→5 and 5→1 is exactly an endpoint term plus an interior term made of the successive weight differences.
+- `weighted_orientation_variation_bound`: this balance is bounded in terms of the endpoint weights and the total variation.
+- `reconstructedBalance_abs_le_one`: along the reconstructed primes the unweighted balance is at most 1 in absolute value; `dwell_decomposition` splits the dwell counts.
+- Scope: these are telescoping and Abel-summation identities. They put no constraint on the radial position β. Transitions between residue classes of consecutive primes were studied by Lemke Oliver and Soundararajan; what is documented here is the Lean formalization and its use in this approach.
+
+**Towers and their contacts** (`TangentialInversion.lean`, `ContactRealValue.lean`, `ContactsFromGapsInversion.lean`, `TowerMeetings.lean`, `PairWordInversion.lean`, `MeetingRegimeFinite.lean`, `BreakMechanismOnLine.lean`).
+- Two consecutive contacts of a Tower, with their index (branch), give its frequency T and radial position β exactly (`tower_of_two_contacts`; see also `inversion_radial`, `two_contacts_height_quantized`); the real value at the contacts alternates in sign (`contactRealValue_alternates`).
+- The "word" of the primes (index of the last contact before each prime) determines the Tower: same word at every prime implies same T and β (`tower_eq_of_same_word`).
+- For a zero and its mirror, the two words are equal at every prime if and only if β = 1/2 (`zero_pair_words_eq_iff`, `arrival_pair_words_dichotomy`).
+- Meetings between two Towers of the same radial position are characterized (`towerMeeting_iff_same_radial`).
+- Two consecutive prime gaps both containing a contact of a given Tower occur only finitely often (`two_consecutive_contacts_finite`); exact amplitude of the break on the line (`line_break_amplitude_exact`).
+
+**Local relations at the shared prime** (`TransportAtSharedPrime.lean`, `PairBreakAtPrime.lean`, `PairBreakOfZero.lean`, `PairMeetingImposition.lean`, `TentBreakObligation.lean`, `CellAreaTent.lean`).
+- The slope jump of the smoothed prime primitive at a prime N is Λ(N) (`vonMangoldt_eq_slope_jump`), and the transport of a pair at the shared prime p is exp(2·(radial shift)·Λ(p)) times a ratio of norms (`pair_transport_exp_vonMangoldt`).
+- For β > 1/2 the ratio of the break amplitudes of a Tower and of its mirror is unbounded (`pair_break_ratio_unbounded`, `zero_pair_term_ratio_unbounded`); when their words are shifted, the sum of their values has the absolute value of the difference of the two moduli (`pair_value_sum_of_shifted_word`).
+- The weight of the break inside the two-cell "tent" kernel is read by the amplitude paid (`break_amplitude_reads_tent`), and a Tower and its mirror have the same weight if and only if β = 1/2 (`pair_breakTentWeight_eq_iff`). `localGrammarTerm_eq_tent_sum` writes the local term as a Λ-weighted tent sum minus an area (classified auxiliary by the author, §19.108).
+
+### 0.3 Search for the constraint at the meeting point: open
+
+The question (Q475) is which new arithmetic constraint the exact reconstruction of a gap between consecutive primes imposes on a first off-line Tower, that its contacts and those of its mirror cannot satisfy. Audit `formalization/RHV6Fresh/experiments/E475_SharedPrimeObligation/AUDIT_20261114.md`: the obligations actually derived from the reconstruction (gap identity, no finite family closes a gap, one prime per meeting cell, exact price of the pair) are satisfied by every family, the off-line pair included. The two predicates the pair violates (constant relative amplitude at meetings, rise of the expected frequency) are not derived from the reconstruction. **The missing link between the two is not proved.** Measurements E475 to E477 ended with verdict B and no new theorem for E477.
+
+### 0.4 Relation to the proof by Alpöge and Claude (updated 1 December 2026)
+
+The Lean proof of the Riemann Hypothesis released on 20 November 2026 by Levent Alpöge, with Claude, is **not part of this project and not included here**. **The Riemann Hypothesis is not proved by this project.** We checked its compact rewriting [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) (Apache 2.0, commit `72fead10`): `lake build` `EXIT=0` on our machine, the five main theorems depend on the three standard axioms only, and `riemannHypothesis` has Mathlib's type `RiemannHypothesis`. Their independent verifier was not run by us.
+
+**Composition inside a single kernel (done).** The package `formalization/RHClosure/` (Lean 4.35, depending on their package) contains a ported copy of our 559 modules and four bridge files:
+- `Bridge/StepA.lean`, `StepB.lean`: every zero of ζ in the strip is on the line; no off-line carrier (`RHClosure.no_off_carrier`). The second is the Riemann Hypothesis restated on our objects.
+- `Bridge/StepC.lean`: the external theorem is applied to each of our 86 statements of the form "… ↔ RiemannHypothesis" (`RHFermeture.*`, list in `logs/H4c_enonces.json`). All 86 depend on the three standard axioms. 42 have no remaining hypothesis; 31 are universal statements whose conditions are part of the statement; 11 keep the anchoring hypothesis on the first zero; 2 keep `DemandBoundedAtMeetings` and remain conditional. Each is a one-line application of an equivalence.
+- `Bridge/StepD.lean` (E482): the contradiction under an off-line carrier written as two separate inequalities on one quantity, following their method: their ceiling on their prime sum (`classCeiling`, from `eventually_primeError_le_rpow`), the contrapositive of their Landau-type criterion (`not_classCeiling_of_zero`), and our carrier with its mirror (`OffCarrier_mirror_zero`), giving `no_off_carrier_by_ceiling_and_excess`. A compiled check confirms that none of these depends on `New.grh`, `riemannHypothesis` or `RiemannHypothesis`.
+
+Porting from Lean 4.33 to 4.35 changed lemma names, imports and a few proof lines, and renamed one definition (`nabla`); no statement was changed. Ten build attempts were needed for the port and six for `StepC`; all logs are in `formalization/RHClosure/logs/`. To rebuild, clone `lsernau/grh-lean` and set its path in `lakefile.toml`.
+
+**Scale window on our objects (E480, E481; isolated modules `ScaleWindowObligation.lean`, `ScaleWindowAtRaccord.lean`).** Compiled: the term of an off-line pair exceeds `x^θ` at a point of every window `[Y, Y^(3/2)]` under three explicit bounds on `Y` (`pair_excess_in_window_explicit`), also from the first shared prime on the mirror of an off-line carrier (`OffCarrier.mirror_excess_from_sharedPrime`). **Not proved:** the excess for the full sum over all zeros (`CarrierForcesWindowExcess`) and the ceiling (`WindowCeiling`), which has the strength of the Riemann Hypothesis; the final statements there are conditional and are not a reduction.
+
+**What this does and does not establish.**
+- With the external proof, all our statements equivalent to RH are closed in one kernel. **The closure is theirs**: the quantity compared, the ceiling and the criterion are their theorems. Our part is the carrier, the mirror, the equivalences and the assembly. Nothing here shortens, generalizes or strengthens their proof.
+- By our own local route (Towers and meetings), **nothing is closed**. No Tower quantity enters the comparison of E482, and question Q475 (section 0.3) remains open.
+
+Pre-registrations and results: `formalization/RHV6Fresh/PREENREGISTREMENT_E478_*.md`, `PREENREGISTREMENT_E480_*.md`, `_E481_*.md`, `_E482_*.md`, `RESULTATS_E478_20261130.md`, `RESULTATS_E480_20261130.md`, `RESULTATS_E481_20261130.md`, `RESULTATS_E482_20261130.md` (in French); logs `audits_compilation/E478_*` to `E481_*`.
 
 ## 1. Ownership and repository
 
@@ -53,7 +111,7 @@ The assistants executed, compiled, measured and recorded under the author's dire
 
 **Hierarchy.** The compiled theorem comes first; the numerical twin is used to measure, never to conclude; in case of conflict between a text and a compiled theorem, the theorem prevails.
 
-**Author's orders in force** (sources: `CONTRIBUTING.md`, the three master documents `RHV6final_STRATEGIE_*.md` (in French), in particular the semantic master document, handover `formalization/RHV6Fresh/HANDOVER_20261107_LIGNE.md` (in French)):
+**Author's orders in force** (sources: `CONTRIBUTING.md`, the three English master documents `formalization/RHV6Fresh/MASTER_SEMANTIC.md`, `MASTER_MATHEMATICAL.md` and `MASTER_LEAN.md` (current state and latest attempt only; the complete French masters `RHV6final_STRATEGIE_*.md` keep the full research history), in particular the semantic master document, handover `formalization/RHV6Fresh/HANDOVER_20261107_LIGNE.md` (in French)):
 - the contacts of a Tower read the radial position β, through the compiled tangential formulas; an interval of contacts is defined by the frequency AND the amplitude (§19.63, rectified on 4 and 7 November);
 - a Tower is never tied to the exact position of a prime: the intervals between contacts are partial remainders of gaps, reconstructed collectively (§19.51, 6 November);
 - the useful range for the arrival is β ≤ 1/2, never "every β in the open interval (0,1)" (§19.76);
@@ -125,7 +183,7 @@ The author opens this project and invites anyone who wishes to continue it.
 - to propose new arithmetic constraints at the shared prime;
 - to report any error, including errors of vocabulary or of scope.
 
-**How to contribute.** Read `CONTRIBUTING.md` and the master documents (`RHV6final_STRATEGIE_*.md`, in French), in particular the semantic master document (`formalization/RHV6Fresh/RHV6final_STRATEGIE_SEMANTIQUE.md`, in French, especially §19.98 to §19.111). Rules: no `sorry`, no `admit`, no added axiom; `lake build RHV6Fresh` must stay green; pre-register (commit) the hypotheses and thresholds before compiling or running; provide a deterministic twin for every figure; never present a conditional statement as unconditional. Open an issue or a pull request on the repository, citing the author (Charles S.). Contributions are subject to the terms of `COPYRIGHT.md`. We promise no proof.
+**How to contribute.** Read `CONTRIBUTING.md` and the English master documents (`MASTER_SEMANTIC.md`, `MASTER_MATHEMATICAL.md`, `MASTER_LEAN.md` in `formalization/RHV6Fresh/`; the full French history is in `RHV6final_STRATEGIE_*.md`), in particular the semantic master document (`formalization/RHV6Fresh/RHV6final_STRATEGIE_SEMANTIQUE.md`, in French, especially §19.98 to §19.111). Rules: no `sorry`, no `admit`, no added axiom; `lake build RHV6Fresh` must stay green; pre-register (commit) the hypotheses and thresholds before compiling or running; provide a deterministic twin for every figure; never present a conditional statement as unconditional. Open an issue or a pull request on the repository, citing the author (Charles S.). Contributions are subject to the terms of `COPYRIGHT.md`. We promise no proof.
 
 ## 7. Reproducing
 
@@ -163,10 +221,10 @@ formalization/
       Zeta23Port (134)             code tiers (Apache 2.0), voir THIRD_PARTY_NOTICES.md
       PNTPort (9)                  code tiers (Apache 2.0), voir THIRD_PARTY_NOTICES.md
       Tower (7), Direct (7), Voyage (3), Grammar (2), Foundation (2), RhGapPort (1)
-    experiments/                   expériences E400 à E477 (70 dossiers), audit_semantique/ (sans son data/), data/ (< 1 Mo, plus les zéros d'Odlyzko)
+    experiments/                   toutes les expériences et tous les TDD (depuis le 30/11), data/ (dont les zéros d'Odlyzko)
     scripts/                       status.sh, goal_dependencies.py, raccord_check.py
     audits_compilation/            journaux de compilation
-    RHV6final_STRATEGIE_{SEMANTIQUE,MATHEMATIQUE,LEAN}.md   les trois maîtres
+    MASTER_{SEMANTIC,MATHEMATICAL,LEAN}.md   English master documents (current state); RHV6final_STRATEGIE_*.md = full French history
     HANDOVER_20261107_LIGNE.md     passation (§1 à §36)
     AUDIT_*.md                     audits de ce dossier
 docs/ANNONCE_PUBLICATION_20261115.md   annonce de publication
@@ -174,7 +232,7 @@ README.md, COPYRIGHT.md, LICENSE, THIRD_PARTY_NOTICES.md, CONTRIBUTING.md, CITAT
 ```
 (The annotations in the tree above are in French. Translation, line by line: ζ foundations, counting, certificates; pinned Mathlib dependency / active build; `RHV6Fresh.lean` and `RHV6FreshCertificates.lean` at the root / library code / terminal chain and results modules (including `DemonstrationChain.lean`) / third-party code (Apache 2.0), see `THIRD_PARTY_NOTICES.md` (twice) / experiments E400 to E477 (70 folders), `audit_semantique/` (without its `data/`), `data/` (< 1 MB, plus the Odlyzko zeros) / compilation logs / the three master documents / handover (§1 to §36) / audits of this folder / publication announcement.)
 
-What is not in this repository (the bases `rhv2_fresh`, `rhv4_lean`, `RHV5Fresh`, `rh_gap_criterion`, experiments earlier than E400, `research/`, `validation/`, `src/`, earlier `docs/`, the internal working log) remains in the private research repository and can be provided on request; see `PUBLICATION_SCOPE.md`.
+Since 30 November the experiments earlier than E400 and the earlier formalization trees are also here (section 0). Still private: `research/`, `validation/`, `src/`, root `scripts/` and `tests/`, most of `docs/`, and the internal working log; see `PUBLICATION_SCOPE.md`.
 
 ---
 
@@ -248,7 +306,7 @@ These nine trials compile individually according to the logs of `authentic_trans
 
 ## A3. Experiment registry: documented objectives and results
 
-The full registry of the **107 folders** of `formalization/RHV6Fresh/experiments/` (in the private research repository; the public repository contains only the selection E400–E477) is organized below by waves; the reports of each folder remain the source of details, figures and any rectifications.
+The full registry of the **107 folders** of `formalization/RHV6Fresh/experiments/` (in this repository since 30 November, except E377 and E378; section 0) is organized below by waves; the reports of each folder remain the source of details, figures and any rectifications.
 
 | Series | Common aim | Results and reservations |
 |---|---|---|
@@ -269,7 +327,7 @@ The full registry of the **107 folders** of `formalization/RHV6Fresh/experiments
 | E2M (24 October) | Superposition of zeros and primes | 2,001,052 ordinates; 1,912,998 height intervals without transition and 88,055 transitions on the raw axis; **causal mapping retracted**. |
 | Authentic transport (25 October) | Homogeneous/affine/energy/absorption/mirror transports | A1–A9 are conditional or counter-models; zero new closure. |
 
-The **190 direct subfolders of `research/`** archive the historical campaigns (E44, `tour10*`, retrospectives and proofs of concept). The **38 families of `validation/`** check P4/zeta, KVM8, alignments and ablations. Their original READMEs remain available and their results are not converted into theorems by this consolidation.
+The **190 direct subfolders of `research/`** (private research repository, not published) archive the historical campaigns (E44, `tour10*`, retrospectives and proofs of concept). The **38 families of `validation/`** check P4/zeta, KVM8, alignments and ablations. Their original READMEs remain available and their results are not converted into theorems by this consolidation.
 
 ### Index of experiment sets
 

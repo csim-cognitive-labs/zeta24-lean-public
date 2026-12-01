@@ -1,0 +1,12 @@
+RhGap.primeGrammarChannelContinuation (s : ℂ) : ℂ
+RhGap.analyticAt_primePowerCorrectionTerm {s : ℂ} (hs : 1 / 2 < s.re) :
+  AnalyticAt ℂ (fun z => z * RhGap.primePowerCorrectionMellin z) s
+RhGap.meromorphicAt_primeGrammarChannelContinuation {s : ℂ} (hs : 1 / 2 < s.re) :
+  MeromorphicAt RhGap.primeGrammarChannelContinuation s
+RhGap.meromorphicOrderAt_primeGrammarChannelContinuation_zero {ρ : ℂ} (hρ : riemannZeta ρ = 0) (hre : 1 / 2 < ρ.re) :
+  meromorphicOrderAt RhGap.primeGrammarChannelContinuation ρ = ↑(-1)
+'RhGap.analyticAt_primePowerCorrectionTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.meromorphicAt_primeGrammarChannelContinuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RhGap.meromorphicOrderAt_primeGrammarChannelContinuation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
