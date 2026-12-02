@@ -1,0 +1,33 @@
+start 2026-12-02T05:36:16+00:00
+⚠ [9047/9047] Built Bridge.StepY (105s)
+warning: Bridge/StepY.lean:22:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepY.lean:22:6: Unused tactic linter: `field_simp` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepY.lean:54:36: Variable name `hφ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hφ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Bridge/StepY.lean:67:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepY.lean:68:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepY.lean:67:8: Unused tactic linter: `(rw [← Real.rpow_natCast, ← Real.rpow_mul hx0.le]; congr 1; norm_num; ring)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepY.lean:68:8: Unused tactic linter: `(rw [mul_comm, Real.rpow_mul hx0.le]; norm_num)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Bridge/StepY.lean:101:0: 'RHClosure.two_scale_remainder_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/StepY.lean:102:0: 'RHClosure.two_scale_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/StepY.lean:103:0: 'RHClosure.budget_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/StepY.lean:104:0: 'RHClosure.exponent_closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/StepY.lean:105:0: 'RHClosure.two_scale_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9047 jobs).
+E494Y essai1 EXIT=0 2026-12-02T05:38:31+00:00
