@@ -1,0 +1,14 @@
+start 2026-12-03T16:03:47+00:00
+✖ [9047/9047] Building Bridge.StepAH (12s)
+trace: .> LEAN_PATH=/home/user/external/grh-lean/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/build/lib/lean:/home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean /home/user/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/user/zeta24-lean/formalization/RHClosure/Bridge/StepAH.lean -o /home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean/Bridge/StepAH.olean -i /home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean/Bridge/StepAH.ilean -c /home/user/zeta24-lean/formalization/RHClosure/.lake/build/ir/Bridge/StepAH.c --setup /home/user/zeta24-lean/formalization/RHClosure/.lake/build/ir/Bridge/StepAH.setup.json --json
+error: Bridge/StepAH.lean:134:4: Type mismatch
+  lt_of_le_of_lt (le_max_left ?m.737 ?m.738) (lt_add_one (max ?m.737 ?m.738))
+has type
+  ?m.737 < max ?m.737 ?m.738 + 1
+but is expected to have type
+  max σc c + 1 ∈ Ioi σc
+info: Bridge/StepAH.lean:291:0: 'RHClosure.landau_one_sided' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Bridge.StepAH
+error: build failed
+E498AH essai1 EXIT=1 2026-12-03T16:04:11+00:00

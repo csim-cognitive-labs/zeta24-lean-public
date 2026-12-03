@@ -1,0 +1,25 @@
+start 2026-12-03T16:08:01+00:00
+⚠ [9047/9047] Built Bridge.StepAI (11s)
+warning: Bridge/StepAI.lean:70:92: Variable name `hac` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hac
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Bridge/StepAI.lean:83:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAI.lean:251:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAI.lean:83:8: Unused tactic linter: `exact hg.mul (Real.measurable_exp.comp (measurable_const.mul measurable_id))` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAI.lean:251:10: Unused tactic linter: `exact
+  continuous_const.mul
+    (((continuous_const.mul hc0).pow n).mul (Real.continuous_exp.comp (continuous_const.mul hc0)))` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Bridge/StepAI.lean:291:0: 'RHClosure.landau_one_sided_own' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9047 jobs).
+E499AI essai1 EXIT=0 2026-12-03T16:08:25+00:00
