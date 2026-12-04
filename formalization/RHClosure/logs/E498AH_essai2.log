@@ -1,0 +1,150 @@
+start 2026-12-03T16:04:17+00:00
+✖ [9047/9047] Building Bridge.StepAH (11s)
+trace: .> LEAN_PATH=/home/user/external/grh-lean/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/home/user/external/grh-lean/grh-compact/.lake/build/lib/lean:/home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean /home/user/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/user/zeta24-lean/formalization/RHClosure/Bridge/StepAH.lean -o /home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean/Bridge/StepAH.olean -i /home/user/zeta24-lean/formalization/RHClosure/.lake/build/lib/lean/Bridge/StepAH.ilean -c /home/user/zeta24-lean/formalization/RHClosure/.lake/build/ir/Bridge/StepAH.c --setup /home/user/zeta24-lean/formalization/RHClosure/.lake/build/ir/Bridge/StepAH.setup.json --json
+error: Bridge/StepAH.lean:184:27: Application type mismatch: The argument
+  Eventually.of_forall fun n ↦ ?m.1698
+has type
+  ∀ᶠ (x : ?m.1694) in ?m.1696, ?m.1695 x
+but is expected to have type
+  ∃ᶠ (x : ℕ) in atTop, G ↑(σ₁ + 1 / (↑x + 1)) = complexMGF negAbs (dens g) ↑(σ₁ + 1 / (↑x + 1))
+in the application
+  Tendsto.frequently hseq (Eventually.of_forall fun n ↦ ?m.1698)
+error: Bridge/StepAH.lean:185:4: No goals to be solved
+info: Bridge/StepAH.lean:207:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Bridge/StepAH.lean:203:66: unsolved goals
+g : ℝ → ℝ
+hg : Measurable g
+h0 : ∀ (v : ℝ), 0 ≤ g v
+a c : ℝ
+hac : a ≤ c
+hint : ∀ (σ : ℝ), c < σ → IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+G : ℂ → ℂ
+hG : ∀ (σ : ℝ), a < σ → AnalyticAt ℂ G ↑σ
+heq : ∀ (σ : ℝ), c < σ → G ↑σ = ↑(∫ (v : ℝ) in Ioi 0, g v * Real.exp (-σ * v))
+S : Set ℝ
+hS : ∀ (σ : ℝ), σ ∈ S ↔ IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+hmeas : ∀ (σ : ℝ), Measurable fun v ↦ g v * Real.exp (-σ * v)
+hmono : ∀ s ∈ S, ∀ (τ : ℝ), s ≤ τ → τ ∈ S
+hcon : ¬∀ (σ : ℝ), a < σ → IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+σ₀ : ℝ
+haσ₀ : a < σ₀
+hσ₀ : ¬IntegrableOn (fun v ↦ g v * Real.exp (-σ₀ * v)) (Ioi 0) ℙ
+hne : S.Nonempty
+hlow : ∀ s ∈ S, σ₀ < s
+hbdd : BddBelow S
+σc : ℝ
+hσc : σc = sInf S
+hσc_ge : σ₀ ≤ σc
+haσc : a < σc
+hIoi : ∀ (σ : ℝ), σc < σ → σ ∈ S
+hI : ∀ (σ : ℝ), σ ∈ integrableExpSet negAbs (dens g) ↔ σ ∈ S
+hsub : Ioi σc ⊆ interior (integrableExpSet negAbs (dens g))
+hFan : ∀ (z : ℂ), σc < z.re → AnalyticAt ℂ (complexMGF negAbs (dens g)) z
+hGF : ∀ (t : ℝ), c < t → G ↑t = complexMGF negAbs (dens g) ↑t
+hfan : AnalyticOnNhd ℝ (fun t ↦ G ↑t) (Ioi σc)
+hhan : AnalyticOnNhd ℝ (fun t ↦ complexMGF negAbs (dens g) ↑t) (Ioi σc)
+hz₀ : max σc c + 1 ∈ Ioi σc
+hfreq0 : ∃ᶠ (t : ℝ) in 𝓝[≠] (max σc c + 1), (fun t ↦ G ↑t) t = (fun t ↦ complexMGF negAbs (dens g) ↑t) t
+hEq : EqOn (fun t ↦ G ↑t) (fun t ↦ complexMGF negAbs (dens g) ↑t) (Ioi σc)
+r : ℝ
+hr : r > 0
+hball : ∀ y ∈ Metric.ball (↑σc) r, AnalyticAt ℂ G y
+σ₁ : ℝ
+hσ₁ : σ₁ = σc + r / 4
+σ₂ : ℝ
+hσ₂ : σ₂ = σc - r / 4
+hd1 : dist ↑σ₁ ↑σc = r / 4
+hballsub : Metric.ball (↑σ₁) (3 * r / 4) ⊆ Metric.ball (↑σc) r
+hdiff : DifferentiableOn ℂ G (Metric.ball (↑σ₁) (3 * r / 4))
+hσ₂mem : ↑σ₂ ∈ Metric.ball (↑σ₁) (3 * r / 4)
+hT : HasSum (fun n ↦ (↑n.factorial)⁻¹ • (↑σ₂ - ↑σ₁) ^ n • iteratedDeriv n G ↑σ₁) (G ↑σ₂)
+hσ₁int' : σ₁ ∈ interior (integrableExpSet negAbs (dens g))
+hσ₁int : (↑σ₁).re ∈ interior (integrableExpSet negAbs (dens g))
+hEv : G =ᶠ[𝓝 ↑σ₁] complexMGF negAbs (dens g)
+hcoef : ∀ (n : ℕ), iteratedDeriv n G ↑σ₁ = ↑(∫ (ω : ℝ), negAbs ω ^ n * Real.exp (σ₁ * negAbs ω) ∂dens g)
+n : ℕ
+ω : ℝ
+⊢ (↑n.factorial)⁻¹ * Real.exp (σ₁ * negAbs ω) * (σ₂ * negAbs ω - σ₁ * negAbs ω) ^ n =
+    (↑n.factorial)⁻¹ * negAbs ω ^ n * Real.exp (σ₁ * negAbs ω) * (σ₂ - σ₁) ^ n
+info: Bridge/StepAH.lean:260:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: Bridge/StepAH.lean:254:59: unsolved goals
+g : ℝ → ℝ
+hg : Measurable g
+h0 : ∀ (v : ℝ), 0 ≤ g v
+a c : ℝ
+hac : a ≤ c
+hint : ∀ (σ : ℝ), c < σ → IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+G : ℂ → ℂ
+hG : ∀ (σ : ℝ), a < σ → AnalyticAt ℂ G ↑σ
+heq : ∀ (σ : ℝ), c < σ → G ↑σ = ↑(∫ (v : ℝ) in Ioi 0, g v * Real.exp (-σ * v))
+S : Set ℝ
+hS : ∀ (σ : ℝ), σ ∈ S ↔ IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+hmeas : ∀ (σ : ℝ), Measurable fun v ↦ g v * Real.exp (-σ * v)
+hmono : ∀ s ∈ S, ∀ (τ : ℝ), s ≤ τ → τ ∈ S
+hcon : ¬∀ (σ : ℝ), a < σ → IntegrableOn (fun v ↦ g v * Real.exp (-σ * v)) (Ioi 0) ℙ
+σ₀ : ℝ
+haσ₀ : a < σ₀
+hσ₀ : ¬IntegrableOn (fun v ↦ g v * Real.exp (-σ₀ * v)) (Ioi 0) ℙ
+hne : S.Nonempty
+hlow : ∀ s ∈ S, σ₀ < s
+hbdd : BddBelow S
+σc : ℝ
+hσc : σc = sInf S
+hσc_ge : σ₀ ≤ σc
+haσc : a < σc
+hIoi : ∀ (σ : ℝ), σc < σ → σ ∈ S
+hI : ∀ (σ : ℝ), σ ∈ integrableExpSet negAbs (dens g) ↔ σ ∈ S
+hsub : Ioi σc ⊆ interior (integrableExpSet negAbs (dens g))
+hFan : ∀ (z : ℂ), σc < z.re → AnalyticAt ℂ (complexMGF negAbs (dens g)) z
+hGF : ∀ (t : ℝ), c < t → G ↑t = complexMGF negAbs (dens g) ↑t
+hfan : AnalyticOnNhd ℝ (fun t ↦ G ↑t) (Ioi σc)
+hhan : AnalyticOnNhd ℝ (fun t ↦ complexMGF negAbs (dens g) ↑t) (Ioi σc)
+hz₀ : max σc c + 1 ∈ Ioi σc
+hfreq0 : ∃ᶠ (t : ℝ) in 𝓝[≠] (max σc c + 1), (fun t ↦ G ↑t) t = (fun t ↦ complexMGF negAbs (dens g) ↑t) t
+hEq : EqOn (fun t ↦ G ↑t) (fun t ↦ complexMGF negAbs (dens g) ↑t) (Ioi σc)
+r : ℝ
+hr : r > 0
+hball : ∀ y ∈ Metric.ball (↑σc) r, AnalyticAt ℂ G y
+σ₁ : ℝ
+hσ₁ : σ₁ = σc + r / 4
+σ₂ : ℝ
+hσ₂ : σ₂ = σc - r / 4
+hd1 : dist ↑σ₁ ↑σc = r / 4
+hballsub : Metric.ball (↑σ₁) (3 * r / 4) ⊆ Metric.ball (↑σc) r
+hdiff : DifferentiableOn ℂ G (Metric.ball (↑σ₁) (3 * r / 4))
+hσ₂mem : ↑σ₂ ∈ Metric.ball (↑σ₁) (3 * r / 4)
+hT : HasSum (fun n ↦ (↑n.factorial)⁻¹ • (↑σ₂ - ↑σ₁) ^ n • iteratedDeriv n G ↑σ₁) (G ↑σ₂)
+hσ₁int' : σ₁ ∈ interior (integrableExpSet negAbs (dens g))
+hσ₁int : (↑σ₁).re ∈ interior (integrableExpSet negAbs (dens g))
+hEv : G =ᶠ[𝓝 ↑σ₁] complexMGF negAbs (dens g)
+hcoef : ∀ (n : ℕ), iteratedDeriv n G ↑σ₁ = ↑(∫ (ω : ℝ), negAbs ω ^ n * Real.exp (σ₁ * negAbs ω) ∂dens g)
+hterm : ∀ (n : ℕ), (↑n.factorial)⁻¹ • (↑σ₂ - ↑σ₁) ^ n • iteratedDeriv n G ↑σ₁ = ↑(∫ (ω : ℝ), fterm σ₁ σ₂ n ω ∂dens g)
+hfun :
+  (fun n ↦ (↑n.factorial)⁻¹ • (↑σ₂ - ↑σ₁) ^ n • iteratedDeriv n G ↑σ₁) = fun n ↦ ↑(∫ (ω : ℝ), fterm σ₁ σ₂ n ω ∂dens g)
+hSum : HasSum (fun n ↦ ↑(∫ (ω : ℝ), fterm σ₁ σ₂ n ω ∂dens g)) (G ↑σ₂)
+hsumR : Summable fun n ↦ ∫ (ω : ℝ), fterm σ₁ σ₂ n ω ∂dens g
+hd : σ₂ - σ₁ = -(r / 2)
+hfn : ∀ (n : ℕ) (ω : ℝ), 0 ≤ fterm σ₁ σ₂ n ω
+hpt : ∀ (ω : ℝ), HasSum (fun n ↦ fterm σ₁ σ₂ n ω) (Real.exp (σ₂ * negAbs ω))
+hc0 : Continuous negAbs
+hFm : ∀ (n : ℕ), Measurable (fterm σ₁ σ₂ n)
+n : ℕ
+h1 : Integrable (fun ω ↦ negAbs ω ^ n * Real.exp (σ₁ * negAbs ω)) (dens g)
+ω : ℝ
+⊢ (↑n.factorial)⁻¹ * negAbs ω ^ n * Real.exp (σ₁ * negAbs ω) * (σ₂ - σ₁) ^ n =
+    (↑n.factorial)⁻¹ * Real.exp (σ₁ * negAbs ω) * (σ₂ * negAbs ω - σ₁ * negAbs ω) ^ n
+info: Bridge/StepAH.lean:291:0: 'RHClosure.landau_one_sided' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- Bridge.StepAH
+error: build failed
+E498AH essai2 EXIT=1 2026-12-03T16:04:44+00:00
