@@ -1,0 +1,35 @@
+start 2026-12-04T14:46:52+00:00
+⚠ [9047/9047] Built Bridge.StepAR (21s)
+warning: Bridge/StepAR.lean:157:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAR.lean:194:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAR.lean:198:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAR.lean:198:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAR.lean:257:45: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAR.lean:157:23: Unused tactic linter: `nlinarith [s2, s3, s4, hlower]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAR.lean:194:23: Unused tactic linter: `nlinarith [u1, u2, u3, u4]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAR.lean:198:21: Unused tactic linter: `(field_simp; ring)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAR.lean:198:42: Unused tactic linter: `field_simp` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAR.lean:257:45: Unused tactic linter: `nlinarith [hInt, hIa, hXI, heq]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Bridge/StepAR.lean:267:0: 'RHClosure.window_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9047 jobs).
+E502AR essai1 EXIT=0 2026-12-04T14:47:29+00:00

@@ -1,0 +1,8 @@
+import Bridge.AuditE506Core
+
+frontier_external RHClosure.own_polya_vinogradov
+frontier_external RHClosure.own_prod_euler_factor_ne_zero
+frontier_external RHClosure.own_quadTwist_apply
+frontier_external RHClosure.own_quadTwist_ne_one
+frontier_external RHClosure.own_sum_sq_gaussianTheta_jacobiSym_le
+frontier_external RHClosure.own_sum_thetaTailIntegral_le

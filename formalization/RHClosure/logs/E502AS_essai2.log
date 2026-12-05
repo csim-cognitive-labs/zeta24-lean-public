@@ -1,0 +1,66 @@
+start 2026-12-04T14:37:56+00:00
+⚠ [9047/9047] Built Bridge.StepAS (18s)
+warning: Bridge/StepAS.lean:46:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:46:6: Unused tactic linter: `(simp [norm_mul, Complex.norm_exp, abs_of_nonneg hv, hre])` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:132:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:132:12: Unused tactic linter: `simpa using h0` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:185:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:185:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:191:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:192:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:215:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:221:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:222:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:226:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Bridge/StepAS.lean:185:23: Unused tactic linter: `(simp; norm_num)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:185:42: Unused tactic linter: `simp` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:191:10: Unused tactic linter: `fun_prop` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:192:10: Unused tactic linter: `measurability` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:215:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:221:14: Unused tactic linter: `(congr 1; funext v; exact hpt v)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:222:14: Unused tactic linter: `simp_rw [hpt]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Bridge/StepAS.lean:226:14: Unused tactic linter: `exact integral_ofReal` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Bridge/StepAS.lean:232:0: 'RHClosure.laplace_iteratedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/StepAS.lean:233:0: 'RHClosure.laplace_iteratedDeriv_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9047 jobs).
+E502AS essai2 EXIT=0 2026-12-04T14:38:36+00:00

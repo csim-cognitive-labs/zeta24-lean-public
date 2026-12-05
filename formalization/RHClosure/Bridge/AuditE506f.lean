@@ -1,0 +1,7 @@
+import Bridge.AuditE506Core
+
+frontier_external RHClosure.own_summable_and_norm_gaussianTheta_le
+frontier_external RHClosure.own_thetaTailIntegral_zero_le_two_mul
+frontier_external RHClosure.own_three_lines_bound_of_LFunction_eq_zero
+frontier_external RHClosure.own_two_mul_gaussianTheta
+frontier_external RHClosure.own_zero_density_quadTwist
