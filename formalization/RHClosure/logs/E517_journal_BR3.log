@@ -1,0 +1,13 @@
+2026-12-05T17:03:52+00:00 | PREUVE | node exists_isAdmissibleComb_unfolding obtained: Bridge/StepBR3.lean compiles, assert_avoids passes (142805 constants walked), axioms propext/Classical.choice/Quot.sound
+2026-12-05T17:03:52+00:00 | PREUVE | own lemmas in StepBR3: br3_single, br3_comb_sum, br3_sum_reindex, br3_invariance_step, br3_card_T_le, br3_comb_step, br3_base, br3_step
+2026-12-05T17:03:52+00:00 | ESSAI | node exists_stage_cut: k=0 branch compiled in Scratch_BR3_i2; k>0 branch: hW compiled in Scratch_BR3_k, hD part 1 (x in B) written, compile pending
+2026-12-05T17:03:52+00:00 | LECTURE | node unfoldStage_even: inputs read (integral_theta_eq_lift2, integral_constTermAtT_mul, zeroTermFin_spec, poincare_bessel_normal_form), not started
+2026-12-05T17:03:59+00:00 | ESSAI | Scratch_BR3_k hD part 1 (x in B): 0 errors
+2026-12-05T17:05:24+00:00 | ESSAI | Scratch_BR3_k (exists_stage_cut k>0, hD and hW): 0 errors, 23 s
+2026-12-05T17:08:29+00:00 | PREUVE | node exists_stage_cut obtained: StepBR3.lean 0 errors 99 s, assert_avoids ok (142165 constants walked), axioms standard; statement check rfl ok
+2026-12-05T17:08:29+00:00 | LECTURE | node unfoldStage_even: start (trace of original structure)
+2026-12-05T17:09:19+00:00 | ESSAI | Scratch_BR3_b unfoldStage_even trace: step goal depends on metavariables ?z ?v and one simp +instances call with ~10 external simp lemmas; 0 own steps extractable
+2026-12-05T17:09:19+00:00 | PREUVE | node unfoldStage_even abandoned: monolithic unification-driven step, no independent decomposition reached
+2026-12-05T17:09:19+00:00 | FINAL | start lake build Bridge.StepBR3
+2026-12-05T17:11:33+00:00 | FINAL | build without audit_external: EXIT=0; rebuilding with audit_external
+2026-12-05T17:17:59+00:00 | FINAL | build with audit_external: EXIT=0, 0 errors; unfolding 142805 constants/12200 external theorems; stage_cut 142165/11822

@@ -1,0 +1,15 @@
+2026-12-05T18:21:15+00:00 | LECTURE | start BT4
+2026-12-05T18:22:27+00:00 | ESSAI | BT4 part A skeleton compiled, 2 errors (split order), 11s
+2026-12-05T18:23:58+00:00 | PREUVE | bt4_primeError_tendsto_of_inputs compiled (check errors)
+2026-12-05T18:24:40+00:00 | PREUVE | Part A complete: bt4_primeError_tendsto_of_inputs, _of_bundle, _at_junction, bt4_offCarrier_close_to_limit, bt4_class_junction_tendsto; file compiles 0 errors
+2026-12-05T18:24:40+00:00 | LECTURE | start Part B (entireL)
+2026-12-05T18:27:00+00:00 | PREUVE | B1 bt4_abel (Abel Dirichlet series real t->0+) compiled in Scratch_BT4_abel.lean, 0 errors
+2026-12-05T18:29:23+00:00 | PREUVE | B2 bt4_nonprincipal_identification compiled in scratch (0 errors)
+2026-12-05T18:29:55+00:00 | MESURE | StepBT4 with Part A + B1 + B2 merged: 0 errors
+2026-12-05T18:31:20+00:00 | PREUVE | B2 refactored (bt4_summable_twist, bt4_tsum_twist, bt4_nonprincipal_identification) in StepBT4 0 errors; starting principal identification
+2026-12-05T18:32:39+00:00 | PREUVE | bt4_trivchar_logDeriv, bt4_tsum_harm (zeta) compiled
+2026-12-05T18:33:09+00:00 | PREUVE | bt4_principal_identification compiled 0 errors
+2026-12-05T18:34:29+00:00 | PREUVE | bt4_limit_eq_zero (B4) compiled 0 errors
+2026-12-05T18:34:48+00:00 | FINAL | start final build
+2026-12-05T18:43:12+00:00 | FINAL | end final build: E519BT4 final EXIT=0 2026-12-05T18:43:12+00:00
+2026-12-05T18:45:17+00:00 | FINAL | end final build: E519BT4 final EXIT=0; 0 error; audit ok

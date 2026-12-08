@@ -1,0 +1,8 @@
+2026-12-05T18:20:40+00:00 | LECTURE | start BT2
+2026-12-05T18:23:43+00:00 | LECTURE | route found: xG(x)=log floor(x)! + sum Lambda(n){x/n}; need only psi~x + block Abel summation; no Mobius
+2026-12-05T18:24:53+00:00 | ESSAI | scratch_a block lemma start
+2026-12-05T18:26:56+00:00 | PREUVE | bt2_block (Abel on one block, |B_k - x t_k| <= 2 delta x) compiled, 0 errors, scratch_a
+2026-12-05T18:29:36+00:00 | PREUVE | bt2_partition, bt2_E_close (|E(x)-c_K| <= (1+d)/K+2dK) compiled
+2026-12-05T18:30:27+00:00 | PREUVE | bt2_limit_exists: exists L, bt2E -> L compiled (needs only psi~x); now Mertens identity + Stirling
+2026-12-05T18:31:27+00:00 | FINAL | start final build
+2026-12-05T18:34:11+00:00 | FINAL | build EXIT=0, 0 errors

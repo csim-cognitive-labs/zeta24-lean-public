@@ -1,0 +1,60 @@
+2026-12-08T13:26:50+00:00 BV3 debut: lecture du brief, liste de 52 defs Prop (grep une ligne) ecrite dans scratchpad bv3_list.txt
+LISTE HorizontalExclusion.lean:64:def HorizontalMirrorRealization (p : TZeroPassage) : Prop
+LISTE InversePrimeSpectral.lean:194:def IndividualAmplitudeRigidity (z : TrueZero) : Prop
+LISTE LocalPrimeGapSynchronization.lean:567:def LocalOnScale (z : TrueZero) : Prop
+LISTE MeetingSampling.lean:90:def MeetingsSampleFrequencies : Prop
+LISTE MeetingPoint.lean:95:def ExpectedFrequencyRisesAtMeetings : Prop
+LISTE MeetingPoint.lean:389:def ConstantRelativeAmplitudeAtMeetings (w : TrueZero) : Prop
+LISTE MirrorEventCollision.lean:98:def memberHeightTransport (w : TrueZero) : Prop
+LISTE OccurrenceHeightComposition.lean:59:def DistinctOccurrencesDistinctHeights : Prop
+LISTE MeetingContactReading.lean:224:def MeetingReadingsAgree (β T x : ℝ) : Prop
+LISTE NoRegimeChange.lean:296:def PNoRegimeChange : Prop
+LISTE OccupiedFrequency.lean:51:def FrequencyOccupied (T : ℝ) : Prop
+LISTE OccupiedFrequency.lean:70:def OneSignalPerFrequency : Prop
+LISTE OccupiedFrequency.lean:110:def FrequencyTaken (w : TrueZero) : Prop
+LISTE MeetingExactness.lean:94:def NoEventBetween (N M : ℕ) : Prop
+LISTE RaccordPhaseRigidity.lean:168:def PairDepositOnLineAt (m : ℕ) : Prop
+LISTE MeetingsBridge.lean:270:def GapsRootOrder : Prop
+LISTE RegimeTrigger.lean:69:def DiagonalPassage (p : TZeroPassage) : Prop
+LISTE PrimeGapReconstruction.lean:38:def ReconstructedPrimeAbove (N : ℕ) : Prop
+LISTE PrimeGapReconstruction.lean:41:def PrimeAbove (N : ℕ) : Prop
+LISTE RayCapture.lean:128:def RaySuperposed (z : TrueZero) (k : ℤ) : Prop
+LISTE RayCapture.lean:133:def RayStrictlyInterlaced (z : TrueZero) (k : ℤ) : Prop
+LISTE OffCarrier.lean:1341:def ContinuationForced : Prop
+LISTE OffCarrier.lean:1367:def ContinuationForcedOnCarriers : Prop
+LISTE RemainderRepresentation.lean:256:def CollectiveBudget (H : ℝ) : Prop
+LISTE UniformVariationBridge.lean:43:def UniformVariationAtGaps : Prop
+LISTE ScaleWindowObligation.lean:176:def OffForcesWindowExcess : Prop
+LISTE ScaleWindowObligation.lean:181:def WindowCeiling : Prop
+LISTE ScaleWindowAtRaccord.lean:66:def CarrierForcesWindowExcess : Prop
+LISTE SpectralWindowProjection.lean:269:def StableProjection (A : ℂ) (β T : ℝ) : Prop
+LISTE RawEventReconstruction.lean:78:def reconstructedRawEvent (N : ℕ) : Prop
+LISTE RawEventReconstruction.lean:107:def reconstructedPrimeEvent (N : ℕ) : Prop
+LISTE SummitVertical.lean:388:def SupremumAttained : Prop
+LISTE TransitionRigidity.lean:58:def AllowedNext (t t' : PrimeTransition) : Prop
+LISTE TransitionRigidity.lean:101:def ValidWord (w : ℕ → PrimeTransition) (i j : ℕ) : Prop
+LISTE TripletReadings.lean:51:def AmplitudeImposedByGaps (z : TrueZero) (q : ℝ) : Prop
+LISTE TowerMeetings.lean:93:def contactsCoincide (β₁ T₁ β₂ T₂ : ℝ) (k j : ℤ) : Prop
+LISTE TowerMeetings.lean:133:def towerMeeting (β₁ T₁ β₂ T₂ x : ℝ) : Prop
+LISTE OffAmplificationAudit.lean:176:def DominationConserved (z₁ w : TrueZero) : Prop
+LISTE MirrorStrip.lean:167:def StripEmptyOnCarriers : Prop
+LISTE MirrorStrip.lean:169:def StripFiniteOnCarriers : Prop
+LISTE RaccordTransportObligation.lean:125:def RaccordTransportObligation : Prop
+LISTE RaccordTransportObligation.lean:184:def PairDepositOnLine : Prop
+LISTE RawMeetingRemainder.lean:385:def IsRawEvent (E : ℕ) : Prop
+LISTE RegimeChange.lean:51:def VerticalPassage (p : TZeroPassage) : Prop
+LISTE RegimeChange.lean:55:def HorizontalPassage (p : TZeroPassage) : Prop
+LISTE RemainderRegime.lean:143:def RestNotRight (l : TrueZero) : Prop
+LISTE SamplingFromLogGaps.lean:150:def LogGapsVanish : Prop
+LISTE SummitAttained.lean:57:def SummitAttained : Prop
+LISTE SummitAttained.lean:63:def SummitAttainedIsolated : Prop
+LISTE TowerTwoSidedRoom.lean:44:def TowerRoom (z : TrueZero) : Prop
+LISTE TowerTwoSidedRoom.lean:151:def WindingNestedAtInfinity (e l : TrueZero) : Prop
+LISTE TowerTwoSidedRoom.lean:173:def TowerRoomAtInfinity (z : TrueZero) : Prop
+2026-12-08T13:27:27+00:00 prepare.py: 5 modules copies; build des 4 modules sans olean (RaccordPhaseRigidity ScaleWindowObligation ScaleWindowAtRaccord RaccordTransportObligation)
+2026-12-08T13:31:48+00:00 brouillon 1 de StepBV3 ecrit (HMR, IAR, LocalOnScale, MSF, EFRAM, CRAAM, MHT, DODH, PNRC)
+2026-12-08T13:32:23+00:00 brouillon 1 compile OK (open RHV6Fresh RHV3Lean ...)
+2026-12-08T13:33:18+00:00 brouillon 2 compile OK (30 enonces, aucune erreur)
+2026-12-08T13:34:05+00:00 brouillon 3 compile OK; reste: OffForcesWindowExcess, WindowCeiling, GapsRootOrder a examiner
+2026-12-08T13:34:17+00:00 lancement compilation finale lake build Bridge.StepBV3
+2026-12-08T13:34:39+00:00 final EXIT=0, 55 theoremes bv3_*, axiomes standards

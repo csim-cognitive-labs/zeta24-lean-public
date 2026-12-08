@@ -1,0 +1,6 @@
+2026-12-05T17:04:00+00:00 | PREUVE | obtained: own_exists_auerbach (Mathlib det maximisation, scratch compile 0 errors; audit 29056 constants, 0 external theorems)
+2026-12-05T17:04:00+00:00 | PREUVE | obtained: own_norm_map_inner_le (audit assert_avoids ok, 75179 constants), own_weylNormSq_nonneg (first version leaked weylNormSq_nonneg via simpa, fixed with exact)
+2026-12-05T17:04:00+00:00 | PREUVE | obtained: own_heightLe_inv_heckeValueProd_div (assert_avoids ok, 145595 constants), own_IsFitFamily_heightLe_of_eq_zpow_mul_clean (40260 constants); own_exists_comparison_forms (assert_avoids ok, 196454 constants)
+2026-12-05T17:04:00+00:00 | MESURE | abandoned: AuxPair.normSqAt_starProjection_le (depends on several unproven AuxPair inner-product lemmas); exists_mul_mem_integralAbove, weylGauge_embFin, gramForm_map_weightRep, weylGram_mul_fockPairing not attempted
+2026-12-05T17:04:00+00:00 | FINAL | final build lake build Bridge.StepBR7 started 16:52, still running, 0 errors in log so far
+2026-12-05T17:13:58+00:00 | FINAL | lake build Bridge.StepBR7 EXIT=0, 0 errors in log

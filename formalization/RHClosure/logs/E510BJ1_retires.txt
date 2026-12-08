@@ -1,0 +1,53 @@
+E510BJ1 : énoncé retiré après le second essai (règle : aucun nouvel essai de preuve).
+
+== Énoncé et preuve tentée (version du second essai) ==
+/-- Énoncé de `lambdaClass_nonneg_and_abs_le`. -/
+theorem own_lambdaClass_nonneg_and_abs_le (d : ℕ) [Fact d.Prime] (M ν : ℕ) :
+    0 ≤ lambdaClass d M ν ∧ |lambdaClass d M ν| ≤ 2 * ν := by
+  have r0 : 0 ≤ ArithmeticFunction.vonMangoldt.residueClass (1 : ZMod M) ν :=
+    ArithmeticFunction.vonMangoldt.residueClass_nonneg (1 : ZMod M) ν
+  have rle : ArithmeticFunction.vonMangoldt.residueClass (1 : ZMod M) ν ≤ ν :=
+    (ArithmeticFunction.vonMangoldt.residueClass_le (1 : ZMod M) ν).trans
+      (ArithmeticFunction.vonMangoldt_le_log.trans (Real.log_le_self (Nat.cast_nonneg _)))
+  have hν : (0 : ℝ) ≤ ν := Nat.cast_nonneg _
+  have hq : chiK d (ν : ZMod d) = 0 ∨ chiK d (ν : ZMod d) = 1 ∨ chiK d (ν : ZMod d) = -1 :=
+    by
+      first
+        | (unfold chiK; exact quadraticChar_isQuadratic (ZMod d) (ν : ZMod d))
+        | exact quadraticChar_isQuadratic (ZMod d) (ν : ZMod d)
+        | (have h := quadraticChar_isQuadratic (ZMod d) (ν : ZMod d); simpa only [chiK] using h)
+  have hL : lambdaClass d M ν =
+      ArithmeticFunction.vonMangoldt.residueClass (1 : ZMod M) ν * (1 - ((chiK d (ν : ZMod d) : ℤ) : ℝ)) :=
+    rfl
+  have hk : 0 ≤ 1 - ((chiK d (ν : ZMod d) : ℤ) : ℝ) ∧ 1 - ((chiK d (ν : ZMod d) : ℤ) : ℝ) ≤ 2 := by
+    rcases hq with h | h | h <;> rw [h] <;> norm_num
+  rw [hL]
+  have hnn : 0 ≤ ArithmeticFunction.vonMangoldt.residueClass (1 : ZMod M) ν *
+      (1 - ((chiK d (ν : ZMod d) : ℤ) : ℝ)) := mul_nonneg r0 hk.1
+  refine ⟨hnn, ?_⟩
+  rw [abs_of_nonneg hnn]
+  nlinarith [mul_le_mul_of_nonneg_left hk.2 r0, rle]
+
+Variante du premier essai pour l'étape hq : « quadraticChar_isQuadratic (ZMod d) _ » (terme direct, sans first).
+
+== Erreur, essai 1 (grep -A sur logs/E510BJ1_essai1.log) ==
+error: Bridge/StepBJ1.lean:83:4: Type mismatch
+  quadraticChar_isQuadratic (ZMod d) ?m.89
+has type
+  (quadraticChar (ZMod d)) ?m.89 = 0 ∨ (quadraticChar (ZMod d)) ?m.89 = 1 ∨ (quadraticChar (ZMod d)) ?m.89 = -1
+but is expected to have type
+  (chiK d) ↑ν = 0 ∨ (chiK d) ↑ν = 1 ∨ (chiK d) ↑ν = -1
+warning: Bridge/StepBJ1.lean:100:6: this tactic is never executed
+
+
+== Erreur, essai 2 (grep -A sur logs/E510BJ1_essai2.log) ==
+error: Bridge/StepBJ1.lean:87:70: Type mismatch: After simplification, term
+  h
+ has type
+  (@quadraticChar (ZMod d) (ZMod.instField d) (ZMod.fintype d) (Classical.decEq (ZMod d))) ↑ν = 0 ∨
+    (quadraticChar (ZMod d)) ↑ν = 1 ∨ (quadraticChar (ZMod d)) ↑ν = -1
+but is expected to have type
+  (@quadraticChar (ZMod d) (ZMod.instField d) (ZMod.fintype d) (ZMod.decidableEq d)) ↑ν = 0 ∨
+    (quadraticChar (ZMod d)) ↑ν = 1 ∨ (quadraticChar (ZMod d)) ↑ν = -1
+
+Cause probable (NON TESTÉE) : désaccord d'instance DecidableEq (ZMod d) entre chiK (ZMod.decidableEq d) et quadraticChar_isQuadratic (Classical.decEq (ZMod d)).

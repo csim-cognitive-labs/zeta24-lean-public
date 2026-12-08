@@ -1,0 +1,10 @@
+2026-12-08T13:26:40+00:00 BV2 lecture brief et pre-enregistrement; 64 defs Prop A-G listees dans scratchpad/bv2_list.txt
+2026-12-08T13:29:36+00:00 import StepA/B/C compile OK (2 min de chargement); RHFermeture n'existe que pour theoremes avec argument RH
+2026-12-08T13:30:52+00:00 lecture des 64 defs terminee; plan par enonce etabli (RH => P via theoremes iff existants)
+2026-12-08T13:31:18+00:00 StepBV2 amorce ecrit (bloc 1: AmplitudeContact, AuthenticRaccordLock)
+2026-12-08T13:32:13+00:00 essai 1: erreur d'ouverture de namespace (RHClosure.RHV6Fresh ambigu) corrige par open _root_.RHV6Fresh
+2026-12-08T13:32:36+00:00 essai 2: bloc 1 compile sauf strictlyDominant (re via riemannHypothesis directement)
+2026-12-08T13:33:54+00:00 bloc 1 compile (34 enonces, sans erreur). bloc 2 en cours
+2026-12-08T13:34:12+00:00 bloc 2 compile sauf meetingOnLine (rfl) corrige; reste: RawExplicitFormulaAt, CountingExplicitFormula, CollectiveMeeting, GapHasContact, SeveralContacts, StrictlyDominant fait
+2026-12-08T13:35:19+00:00 bloc 3 (contre-exemples CountingExplicitFormula, PrimeEvent 1) compile; lancement compilation finale
+2026-12-08T13:35:43+00:00 compilation finale EXIT=0, 70 theoremes, axiomes standards

@@ -1,0 +1,12 @@
+2026-12-05T17:04:08+00:00 | MESURE | probes audit_external (scratch a, 26 min): Data 0 thm; Parameters 0; P.N0 0; P.c 3673; exists_isJetConjugate_generator.choose 3661; D.N 3806; heightPerRow 3807; placeMulEquiv 207; Phi group 173; bigOmega 53; chowla 9; D.f 44; primeSum 208; dirCost 215 (logs/E517BR8_probes_a.txt)
+2026-12-05T17:04:08+00:00 | ESSAI | Scratch_BR8_b (own HasLogBound instances: natCast, one, exp, mul, add, inv, div, pow, sqrt, abs, sub, of_le, of_mem_Icc, lt_of_hasLogBound, hasLogLower_of_le, logB, logX1, s, m, r, c): lean EXIT 0, no error
+2026-12-05T17:04:08+00:00 | PREUVE | Scratch_BR8_c: br8_exists_mul_principal and br8_exists_three_term_free (Behrend inputs of exists_data) compile, no error
+2026-12-05T17:04:08+00:00 | PREUVE | Scratch_BR8_g: br8_core + own_exists_data assembled; last lean run (g4) no error output (exists_prime_modEq_one_log_mem still called)
+2026-12-05T17:04:08+00:00 | ESSAI | Scratch_BR8_h (br8_scan) first run returned empty output after ~30 min; second run h1 started under my own PID for scan of New.Data.Different/AdmissibleData
+2026-12-05T17:04:14+00:00 | ESSAI | killed own h1 run (pid 678073, closure counts per entry too slow); br8_scan reduced to direct children, no closure walk
+2026-12-05T17:07:37+00:00 | ESSAI | first version Bridge/StepBR8.lean assembled (probes + HasLog + exists_data), not yet compiled; TABLE placeholder
+2026-12-05T17:12:15+00:00 | ESSAI | Bridge/StepBR8.lean lean (4m28s): 1 probe error (line 50), rest no error
+2026-12-05T17:14:00+00:00 | MESURE | audit_external (scratch h, 9m17s): irreducible_cyclotomic 128 thm; instCommGroupPhi 173; instFieldE 36; toCycloField 147; Data.N._proof_5 3806; logLevelTarget 47; exists_pi_mul_star 3823; chowlaSelbergConst 4; Data.le_of_hasLogBound 3; hasLogBound_mul 2; hasLogBound_f 3718; Data.c_ge 3680
+2026-12-05T17:15:57+00:00 | FINAL | start of final build Bridge.StepBR8 (scratch files deleted)
+2026-12-05T17:24:13+00:00 | FINAL | final build EXIT=0
+2026-12-05T17:24:18+00:00 | FINAL | audit: own_exists_data 3769 thm; exists_mul_principal 0; three_term_free 0; hasLogUpper_c 3677; assert_avoids all pass; axioms std

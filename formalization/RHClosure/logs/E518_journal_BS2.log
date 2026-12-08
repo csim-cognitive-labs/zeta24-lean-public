@@ -1,0 +1,17 @@
+2026-12-05T17:41:58+00:00 | LECTURE | start BS2
+2026-12-05T17:44:33+00:00 | LECTURE | survey: Mathlib has no Mertens; has Chebyshev psi<=Cx, Log/Sum sum_log_le/le_sum_log, vonMangoldt_mul_zeta, sum_Ioc_mul_eq_sum_sum, residueClass_apply, LFunction_apply_one_ne_zero, differentiable_LFunction; own: own_quadTwist_apply, own_quadTwist_ne_one (StepBE), own_polya_vinogradov (StepBA). Route A chosen: Shapiro via Lambda*1=log
+2026-12-05T17:45:18+00:00 | PREUVE | bs2_abel_block compiled (Scratch_BS2_1)
+2026-12-05T17:46:52+00:00 | PREUVE | bs2_tail_rpow, bs2_Lval (L(1,chi)=lim partial sums, rate B/(m+1), L!=0 via LFunction_apply_one_ne_zero + Abel at s->1+) compiled, Scratch_BS2_1 0 errors
+2026-12-05T17:48:09+00:00 | PREUVE | bs2_block compiled (via own_polya_vinogradov)
+2026-12-05T17:48:54+00:00 | PREUVE | bs2_identity (Lambda*1=log Shapiro identity) compiled
+2026-12-05T17:49:44+00:00 | PREUVE | bs2_logsum compiled (Scratch_BS2_1 0 errors)
+2026-12-05T17:50:39+00:00 | PREUVE | bs2_nonprincipal_mertens compiled: chi!=1 => exists C, forall X, ||sum_{n<=X} chi(n)Lambda(n)/n|| <= C (Scratch_BS2_1 0 errors)
+2026-12-05T17:51:44+00:00 | PREUVE | bs2_sum_log_eq, bs2_mertens_principal compiled (|sum Lambda/d - log X| <= log4+5)
+2026-12-05T17:53:22+00:00 | PREUVE | bs2_noncoprime_sum compiled (prime powers dividing M, sum <= sum_{p|M} log p)
+2026-12-05T17:54:20+00:00 | PREUVE | bs2_lambda_complex compiled (lambdaClass = phi^-1 sum_xi (xi - quadTwist) Lambda)
+2026-12-05T17:55:53+00:00 | PREUVE | bs2_lambda_sum_bound compiled: |sum_{k<=X} lambdaClass/k - log X/phi(M)| <= C (needs d!=2, M coprime d)
+2026-12-05T17:56:38+00:00 | PREUVE | bs2_primeError_le_const compiled (L1: primeError d M x <= C for all x>=1, hyps d!=2, M.Coprime d)
+2026-12-05T17:57:23+00:00 | PREUVE | bs2 junction forms compiled; StepBS2.lean written, running controls
+2026-12-05T17:59:21+00:00 | ESSAI | StepBS2.lean first run: audit shows only definitions of kept externals + Parameters fields/instances; fixing a deleted line
+2026-12-05T18:01:34+00:00 | FINAL | start final build
+2026-12-05T18:03:47+00:00 | FINAL | E518BS2 final EXIT=0 2026-12-05T18:03:47+00:00

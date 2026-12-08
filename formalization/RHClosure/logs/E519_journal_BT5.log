@@ -1,0 +1,6 @@
+2026-12-05T18:42:52+00:00 | LECTURE | start BT5
+2026-12-05T18:46:02+00:00 | LECTURE | BT4 available, reading
+2026-12-05T18:46:27+00:00 | ESSAI | wrote Scratch_BT5_gen.lean (part 3), compiling
+2026-12-05T18:46:38+00:00 | ESSAI | StepBT5 first compile (1)-(2) done in 212s
+2026-12-05T18:46:45+00:00 | PREUVE | general-M assembly bt5_inputs etc compiled in scratch (0 errors, 10s); merged into StepBT5; start final build
+2026-12-05T18:56:15+00:00 | FINAL | build EXIT=0, 0 errors

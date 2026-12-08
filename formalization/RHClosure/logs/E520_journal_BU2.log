@@ -1,0 +1,12 @@
+2026-12-05T19:33:15+00:00 | START | survey BU2
+2026-12-05T19:33:21+00:00 | SURVEY | read RESULTATS_E491 (junction quantities, objects lambdaClass/primeError, no Tower content)
+2026-12-05T19:33:21+00:00 | SURVEY | read RESULTATS_E492 (junction quantities, objects lambdaClass/primeError, no Tower content)
+2026-12-05T19:33:21+00:00 | SURVEY | read RESULTATS_E495 (junction quantities, objects lambdaClass/primeError, no Tower content)
+2026-12-05T19:33:21+00:00 | SURVEY | read RESULTATS_E500 (junction quantities, objects lambdaClass/primeError, no Tower content)
+2026-12-05T19:33:47+00:00 | SURVEY | Bridge files mentioning both primeError/lambdaClass and Tower objects: StepBS1,BS2,BS3,BT2; StepN (Tower side only), StepAQ/AG/AP/E/D/B (carrier->mirror zero->entireL->primeError excess)
+2026-12-05T19:34:03+00:00 | SURVEY | Tower-side E445-E477 results are in experiments/E4xx_* dirs, not RESULTATS_E4xx files (only RESULTATS_E478+ exist)
+2026-12-05T19:34:22+00:00 | SURVEY | read E478-E489, E493-E509 headings; reading E496, E498, E501 in detail
+2026-12-05T19:35:19+00:00 | VERDICT | no chain: Tower objects (contactRealValue, smoothedRemainder, rawDemand=psi-x unfiltered) and sum objects (primeError, lambdaClass, ramp kernel) share no theorem; only bridge = carrier mirror zero rho -> entireL zero (StepD entireL_zero_of_zeta_zero) -> Landau excess at unlocated x (StepAG/AP). Writing scratch for missing lemma type
+2026-12-05T19:36:00+00:00 | COMPILE | Bridge/Scratch_BU2_1.lean (def JunctionPairDominates : Prop) compiled with lake env lean, no output = OK
+2026-12-05T19:36:00+00:00 | COMPILE | scratch deleted
+2026-12-05T19:36:47+00:00 | END | wrote RELEVE_E520_LIEN_TOUR_RACCORD_20261205.md; no StepBU2.lean (chain blocks); scratch removed
