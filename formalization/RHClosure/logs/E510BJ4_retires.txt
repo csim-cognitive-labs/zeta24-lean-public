@@ -1,0 +1,97 @@
+E510 BJ4 : énoncé retiré après deux essais (2026-12-05)
+
+Énoncé et preuve tentée (Bridge/StepBJ4.lean, lignes 39-64 de l'essai 2) :
+/-- **BJ4b.** Énoncé de `Data.ramifiedColumns_fill_rows`. -/
+theorem own_ramifiedColumns_fill_rows {P} (D : Data P) (c : ℂˣ) :
+    IsSpread (D.goodProjTranslate · ∘ₗ D.poincare ∘ₗ (c.1 • D.ramifyingOp .univ : D.Column →ₗ[ℂ] D.Column)) (D.b ^ 2)⁻¹ := by
+  -- (1) exposant de grandeur : b⁹ ≤ N - 1 donne la borne inférieure logarithmique de N - 1
+  have := D.hasLogLower_of_le (le_sub_iff_add_le.2 D.le_of_hasLogBound : D.b ^ 9 ≤ D.N - 1)
+  -- (2) l'entrée directe : existence d'une translatée (même appel que l'original)
+  have h := Fits.exists_translate_finrank_comap_le (ρ :=
+    .comp (D.principalRep _) (.mk' _ (by tauto))) (fun _ _ _ ↦ Space.inner_formRep ..) (fun _ ↦
+    (D.filling_fits.petersson_poincare · · (@reduceFamily_liftResidue ..))) (fun _ ↦
+    isCentralProj_sum_tupleIdem) (fun i ↦ (bad_share_le (M := P.Mω D.s) (q := D.g i) _ (9 * D.logB)
+    (card_resField_eq_levelPrime _ i) rfl (card_chosenPlaces _ i) D.nat_lt_of_hasLogBound
+    D.nat_lt_of_hasLogBound D.le_of_hasLogBound le_rfl D.le_of_hasLogBound).trans
+    (filling.eq_1 D ▸ D.le_of_hasLogBound)) (measureReal_pos_of_isLevel (K := D.chosenLevel))
+  -- (3) réécriture de l'algèbre de groupe en l'idempotent e₀ et des cardinaux (même méthode)
+  erw [(?_ : Representation.asAlgebraHom _ _ = (principalRep ..).asAlgebraHom D.e₀), Shape.r,
+    card_rowIndex, ← Nat.card_congr (.piCurry _)] at h
+  simp_rw [IsSpread, ← D.columnCoords.finrank_eq, ← (D.columnCoords.ofSubmodule' _).finrank_eq] at h
+  -- (4) pour chaque F, on prend la translatée fournie et on compare les dimensions
+  refine fun F ↦ (h D.finrank_rows_le_mass F).imp' Sigma.uncurry fun _ h ↦
+    .trans (mod_cast finrank_mono fun _ ↦ by simpa using!
+    id) (((D.ramifyingOp_finrank_comap_and_short .univ _).1.trans (add_le_add h le_rfl)).trans ?_)
+  -- (5) bilan des coefficients
+  simp [← add_mul, add_assoc, card_piPlaces, filling]; gcongr; use D.le_of_hasLogBound
+  -- (6) l'identité d'idempotent (but ?_ de (3))
+  open Fint in simp_rw [asAlgebraHom_eq_sum, reindex_equiv (Equiv.piCurry _)]
+  simp [e₀, goodTupleFamilies, tupleIdem, Finset.prod_univ_sum, Fintype.prod_sigma]; rfl
+
+Erreurs de l'essai 1 (logs/E510BJ4_essai1.log) :
+236917:error: Bridge/StepBJ4.lean:33:2: linarith failed to find a contradiction
+236918-P : Parameters
+236919-D : Data P
+236920-e : finrank ℂ (SubmoduleElem D.rows) = 0
+236921-s : D.G
+236922-hs :
+236923-  ↑(finrank ℂ (SubmoduleElem ⊤)) ≤
+236924-    ((1 +
+236925-            ↑(finrank ℂ ↥(LinearMap.range ((D.principalRep (D.spaceY 0)).asAlgebraHom D.e₀))) /
+--
+236967:error: Bridge/StepBJ4.lean:37:54: Type mismatch
+236968-  ↑c • D.ramifyingOp Finset.univ
+236969-has type
+236970-  End ℂ (SubmoduleElem D.Column)
+236971-but is expected to have type
+236972-  ?m.61 →ₗ[ℂ] SubmoduleElem D.Column
+236973-info: Bridge/StepBJ4.lean:66:0: RHClosure.own_finrank_rows_ne_zero ne dépend d'aucune des constantes interdites (123932 constantes parcourues)
+236974:error: Bridge/StepBJ4.lean:67:14: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+236975-info: Bridge/StepBJ4.lean:69:0: RHClosure.own_finrank_rows_ne_zero : 123932 constantes parcourues ; externes : 4544 théorèmes, 1085 autres (définitions, instances, structures, auto-générées)
+236976-théorèmes externes (4544) :
+236977-[Add.add.eq_1,
+236978- AddCommGroup.mk.congr_simp,
+236979- AddCommGroup.toAddCommMonoid.eq_1,
+236980- AddCommGroup.toAddGroup.eq_1,
+236981- AddCommMonoid.mk.congr_simp,
+236982- AddCommMonoid.toAddMonoid.eq_1,
+--
+242607:error: Bridge/StepBJ4.lean:70:15: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+242608-info: Bridge/StepBJ4.lean:72:0: 'RHClosure.own_finrank_rows_ne_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+242609:error: Bridge/StepBJ4.lean:73:14: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+242610-Some required targets logged failures:
+242611-- Bridge.StepBJ4
+242612-error: build failed
+242613-E510BJ4 essai1 EXIT=1 2026-12-05T11:52:37+00:00
+
+Erreurs de l'essai 2 (logs/E510BJ4_essai2.log) :
+236917:error: Bridge/StepBJ4.lean:41:53: Application type mismatch: The argument
+236918-  ↑c • D.ramifyingOp Finset.univ
+236919-has type
+236920-  End ℂ (SubmoduleElem D.Column)
+236921-but is expected to have type
+236922-  ?m.61 →ₗ[ℂ] SubmoduleElem D.Column
+236923-in the application
+236924-  D.poincare ∘ₗ (↑c • D.ramifyingOp Finset.univ)
+236925-info: Bridge/StepBJ4.lean:70:0: RHClosure.own_finrank_rows_ne_zero ne dépend d'aucune des constantes interdites (194239 constantes parcourues)
+236926:error: Bridge/StepBJ4.lean:71:14: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+236927-info: Bridge/StepBJ4.lean:73:0: RHClosure.own_finrank_rows_ne_zero : 194239 constantes parcourues ; externes : 22500 théorèmes, 5563 autres (définitions, instances, structures, auto-générées)
+236928-théorèmes externes (22500) :
+236929-[Add.add.eq_1,
+236930- AddChar.map_add_eq_mul._simp_1,
+236931- AddChar.map_add_eq_mul._simp_2,
+236932- AddChar.map_neg_eq_inv._simp_1,
+236933- AddChar.map_neg_eq_inv._simp_2,
+236934- AddCommGroup.mk.congr_simp,
+236935- AddCommGroup.toAddCommMonoid.eq_1,
+236936- AddCommGroup.toAddGroup.eq_1,
+--
+264993:error: Bridge/StepBJ4.lean:74:15: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+264994-info: Bridge/StepBJ4.lean:76:0: 'RHClosure.own_finrank_rows_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+264995:error: Bridge/StepBJ4.lean:77:14: Unknown constant `RHClosure.own_ramifiedColumns_fill_rows`
+264996-Some required targets logged failures:
+264997-- Bridge.StepBJ4
+264998-error: build failed
+264999-E510BJ4 essai2 EXIT=1 2026-12-05T11:56:43+00:00
+
+Note : le corps de la preuve n'a jamais été élaboré ; il suivait le script de l'original pas à pas.

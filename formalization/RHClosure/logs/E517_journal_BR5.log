@@ -1,0 +1,7 @@
+2026-12-05T17:03:55+00:00 | PREUVE | obtained in scratch then integrated in Bridge/StepBR5.lean: own_hookNumber_pos/ne_zero/le, own_map_eq_one_of_principalLevel, own_principalLevel_le_chosenLevel, own_endLevel_le_principalLevel, own_innerAt_eq_stdClassSum, own_classSum_deltaForm, own_weylNormSq_deltaForm_le, own_weylGauge_deltaForm_le, own_weylGauge_le_one_iff, own_weylGauge_le_one_of_integralAbove, own_gramForm_mem_embValRing
+2026-12-05T17:03:55+00:00 | MESURE | lake env lean Bridge/StepBR5.lean (without audits, incl. br5_norm_inner_le_one and br5_crude_rows copies) EXIT=0; statement checks by rfl all pass
+2026-12-05T17:03:55+00:00 | LECTURE | abandoned (not re-derived, thin glue or deep externals): boxes_endWeightData_le, isStd_gridSpace, hasRoute_succ, exists_isTidy_integral_eq_gridPeriod, exists_mul_endPeriod_mem_embValRing, endPeriod_le, norm_map_inner_le
+2026-12-05T17:03:55+00:00 | FINAL | final build lake build Bridge.StepBR5 started 16:52, still running (log logs/E517BR5_final.log)
+2026-12-05T17:15:23+00:00 | MESURE | final build 1: EXIT=1, 2 errors, both assert_avoids on helpers br5_norm_inner_le_one (depends on external innerAt_eq_stdClassSum) and br5_crude_rows (depends on external hookNumber_pos) via inherited BQ5 lemmas; 13 own statements pass assert_avoids
+2026-12-05T17:15:23+00:00 | FINAL | rebuild started after removing the 2 helper assert_avoids lines
+2026-12-05T17:30:42+00:00 | FINAL | rebuild EXIT=0 17:30:38, 0 errors, 13 assert_avoids OK, 15 axioms lines

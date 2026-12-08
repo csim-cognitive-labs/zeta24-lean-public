@@ -1,0 +1,60 @@
+Bridge/Scratch_BR8_a.lean:16:67: error: type class instance expected
+Bridge/Scratch_BR8_a.lean:17:63: error: type class instance expected
+Bridge/Scratch_BR8_a.lean:29:55: error: type class instance expected
+Bridge/Scratch_BR8_a.lean:32:26: warning: Variable name `w` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Bridge/Scratch_BR8_a.lean:32:94: warning: Variable name `w` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Bridge/Scratch_BR8_a.lean:43:31: error: Application type mismatch: The argument
+Bridge/Scratch_BR8_a.lean:43:45: error: Application type mismatch: The argument
+RHClosure.pp_d : 7 constantes parcourues ; externes : 0 théorèmes, 2 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_towerDeg : 306 constantes parcourues ; externes : 0 théorèmes, 1 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_N1 : 309 constantes parcourues ; externes : 0 théorèmes, 4 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_K : 11340 constantes parcourues ; externes : 0 théorèmes, 4 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_Momega : 165 constantes parcourues ; externes : 0 théorèmes, 4 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_E : 21149 constantes parcourues ; externes : 0 théorèmes, 8 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_E_field : 21535 constantes parcourues ; externes : 36 théorèmes, 27 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_E_numberfield : 30717 constantes parcourues ; externes : 42 théorèmes, 27 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_E_algebra : 21547 constantes parcourues ; externes : 38 théorèmes, 30 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_Phi_group : 61571 constantes parcourues ; externes : 173 théorèmes, 72 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_Phi_comm : 61571 constantes parcourues ; externes : 173 théorèmes, 72 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_bigOmega : 61275 constantes parcourues ; externes : 53 théorèmes, 37 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_chowla : 55371 constantes parcourues ; externes : 9 théorèmes, 11 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_galOfPlace : 61574 constantes parcourues ; externes : 173 théorèmes, 73 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_placeMulEquiv : 64139 constantes parcourues ; externes : 207 théorèmes, 77 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_placeOfInt : 64140 constantes parcourues ; externes : 207 théorèmes, 78 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_placeClass : 64142 constantes parcourues ; externes : 207 théorèmes, 78 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_toCyclo : 42153 constantes parcourues ; externes : 147 théorèmes, 64 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_jetgen : 122277 constantes parcourues ; externes : 3661 théorèmes, 832 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_c : 122290 constantes parcourues ; externes : 3673 théorèmes, 833 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_cmType : 62278 constantes parcourues ; externes : 178 théorèmes, 78 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_placePerm : 62280 constantes parcourues ; externes : 179 théorèmes, 81 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_zeta : 25083 constantes parcourues ; externes : 45 théorèmes, 34 autres (définitions, instances, structures, auto-générées)
+RHClosure.pp_cyc_roots : 27367 constantes parcourues ; externes : 3 théorèmes, 7 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_x : 11995 constantes parcourues ; externes : 0 théorèmes, 4 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_E : 21152 constantes parcourues ; externes : 0 théorèmes, 11 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_f : 30840 constantes parcourues ; externes : 44 théorèmes, 32 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_k : 52 constantes parcourues ; externes : 0 théorèmes, 5 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_a : 12009 constantes parcourues ; externes : 0 théorèmes, 13 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_b1 : 12010 constantes parcourues ; externes : 0 théorèmes, 14 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_w : 21679 constantes parcourues ; externes : 36 théorèmes, 48 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_nominalWeight : 21674 constantes parcourues ; externes : 36 théorèmes, 43 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_primeSum : 64216 constantes parcourues ; externes : 208 théorèmes, 96 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_jetSize : 61283 constantes parcourues ; externes : 54 théorèmes, 42 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_dirCost : 71248 constantes parcourues ; externes : 215 théorèmes, 110 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_budget : 30848 constantes parcourues ; externes : 44 théorèmes, 40 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_tops : 64150 constantes parcourues ; externes : 210 théorèmes, 83 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_logB : 8 constantes parcourues ; externes : 0 théorèmes, 3 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_m : 8 constantes parcourues ; externes : 0 théorèmes, 3 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_remainder : 70738 constantes parcourues ; externes : 215 théorèmes, 104 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_mainAsk : 59137 constantes parcourues ; externes : 54 théorèmes, 55 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_mainHeight : 71251 constantes parcourues ; externes : 215 théorèmes, 113 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_rootDisc : 34769 constantes parcourues ; externes : 44 théorèmes, 31 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_N : 122501 constantes parcourues ; externes : 3806 théorèmes, 873 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_logLevelTarget : 34815 constantes parcourues ; externes : 47 théorèmes, 50 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_heightPerRow : 122531 constantes parcourues ; externes : 3807 théorèmes, 886 autres (définitions, instances, structures, auto-générées)
+RHClosure.pd_placeOfInt : 64145 constantes parcourues ; externes : 207 théorèmes, 83 autres (définitions, instances, structures, auto-générées)
+
+real	26m23.555s
+user	22m56.217s
+sys	0m18.344s

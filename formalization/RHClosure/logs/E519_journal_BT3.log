@@ -1,0 +1,11 @@
+2026-12-05T18:20:57+00:00 | LECTURE | start BT3
+2026-12-05T18:24:43+00:00 | ESSAI | Scratch_BT3_a imports BS2+BS3 check
+2026-12-05T18:26:48+00:00 | MESURE | Scratch_BT3_a (hyperbola + 3 identites, 4 lemmes mu) compile EXIT=0 ~11s
+2026-12-05T18:28:20+00:00 | PREUVE | Scratch_BT3_b: bt3_block_identity/bound/sum_inv_sqrt/fiber/block_tendsto/tail compiled EXIT=0
+2026-12-05T18:29:13+00:00 | PREUVE | Scratch_BT3_b: bt3_G (convergence Sum c_k/k v(N/k) -> 0) compiled EXIT=0
+2026-12-05T18:31:10+00:00 | PREUVE | Scratch_BT3_all: harmonic, sum_log, S_bound, M_bound compiled EXIT=0 (14s)
+2026-12-05T18:32:37+00:00 | PREUVE | Scratch_BT3_all: bt3_M_little (M=o(N)), bt3_U_limit (Cauchy + reste 1/sqrt) compiled EXIT=0
+2026-12-05T18:34:28+00:00 | PREUVE | bt3_convergence (generique) + bt3_class_limit (WeakPNT_AP) compiled EXIT=0
+2026-12-05T18:35:32+00:00 | PREUVE | bt3_dirichlet_converges, bt3_twisted_mertens_converges, bt3_twisted_psi_tendsto/isLittleO compiled EXIT=0 (assembled scratch)
+2026-12-05T18:35:32+00:00 | FINAL | debut build final StepBT3
+2026-12-05T18:42:01+00:00 | FINAL | fin build StepBT3 EXIT=0

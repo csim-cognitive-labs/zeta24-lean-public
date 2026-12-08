@@ -1,0 +1,7 @@
+2026-12-05T17:03:47+00:00 | LECTURE | brief et StepBQ1 lus; imports BQ1,AX,BQ2-BQ6,BQ8 compatibles (BQ7 exclu: clash BK2), compile de l'import 11s
+2026-12-05T17:03:47+00:00 | PREUVE | obtenus (compilation lean sans erreur, StepBR1.lean ~1750 lignes): br1_enough_forms, br1_remainder_eq, br1_heightLe_volume_ratio_sq, br1_short_forms (own_seesaw, lemmes BQ8), br1_ramifiedColumns_fill_rows/br1_finrank_rows_ne_zero_fill (BQ4, BQ8), br1_heightLe_volume_rows (BQ5), br1_exists_isFitFamily (copie BQ7 partielle: classNumber_le, isApt_*, range_goodLift_le, lifts_auxLift...)
+2026-12-05T17:03:47+00:00 | MESURE | assert_avoids sur br1_local_ceiling: evites = Data.volume_iota_eq_prod_liftVolume, Data.heightLe_liftVolume_ratio, Data.crude_rows, Data.span_short_ramifiedColumns; non evites = finrank_rows_ne_zero, ramifiedColumns_fill_rows, le_of_hasLogBound, CostsSquares.mul, HeightLe.mul/mono/pow, seesaw, bad_share_le, classNumber_le (15 min)
+2026-12-05T17:03:47+00:00 | MESURE | trace_external (1er essai: log vide, 28 min) relance en cours; denominatorLe_rowBudget reste externe (non rejoue)
+2026-12-05T17:27:40+00:00 | MESURE | trace_external x11 : EXIT=137 (tue apres 28 min, 2 essais); abandon du trace groupe, passage au build final
+2026-12-05T17:27:40+00:00 | FINAL | debut build Bridge.StepBR1
+2026-12-05T17:39:00+00:00 | FINAL | build Bridge.StepBR1 EXIT=0, 0 erreur; audit br1_local_ceiling: 30069 theoremes externes (BQ1: 30138), br1_star: 29939, br1_ceiling: 30065; axiomes propext/choice/Quot.sound

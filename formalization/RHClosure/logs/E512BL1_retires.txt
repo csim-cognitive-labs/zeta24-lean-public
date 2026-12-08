@@ -1,0 +1,308 @@
+E512 BL1 : les deux énoncés retirés après deux essais (2026-12-05)
+
+Essai 1 : E512BL1 essai1 EXIT=1 2026-12-05T12:07:00+00:00
+Essai 2 : E512BL1 essai2 EXIT=1 2026-12-05T12:08:44+00:00
+
+=== Source tentée (Bridge/StepBL1.lean, état de l'essai 2) ===
+import Bridge.StepAK
+import Lib.General.LinearAlgebra.ExpSurjective
+import New.Endgame.ShortAndEnough
+
+/-!
+# E512 (BL1) : Hadamard (matrices semi-definies positives) et rationnel a normes prescrites par nos preuves
+
+Deux enonces `own_…` ont l'enonce de `hadamard_det_inequality` (Lib/General/LinearAlgebra/ExpSurjective.lean) et de
+`exists_rat_log_eq_and_padic_norm_eq` (New/Endgame/ShortAndEnough.lean) du paquet externe GRH. Les definitions externes
+sont gardees ; les lemmes externes ne sont pas appeles. Hadamard : par recurrence, complement de Schur de Mathlib
+(`Matrix.PosDef.fromBlocks₂₂`), cas d'une diagonale nulle traite a part. Rationnel : q = ∏ l ^ (g l), normes `ℂ_[l]` de
+Mathlib.
+-/
+
+open ComplexOrder Matrix
+
+namespace RHClosure
+
+lemma own_norm_eq_re {x : ℂ} (hx : 0 ≤ x) : ‖x‖ = x.re := by
+  have h := congrArg Complex.re (Complex.norm_of_nonneg' hx)
+  first
+    | (simp only [Complex.ofReal_re] at h; exact h)
+    | simpa using h
+
+lemma own_norm_sub_le (a t : ℂ) (ha : 0 ≤ a) (ht : 0 ≤ t) (hs : 0 ≤ a - t) : ‖a - t‖ ≤ ‖a‖ := by
+  rw [own_norm_eq_re hs, own_norm_eq_re ha, Complex.sub_re]
+  have := (Complex.nonneg_iff.1 ht).1
+  linarith
+
+lemma own_zero_diag_det {n : Type*} [Fintype n] [DecidableEq n] {z : Matrix n n ℂ} (h : z.PosSemidef)
+    (j : n) (hj : z j j = 0) : z.det = 0 := by
+  have hstar : star (Pi.single j (1 : ℂ) : n → ℂ) = (Pi.single j 1 : n → ℂ) := by
+    ext i
+    by_cases hij : i = j
+    · subst hij
+      simp only [Pi.single_eq_same, star_one]
+    · simp only [Pi.single_eq_of_ne hij, star_zero]
+  have h1 : star (Pi.single j (1 : ℂ) : n → ℂ) ⬝ᵥ z *ᵥ (Pi.single j (1 : ℂ) : n → ℂ) = 0 := by
+    rw [hstar, Matrix.mulVec_single_one, single_dotProduct, one_mul]
+    exact hj
+  have h2 := (h.dotProduct_mulVec_zero_iff).1 h1
+  rw [Matrix.mulVec_single_one] at h2
+  exact Matrix.det_eq_zero_of_column_eq_zero j (fun i => congrFun h2 i)
+
+lemma own_psd_blocks {m n : Type*} [Fintype m] [Fintype n] [DecidableEq m] [DecidableEq n]
+    {w : Matrix (m ⊕ n) (m ⊕ n) ℂ} (hw : w.PosSemidef) :
+    w = Matrix.fromBlocks w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂ := by
+  ext i j
+  rcases i with i | i <;> rcases j with j | j
+  · rfl
+  · rfl
+  · show w (Sum.inr i) (Sum.inl j) = star (w (Sum.inl j) (Sum.inr i))
+    rw [← hw.isHermitian.apply (Sum.inl j) (Sum.inr i), star_star]
+  · rfl
+
+lemma own_hadamard_step (k : ℕ) {w : Matrix (Fin k ⊕ Fin 1) (Fin k ⊕ Fin 1) ℂ} (hw : w.PosSemidef)
+    (hd : w (Sum.inr 0) (Sum.inr 0) ≠ 0)
+    (ih : ∀ S : Matrix (Fin k) (Fin k) ℂ, S.PosSemidef → ‖S.det‖ ≤ ∏ i, ‖S i i‖) :
+    ‖w.det‖ ≤ ‖w (Sum.inr 0) (Sum.inr 0)‖ * ∏ i, ‖w (Sum.inl i) (Sum.inl i)‖ := by
+  have hB := own_psd_blocks hw
+  have hDpsd : w.toBlocks₂₂.PosSemidef := hw.submatrix Sum.inr
+  have hDd : w.toBlocks₂₂.det = w (Sum.inr 0) (Sum.inr 0) := by
+    rw [Matrix.det_unique]
+    rfl
+  have hDdet : w.toBlocks₂₂.det ≠ 0 := by
+    rw [hDd]
+    exact hd
+  have hDpos : w.toBlocks₂₂.PosDef := (hDpsd.posDef_iff_det_ne_zero).2 hDdet
+  haveI : Invertible w.toBlocks₂₂ :=
+    Matrix.invertibleOfIsUnitDet _ (isUnit_iff_ne_zero.2 hDdet)
+  have hS : (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ).PosSemidef := by
+    refine (Matrix.PosDef.fromBlocks₂₂ w.toBlocks₁₁ w.toBlocks₁₂ hDpos).1 ?_
+    rw [← hB]
+    exact hw
+  have hdet : w.det = w.toBlocks₂₂.det *
+      (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ).det := by
+    have key := Matrix.det_fromBlocks₂₂ w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂
+    rw [Matrix.invOf_eq_nonsing_inv] at key
+    exact (congrArg Matrix.det hB).trans key
+  have hdiag : ∀ i, ‖(w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ) i i‖ ≤
+      ‖w (Sum.inl i) (Sum.inl i)‖ := by
+    intro i
+    have ht : (0 : ℂ) ≤ (w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ) i i :=
+      (hDpos.inv.posSemidef.mul_mul_conjTranspose_same w.toBlocks₁₂).diag_nonneg
+    have ha : (0 : ℂ) ≤ w (Sum.inl i) (Sum.inl i) := hw.diag_nonneg
+    have hs : (0 : ℂ) ≤ (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ) i i :=
+      hS.diag_nonneg
+    rw [Matrix.sub_apply] at hs ⊢
+    exact own_norm_sub_le (w (Sum.inl i) (Sum.inl i)) _ ha ht hs
+  rw [hdet, norm_mul, hDd]
+  exact mul_le_mul_of_nonneg_left
+    (le_trans (ih _ hS) (Finset.prod_le_prod₀ (fun i _ => norm_nonneg _) (fun i _ => hdiag i)))
+    (norm_nonneg _)
+
+theorem own_hadamard_aux : ∀ (k : ℕ) (z : Matrix (Fin k) (Fin k) ℂ), z.PosSemidef →
+    ‖z.det‖ ≤ ∏ i, ‖z i i‖ := by
+  intro k
+  induction k with
+  | zero =>
+    intro z _
+    first
+      | simp only [Matrix.det_isEmpty, Finset.univ_eq_empty, Finset.prod_empty, norm_one, le_refl]
+      | simp
+  | succ k ih =>
+    intro z h
+    by_cases h0 : z (Fin.last k) (Fin.last k) = 0
+    · rw [own_zero_diag_det h _ h0, norm_zero]
+      exact Finset.prod_nonneg (fun i _ => norm_nonneg _)
+    · have hw : (z.submatrix (finSumFinEquiv : Fin k ⊕ Fin 1 ≃ Fin (k + 1))
+          (finSumFinEquiv : Fin k ⊕ Fin 1 ≃ Fin (k + 1))).PosSemidef :=
+        h.submatrix _
+      have hstep := own_hadamard_step k hw (fun h' => h0 h') ih
+      rw [Matrix.det_submatrix_equiv_self (finSumFinEquiv : Fin k ⊕ Fin 1 ≃ Fin (k + 1)) z] at hstep
+      have hstep' : ‖z.det‖ ≤ ‖z (Fin.last k) (Fin.last k)‖ *
+          ∏ i : Fin k, ‖z i.castSucc i.castSucc‖ := hstep
+      refine le_of_le_of_eq hstep' ?_
+      rw [Fin.prod_univ_castSucc]
+      exact mul_comm _ _
+
+/-- Énoncé de `hadamard_det_inequality`. -/
+theorem own_hadamard_det_inequality {k} {z : Matrix (Fin k) (Fin k) ℂ} (h : z.PosSemidef) :
+    ‖z.det‖ ≤ ∏ i, ‖z i i‖ :=
+  own_hadamard_aux k z h
+
+lemma own_norm_natCast_padic (l : ℕ) [Fact l.Prime] (n : ℕ) (h : ¬ l ∣ n) : ‖(n : ℂ_[l])‖ = 1 := by
+  have h1 : ‖(n : ℂ_[l])‖ = ‖(n : ℚ_[l])‖ := by
+    have h' := PadicComplex.norm_extends' (p := l) (n : ℚ_[l])
+    first
+      | (simpa using h')
+      | (rw [← h']; congr 1; simp)
+      | (rw [← h']; norm_cast)
+  have h2 : ‖(n : ℚ_[l])‖ = padicNorm l (n : ℚ) := by
+    have h' := Padic.eq_padicNorm (p := l) (n : ℚ)
+    first
+      | exact_mod_cast h'
+      | simpa using h'
+  rw [h1, h2]
+  exact_mod_cast (padicNorm.nat_eq_one_iff (p := l) n).2 h
+
+/-- Énoncé de `exists_rat_log_eq_and_padic_norm_eq`. -/
+theorem own_exists_rat_log_eq_and_padic_norm_eq (T : Finset ℕ) (g : ℕ → ℤ) (hT : ∀ l ∈ T, l.Prime)
+    (h : ∀ l ∉ T, g l = 0) : ∃ q : ℚ, 0 < q ∧ Real.log q = ∑ l ∈ T, g l * Real.log l ∧
+    ∀ l [Fact l.Prime], ‖(q : ℂ_[l])‖ = ‖(l : ℂ_[l])‖ ^ g l := by
+  refine ⟨∏ l ∈ T, (l : ℚ) ^ g l, ?_, ?_, ?_⟩
+  · exact Finset.prod_pos (fun l hl => zpow_pos (Nat.cast_pos.2 (hT l hl).pos) _)
+  · have hcast : (((∏ l ∈ T, (l : ℚ) ^ g l : ℚ)) : ℝ) = ∏ l ∈ T, (l : ℝ) ^ g l := by
+      rw [Rat.cast_prod]
+      refine Finset.prod_congr rfl (fun l _ => ?_)
+      rw [Rat.cast_zpow, Rat.cast_natCast]
+    rw [hcast, Real.log_prod (fun l hl => zpow_ne_zero _ (Nat.cast_ne_zero.2 (hT l hl).ne_zero))]
+    refine Finset.sum_congr rfl (fun l _ => ?_)
+    rw [Real.log_zpow]
+  · intro l _
+    have hlp : l.Prime := Fact.out
+    have hq : (((∏ l' ∈ T, (l' : ℚ) ^ g l' : ℚ)) : ℂ_[l]) = ∏ l' ∈ T, (l' : ℂ_[l]) ^ g l' := by
+      rw [Rat.cast_prod]
+      refine Finset.prod_congr rfl (fun x _ => ?_)
+      rw [Rat.cast_zpow, Rat.cast_natCast]
+    rw [hq, norm_prod, Finset.prod_congr rfl (fun (x : ℕ) _ => norm_zpow (x : ℂ_[l]) (g x))]
+    exact Finset.prod_eq_single l
+      (fun b hb hbl => by
+        have hb' := hT b hb
+        have hnd : ¬ l ∣ b := fun hd => hbl ((Nat.prime_dvd_prime_iff_eq hlp hb').1 hd).symm
+        rw [own_norm_natCast_padic l b hnd, one_zpow])
+      (fun hl => by rw [h l hl, zpow_zero])
+
+end RHClosure
+
+#print axioms RHClosure.own_hadamard_det_inequality
+#print axioms RHClosure.own_exists_rat_log_eq_and_padic_norm_eq
+
+assert_avoids RHClosure.own_hadamard_det_inequality : hadamard_det_inequality fischer_det_inequality
+assert_avoids RHClosure.own_exists_rat_log_eq_and_padic_norm_eq : exists_rat_log_eq_and_padic_norm_eq
+
+audit_external RHClosure.own_hadamard_det_inequality
+audit_external RHClosure.own_exists_rat_log_eq_and_padic_norm_eq
+
+=== Erreurs de l'essai 1 ===
+6074:error: Bridge/StepBL1.lean:32:33: Application type mismatch: The argument
+6075-  1
+6076-has type
+6077-  ℂ
+6078-but is expected to have type
+6079-  ?m.21 j
+6080-in the application
+6081-  Pi.single j 1
+6082-warning: Bridge/StepBL1.lean:69:2: Try this: 
+6083-  haveI̵
+6084-
+6085-The goal is a proposition, so `have` is preferred over `haveI`.
+6086-The difference between `have` and `haveI` is that `haveI` inlines the value.
+--
+6090:error: Bridge/StepBL1.lean:78:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+6091-  (fromBlocks ?A ?B ?C ?D).det
+6092-in the target expression
+6093-  (fromBlocks w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂).det =
+6094-    w.toBlocks₂₂.det * (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ).det
+6095-
+6096-k : ℕ
+6097-w : Matrix (Fin k ⊕ Fin 1) (Fin k ⊕ Fin 1) ℂ
+6098-hw : w.PosSemidef
+6099-hd : w (Sum.inr 0) (Sum.inr 0) ≠ 0
+6100-ih : ∀ (S : Matrix (Fin k) (Fin k) ℂ), S.PosSemidef → ‖S.det‖ ≤ ∏ i, ‖S i i‖
+6101-hB : w = fromBlocks w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂
+6102-hDpsd : w.toBlocks₂₂.PosSemidef
+--
+6110:error: Bridge/StepBL1.lean:91:25: Function expected at
+6111-  Finset.prod_le_prod fun i x ↦ norm_nonneg (?m.617 i)
+6112-but this term has type
+6113-  ∏ i ∈ ?m.605, 0 ≤ ∏ i ∈ ?m.605, ‖?m.617 i‖
+6114-
+6115-Note: Expected a function because this term is being applied to the argument
+6116-  (fun i _ => hdiag i)
+6117-warning: Bridge/StepBL1.lean:102:8: this tactic is never executed
+6118-
+6119-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+6120-warning: Bridge/StepBL1.lean:102:8: Unused tactic linter: `simp` does nothing.
+6121-
+6122-Note: This linter can be disabled with `set_option linter.unusedTactic false`
+6123:error: Bridge/StepBL1.lean:132:26: Invalid field `eq_padicNorm`: The environment does not contain `AbsoluteValue.eq_padicNorm`, so it is not possible to project the field `eq_padicNorm` from an expression
+6124-  padicNormE
+6125-of type `AbsoluteValue ℚ_[?m.42] ℚ`
+6126:error: Bridge/StepBL1.lean:137:2: Type mismatch
+6127-  (padicNorm.nat_eq_one_iff n).mpr h
+6128-has type
+6129-  padicNorm l ↑n = 1
+6130-but is expected to have type
+6131-  ↑(padicNorm l ↑n) = 1
+6132:error: Bridge/StepBL1.lean:158:82: Application type mismatch: The argument
+6133-  x
+6134-has type
+6135-  ℂ_[l]
+6136-but is expected to have type
+6137-  ℕ
+6138-in the application
+6139-  g x
+6140-info: Bridge/StepBL1.lean:168:0: 'RHClosure.own_hadamard_det_inequality' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+6141-info: Bridge/StepBL1.lean:169:0: 'RHClosure.own_exists_rat_log_eq_and_padic_norm_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+6142-info: Bridge/StepBL1.lean:171:0: RHClosure.own_hadamard_det_inequality ne dépend d'aucune des constantes interdites (22029 constantes parcourues)
+6143-info: Bridge/StepBL1.lean:172:0: RHClosure.own_exists_rat_log_eq_and_padic_norm_eq ne dépend d'aucune des constantes interdites (36229 constantes parcourues)
+6144-info: Bridge/StepBL1.lean:174:0: RHClosure.own_hadamard_det_inequality : 22029 constantes parcourues ; externes : 0 théorèmes, 0 autres (définitions, instances, structures, auto-générées)
+
+=== Erreurs de l'essai 2 ===
+6074:error: Bridge/StepBL1.lean:35:4: unsolved goals
+6075-case pos
+6076-n : Type u_1
+6077-inst✝¹ : Fintype n
+6078-inst✝ : DecidableEq n
+6079-z : Matrix n n ℂ
+6080-h : z.PosSemidef
+6081-i : n
+6082-hj : z i i = 0
+6083-⊢ star (Pi.single i 1) i = 1
+6084:error: Bridge/StepBL1.lean:37:4: unsolved goals
+6085-case neg
+6086-n : Type u_1
+6087-inst✝¹ : Fintype n
+6088-inst✝ : DecidableEq n
+6089-z : Matrix n n ℂ
+6090-h : z.PosSemidef
+6091-j : n
+6092-hj : z j j = 0
+6093-i : n
+6094-hij : ¬i = j
+6095-⊢ star (Pi.single j 1) i = 0
+6096-warning: Bridge/StepBL1.lean:36:36: This simp argument is unused:
+--
+6118:error: Bridge/StepBL1.lean:79:41: Application type mismatch: The argument
+6119-  key
+6120-has type
+6121-  @det (Fin k ⊕ Fin 1) (fun a b ↦ instDecidableEqSum a b) (instFintypeSum (Fin k) (Fin 1)) ℂ Complex.commRing
+6122-      (fromBlocks w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂) =
+6123-    w.toBlocks₂₂.det * (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ).det
+6124-but is expected to have type
+6125-  @det (Fin k ⊕ Fin 1) (Classical.decEq (Fin k ⊕ Fin 1)) (instFintypeSum (Fin k) (Fin 1)) ℂ Complex.commRing
+6126-      (fromBlocks w.toBlocks₁₁ w.toBlocks₁₂ w.toBlocks₁₂ᴴ w.toBlocks₂₂) =
+6127-    w.toBlocks₂₂.det * (w.toBlocks₁₁ - w.toBlocks₁₂ * w.toBlocks₂₂⁻¹ * w.toBlocks₁₂ᴴ).det
+6128-in the application
+6129-  Eq.trans (congrArg det hB) key
+6130-warning: Bridge/StepBL1.lean:103:8: this tactic is never executed
+--
+6154:error: Bridge/StepBL1.lean:164:44: Ambiguous term
+6155-  one_zpow
+6156-Possible interpretations:
+6157-  _root_.one_zpow : ∀ (n : ℤ), 1 ^ n = 1
+6158-  
+6159-  Matrix.one_zpow : ∀ (n : ℤ), 1 ^ n = 1
+6160:error: Bridge/StepBL1.lean:161:23: unsolved goals
+6161-T : Finset ℕ
+6162-g : ℕ → ℤ
+6163-hT : ∀ l ∈ T, Nat.Prime l
+6164-h : ∀ l ∉ T, g l = 0
+6165-l : ℕ
+6166-inst✝ : Fact (Nat.Prime l)
+6167-hlp : Nat.Prime l
+6168-hq : ↑(∏ l' ∈ T, ↑l' ^ g l') = ∏ l' ∈ T, ↑l' ^ g l'
+6169-b : ℕ
+6170-hb : b ∈ T
+6171-hbl : b ≠ l
+6172-hb' : Nat.Prime b
+
+Lecture (non testée) : essai 2, trois défauts d'écriture Lean : étoile d'un vecteur Pi.single non réduite ; instances DecidableEq différentes autour de Matrix.det_fromBlocks₂₂ ; one_zpow ambigu sous open Matrix. Aucun défaut mathématique identifié. audit_external des deux énoncés : 0 théorème externe, mais avec sorryAx, donc sans valeur.

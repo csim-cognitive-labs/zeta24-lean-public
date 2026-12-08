@@ -1,0 +1,7 @@
+2026-12-05T18:20:25+00:00 | LECTURE | start BT1
+2026-12-05T18:21:53+00:00 | LECTURE | WeakPNT_AP (Wiener.lean:3642) = psi-version exposed; chr/chr_period_sum in StepBS3; plan: CRT split, no error terms since chr(d|k)=0
+2026-12-05T18:23:50+00:00 | ESSAI | StepBT1.lean first compile, 117s
+2026-12-05T18:25:47+00:00 | ESSAI | StepBT1.lean compile 2, 113s
+2026-12-05T18:27:44+00:00 | PREUVE | bt1_lambdaSum_one_tendsto and _junction obtained, 0 errors
+2026-12-05T18:27:44+00:00 | FINAL | start lake build
+2026-12-05T18:29:43+00:00 | FINAL | end: E519BT1 final EXIT=0 2026-12-05T18:29:43+00:00

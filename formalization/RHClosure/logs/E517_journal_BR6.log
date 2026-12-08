@@ -1,0 +1,5 @@
+2026-12-05T17:03:57+00:00 | PREUVE | obtained (compiled in single-file checks, statement rfl-checked): own_sum_height_mul_kappa_le, own_scalarFin_centralGen_mem, own_card_stdClasses_le_exp, own_mul_collisionSum_le_loss, own_gaugeLe_collisionSum, own_gaugeLe_pow_jetCeil_smul, own_gaugeLe_Bmu_of_isMarked, own_hasType_prod_markOperator_pow, own_weylNormSq_Bmu_le (with own jetSize_le_add re-proof)
+2026-12-05T17:03:57+00:00 | ESSAI | abandoned: exists_isMarked (needs l != star l from action of Phi on FinPlace), gaugeLe_one (single application of external gaugeLe_chain/restrictToY), span_isShort_eq_top and finrank_ker_one_sub_centralGen_le (not attempted: heavy external inputs)
+2026-12-05T17:03:57+00:00 | FINAL | final build Bridge.StepBR6 started earlier, log logs/E517BR6_final.log, no EXIT line yet
+2026-12-05T17:12:20+00:00 | FINAL | lake build Bridge.StepBR6: dependency replay done, lean compiling StepBR6.lean (13 min CPU at this point)
+2026-12-05T17:16:43+00:00 | FINAL | Bridge.StepBR6 built EXIT=0, 0 errors, module build 1027s; 9 own statements, all assert_avoids pass, axioms propext/Classical.choice/Quot.sound

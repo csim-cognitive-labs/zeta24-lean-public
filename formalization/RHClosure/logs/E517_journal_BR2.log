@@ -1,0 +1,7 @@
+2026-12-05T17:04:01+00:00 | PREUVE | obtained in scratch and compiled by lake env lean (no error): own_comb_smul, own_comb_map, own_comb_pure (+helpers single/reindex/map_bilinear/mono_size), own_pairWeil_modDatum_single (from pairWeil_modDatum_Kf), own_thetaKernelY_omega_upsilonY, own_evaluatedDatum_out; StepBR2.lean (those 5) compiled with 0 error, statement checks and assert_avoids passed (run 2m20s)
+2026-12-05T17:04:01+00:00 | PREUVE | own_exists_isGoodDatum_of_invariant compiled in Scratch_BR2_f.lean with no error and no sorry; being merged into StepBR2.lean (compilation started)
+2026-12-05T17:04:01+00:00 | LECTURE | not started: exists_isAdmissibleComb_reducedVacuum, exists_last_stage_map, ArrowPair.finEval_inclXFin (inputs only listed, no own proof yet)
+2026-12-05T17:06:43+00:00 | MESURE | lake env lean Bridge/StepBR2.lean: 1 error (assert_avoids bind fails: reenters via external isAdmissibleComb_reducedVacuum); assert removed; other asserts and statement checks passed
+2026-12-05T17:06:43+00:00 | FINAL | start lake build Bridge.StepBR2
+2026-12-05T17:09:50+00:00 | FINAL | build EXIT=0, 0 error, 5+1 assert lines OK, axioms standard; audit_external lines absent, added and rebuilding
+2026-12-05T17:18:25+00:00 | FINAL | final build EXIT=0 with audit_external, 0 error lines

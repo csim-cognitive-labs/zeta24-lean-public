@@ -1,0 +1,7 @@
+2026-12-08T13:26:37+00:00 BV1 lecture brief, StepA/B/D/E/F; point 1 ecrit
+2026-12-08T13:28:51+00:00 BV1 releve : 86 enonces lus dans H4c_enonces.json ; scratch de classification ecrit
+2026-12-08T13:29:16+00:00 BV1 point 1 compile sans erreur (lean direct)
+2026-12-08T13:29:45+00:00 BV1 classification: 44 sans hypothese Prop, 42 avec ; conditionnels fermes : H0 canonicalZero 1 (11), DemandBoundedAtMeetings (2), conservation (1)
+2026-12-08T13:30:39+00:00 BV1 ajout lemmes contrainte_amorce/loi_locale/demande_bornee + 14 decharges ; essai compilation
+2026-12-08T13:31:12+00:00 BV1 compile propre en lean direct ; lancement build final
+2026-12-08T13:31:32+00:00 BV1 build final EXIT=0, axiomes standard
