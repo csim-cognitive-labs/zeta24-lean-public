@@ -1,0 +1,672 @@
+[
+  {
+    "low": 1000000,
+    "high_exclusive": 3000000,
+    "width": 2000000,
+    "address_midpoint": 2000000.0,
+    "log_address": 14.508657738524219,
+    "prime_count": 138318,
+    "state_share": {
+      "1": 0.4996312844315273,
+      "5": 0.5003687155684726
+    },
+    "transition_counts": {
+      "1->1": 29593,
+      "1->5": 39515,
+      "5->1": 39514,
+      "5->5": 29695
+    },
+    "transition_shares": {
+      "1->1": 0.21395056283753985,
+      "1->5": 0.28568433381290803,
+      "5->1": 0.28567710404360996,
+      "5->5": 0.21468799930594215
+    },
+    "transition_matrix_conditional": {
+      "1->1": 0.42821381026798633,
+      "1->5": 0.5717861897320137,
+      "5->1": 0.5709373058417258,
+      "5->5": 0.4290626941582742
+    },
+    "switch_probability": 0.571361437856518,
+    "stay_probability": 0.42863856214348195,
+    "gap_by_transition": {
+      "1->1": {
+        "count": 29593,
+        "mean_gap": 15.986686040617714,
+        "median_gap": 12,
+        "mean_gap_over_log_address": 1.1018721599703154,
+        "median_gap_over_log_address": 0.8270923621098948
+      },
+      "1->5": {
+        "count": 39515,
+        "mean_gap": 14.186713906111603,
+        "median_gap": 10,
+        "mean_gap_over_log_address": 0.9778102262652614,
+        "median_gap_over_log_address": 0.6892436350915789
+      },
+      "5->1": {
+        "count": 39514,
+        "mean_gap": 12.475780735941692,
+        "median_gap": 8.0,
+        "mean_gap_over_log_address": 0.8598852465045946,
+        "median_gap_over_log_address": 0.5513949080732632
+      },
+      "5->5": {
+        "count": 29695,
+        "mean_gap": 15.94025930291295,
+        "median_gap": 12,
+        "mean_gap_over_log_address": 1.098672226624208,
+        "median_gap_over_log_address": 0.8270923621098948
+      }
+    },
+    "gap_leading_to_switch": {
+      "count": 79029,
+      "mean_gap_over_log_address": 0.9188484824716795,
+      "median_gap_over_log_address": 0.6892436350915789
+    },
+    "gap_leading_to_stay": {
+      "count": 59288,
+      "mean_gap_over_log_address": 1.1002694406896405,
+      "median_gap_over_log_address": 0.8270923621098948
+    },
+    "dwell_by_state": {
+      "1": {
+        "complete_runs": 39514,
+        "mean_run_primes": 1.748899124360986,
+        "median_run_primes": 1.0,
+        "max_run_primes": 13,
+        "prob_run_at_least_2": 0.4477147340183226,
+        "prob_run_at_least_3": 0.1843650351774055,
+        "prob_run_at_least_5": 0.02748392974641899,
+        "mean_residence_time": 26.159032241737105,
+        "median_residence_time": 22.0,
+        "mean_residence_over_log_address": 1.8029946472772698
+      },
+      "5": {
+        "complete_runs": 39514,
+        "mean_run_primes": 1.7514045654704662,
+        "median_run_primes": 1.0,
+        "max_run_primes": 12,
+        "prob_run_at_least_2": 0.44718327681328135,
+        "prob_run_at_least_3": 0.18466872500885761,
+        "prob_run_at_least_5": 0.027990079465505895,
+        "mean_residence_time": 24.45300399858278,
+        "median_residence_time": 20.0,
+        "mean_residence_over_log_address": 1.685407736489211
+      }
+    },
+    "switch_hazard_by_run_age": {
+      "1": {
+        "denominator": 79030,
+        "switch_probability": 0.5525370112615462
+      },
+      "2": {
+        "denominator": 35363,
+        "switch_probability": 0.5876198286344484
+      },
+      "3": {
+        "denominator": 14583,
+        "switch_probability": 0.6047452513200302
+      },
+      "4": {
+        "denominator": 5764,
+        "switch_probability": 0.6195350451075642
+      },
+      "5": {
+        "denominator": 2192,
+        "switch_probability": 0.6108576642335767
+      },
+      "6": {
+        "denominator": 853,
+        "switch_probability": 0.6037514654161782
+      },
+      "7": {
+        "denominator": 338,
+        "switch_probability": 0.6242603550295858
+      },
+      "8": {
+        "denominator": 127,
+        "switch_probability": 0.6614173228346457
+      }
+    },
+    "mean_gap": 14.459509677046205,
+    "mean_gap_over_log_address": 0.9966125011449188
+  },
+  {
+    "low": 100000000,
+    "high_exclusive": 102000000,
+    "width": 2000000,
+    "address_midpoint": 101000000.0,
+    "log_address": 18.430631074805532,
+    "prime_count": 108524,
+    "state_share": {
+      "1": 0.498986399321809,
+      "5": 0.501013600678191
+    },
+    "transition_counts": {
+      "1->1": 24020,
+      "1->5": 30132,
+      "5->1": 30132,
+      "5->5": 24239
+    },
+    "transition_shares": {
+      "1->1": 0.2213355694184643,
+      "1->5": 0.2776554278816472,
+      "5->1": 0.2776554278816472,
+      "5->5": 0.2233535748182413
+    },
+    "transition_matrix_conditional": {
+      "1->1": 0.4435662579406116,
+      "1->5": 0.5564337420593883,
+      "5->1": 0.5541924923212742,
+      "5->5": 0.4458075076787258
+    },
+    "switch_probability": 0.5553108557632944,
+    "stay_probability": 0.4446891442367056,
+    "gap_by_transition": {
+      "1->1": {
+        "count": 24020,
+        "mean_gap": 19.993338884263114,
+        "median_gap": 18.0,
+        "mean_gap_over_log_address": 1.0847886218933538,
+        "median_gap_over_log_address": 0.9766350336536116
+      },
+      "1->5": {
+        "count": 30132,
+        "mean_gap": 17.85742731979291,
+        "median_gap": 10.0,
+        "mean_gap_over_log_address": 0.9688993961907152,
+        "median_gap_over_log_address": 0.5425750186964509
+      },
+      "5->1": {
+        "count": 30132,
+        "mean_gap": 16.518120270808442,
+        "median_gap": 14.0,
+        "mean_gap_over_log_address": 0.8962319414764114,
+        "median_gap_over_log_address": 0.7596050261750312
+      },
+      "5->5": {
+        "count": 24239,
+        "mean_gap": 19.9644374767936,
+        "median_gap": 18,
+        "mean_gap_over_log_address": 1.0832205037235412,
+        "median_gap_over_log_address": 0.9766350336536116
+      }
+    },
+    "gap_leading_to_switch": {
+      "count": 60264,
+      "mean_gap_over_log_address": 0.9325656688335634,
+      "median_gap_over_log_address": 0.7596050261750312
+    },
+    "gap_leading_to_stay": {
+      "count": 48259,
+      "mean_gap_over_log_address": 1.0840010047376296,
+      "median_gap_over_log_address": 0.9766350336536116
+    },
+    "dwell_by_state": {
+      "1": {
+        "complete_runs": 30132,
+        "mean_run_primes": 1.7971591663347937,
+        "median_run_primes": 1.0,
+        "max_run_primes": 12,
+        "prob_run_at_least_2": 0.458150803132882,
+        "prob_run_at_least_3": 0.1991570423470065,
+        "prob_run_at_least_5": 0.03365193150139387,
+        "mean_residence_time": 33.79530067702111,
+        "median_residence_time": 22.0,
+        "mean_residence_over_log_address": 1.8336485896686907
+      },
+      "5": {
+        "complete_runs": 30131,
+        "mean_run_primes": 1.8044206962928546,
+        "median_run_primes": 1,
+        "max_run_primes": 12,
+        "prob_run_at_least_2": 0.4613520958481298,
+        "prob_run_at_least_3": 0.19942915933755934,
+        "prob_run_at_least_5": 0.034615512263117716,
+        "mean_residence_time": 32.57807573595301,
+        "median_residence_time": 20,
+        "mean_residence_over_log_address": 1.7676050051529095
+      }
+    },
+    "switch_hazard_by_run_age": {
+      "1": {
+        "denominator": 60264,
+        "switch_probability": 0.5402396123722288
+      },
+      "2": {
+        "denominator": 27707,
+        "switch_probability": 0.566535532536904
+      },
+      "3": {
+        "denominator": 12010,
+        "switch_probability": 0.57751873438801
+      },
+      "4": {
+        "denominator": 5074,
+        "switch_probability": 0.5945999211667323
+      },
+      "5": {
+        "denominator": 2057,
+        "switch_probability": 0.6062226543509966
+      },
+      "6": {
+        "denominator": 810,
+        "switch_probability": 0.5580246913580247
+      },
+      "7": {
+        "denominator": 358,
+        "switch_probability": 0.6005586592178771
+      },
+      "8": {
+        "denominator": 143,
+        "switch_probability": 0.6013986013986014
+      }
+    },
+    "mean_gap": 18.428922901136165,
+    "mean_gap_over_log_address": 0.9999073187639406
+  },
+  {
+    "low": 10000000000,
+    "high_exclusive": 10002000000,
+    "width": 2000000,
+    "address_midpoint": 10001000000.0,
+    "log_address": 23.02595092494079,
+    "prime_count": 86817,
+    "state_share": {
+      "1": 0.5003397952014006,
+      "5": 0.49966020479859935
+    },
+    "transition_counts": {
+      "1->1": 19669,
+      "1->5": 23768,
+      "5->1": 23769,
+      "5->5": 19610
+    },
+    "transition_shares": {
+      "1->1": 0.22655962034647992,
+      "1->5": 0.2737744194618503,
+      "5->1": 0.2737859380759307,
+      "5->5": 0.22588002211573904
+    },
+    "transition_matrix_conditional": {
+      "1->1": 0.4528167230701936,
+      "1->5": 0.5471832769298064,
+      "5->1": 0.5479379423223218,
+      "5->5": 0.45206205767767815
+    },
+    "switch_probability": 0.5475603575377811,
+    "stay_probability": 0.4524396424622189,
+    "gap_by_transition": {
+      "1->1": {
+        "count": 19669,
+        "mean_gap": 24.90538410697036,
+        "median_gap": 18,
+        "mean_gap_over_log_address": 1.0816223915423115,
+        "median_gap_over_log_address": 0.7817266725997891
+      },
+      "1->5": {
+        "count": 23768,
+        "mean_gap": 22.224671827667454,
+        "median_gap": 16.0,
+        "mean_gap_over_log_address": 0.9652010420813751,
+        "median_gap_over_log_address": 0.6948681534220348
+      },
+      "5->1": {
+        "count": 23769,
+        "mean_gap": 20.933737220749716,
+        "median_gap": 14,
+        "mean_gap_over_log_address": 0.9091367079252796,
+        "median_gap_over_log_address": 0.6080096342442805
+      },
+      "5->5": {
+        "count": 19610,
+        "mean_gap": 24.69607343192249,
+        "median_gap": 18.0,
+        "mean_gap_over_log_address": 1.0725321839009345,
+        "median_gap_over_log_address": 0.7817266725997891
+      }
+    },
+    "gap_leading_to_switch": {
+      "count": 47537,
+      "mean_gap_over_log_address": 0.9371682853117801,
+      "median_gap_over_log_address": 0.6948681534220348
+    },
+    "gap_leading_to_stay": {
+      "count": 39279,
+      "mean_gap_over_log_address": 1.0770841148079904,
+      "median_gap_over_log_address": 0.7817266725997891
+    },
+    "dwell_by_state": {
+      "1": {
+        "complete_runs": 23768,
+        "mean_run_primes": 1.8274991585324807,
+        "median_run_primes": 1.0,
+        "max_run_primes": 13,
+        "prob_run_at_least_2": 0.4633120161561764,
+        "prob_run_at_least_3": 0.20426624032312352,
+        "prob_run_at_least_5": 0.03954897340962639,
+        "mean_residence_time": 42.834651632446985,
+        "median_residence_time": 28.0,
+        "mean_residence_over_log_address": 1.8602772051446614
+      },
+      "5": {
+        "complete_runs": 23768,
+        "mean_run_primes": 1.8250589027263548,
+        "median_run_primes": 1.0,
+        "max_run_primes": 14,
+        "prob_run_at_least_2": 0.4658784920902053,
+        "prob_run_at_least_3": 0.2060753954897341,
+        "prob_run_at_least_5": 0.037403231235274316,
+        "mean_residence_time": 41.30974419387412,
+        "median_residence_time": 26.0,
+        "mean_residence_over_log_address": 1.7940516041458705
+      }
+    },
+    "switch_hazard_by_run_age": {
+      "1": {
+        "denominator": 47538,
+        "switch_probability": 0.5354032563422946
+      },
+      "2": {
+        "denominator": 22085,
+        "switch_probability": 0.5583880461851936
+      },
+      "3": {
+        "denominator": 9753,
+        "switch_probability": 0.5617758638367681
+      },
+      "4": {
+        "denominator": 4274,
+        "switch_probability": 0.5720636406176883
+      },
+      "5": {
+        "denominator": 1829,
+        "switch_probability": 0.5828321487151449
+      },
+      "6": {
+        "denominator": 763,
+        "switch_probability": 0.5766710353866317
+      },
+      "7": {
+        "denominator": 323,
+        "switch_probability": 0.5758513931888545
+      },
+      "8": {
+        "denominator": 137,
+        "switch_probability": 0.5182481751824818
+      }
+    },
+    "mean_gap": 23.03681349060081,
+    "mean_gap_over_log_address": 1.0004717531838503
+  },
+  {
+    "low": 1000000000000,
+    "high_exclusive": 1000002000000,
+    "width": 2000000,
+    "address_midpoint": 1000001000000.0,
+    "log_address": 27.631022115928047,
+    "prime_count": 72413,
+    "state_share": {
+      "1": 0.500200240288346,
+      "5": 0.49979975971165397
+    },
+    "transition_counts": {
+      "1->1": 16625,
+      "1->5": 19595,
+      "5->1": 19595,
+      "5->5": 16597
+    },
+    "transition_shares": {
+      "1->1": 0.2295890183947412,
+      "1->5": 0.2706043197260123,
+      "5->1": 0.2706043197260123,
+      "5->5": 0.22920234215323426
+    },
+    "transition_matrix_conditional": {
+      "1->1": 0.4590005521811154,
+      "1->5": 0.5409994478188846,
+      "5->1": 0.5414179929266136,
+      "5->5": 0.45858200707338637
+    },
+    "switch_probability": 0.5412086394520246,
+    "stay_probability": 0.4587913605479754,
+    "gap_by_transition": {
+      "1->1": {
+        "count": 16625,
+        "mean_gap": 29.46442105263158,
+        "median_gap": 24,
+        "mean_gap_over_log_address": 1.0663529177100783,
+        "median_gap_over_log_address": 0.8685889323712377
+      },
+      "1->5": {
+        "count": 19595,
+        "mean_gap": 26.96749170706813,
+        "median_gap": 22,
+        "mean_gap_over_log_address": 0.9759860346071881,
+        "median_gap_over_log_address": 0.7962065213403012
+      },
+      "5->1": {
+        "count": 19595,
+        "mean_gap": 25.089053329931104,
+        "median_gap": 20,
+        "mean_gap_over_log_address": 0.9080030852520793,
+        "median_gap_over_log_address": 0.7238241103093648
+      },
+      "5->5": {
+        "count": 16597,
+        "mean_gap": 29.522443815147316,
+        "median_gap": 24,
+        "mean_gap_over_log_address": 1.0684528314328607,
+        "median_gap_over_log_address": 0.8685889323712377
+      }
+    },
+    "gap_leading_to_switch": {
+      "count": 39190,
+      "mean_gap_over_log_address": 0.9419945599296337,
+      "median_gap_over_log_address": 0.7238241103093648
+    },
+    "gap_leading_to_stay": {
+      "count": 33222,
+      "mean_gap_over_log_address": 1.0674019896520752,
+      "median_gap_over_log_address": 0.8685889323712377
+    },
+    "dwell_by_state": {
+      "1": {
+        "complete_runs": 19594,
+        "mean_run_primes": 1.8484229866285597,
+        "median_run_primes": 1.0,
+        "max_run_primes": 13,
+        "prob_run_at_least_2": 0.4692252730427682,
+        "prob_run_at_least_3": 0.21082984587118506,
+        "prob_run_at_least_5": 0.04256405021945493,
+        "mean_residence_time": 51.96723486781668,
+        "median_residence_time": 40.0,
+        "mean_residence_over_log_address": 1.8807568771717602
+      },
+      "5": {
+        "complete_runs": 19595,
+        "mean_run_primes": 1.8470017861699413,
+        "median_run_primes": 1,
+        "max_run_primes": 12,
+        "prob_run_at_least_2": 0.46465935187547847,
+        "prob_run_at_least_3": 0.21199285532023476,
+        "prob_run_at_least_5": 0.04235774432253126,
+        "mean_residence_time": 50.094615973462616,
+        "median_residence_time": 38,
+        "mean_residence_over_log_address": 1.8129845419140436
+      }
+    },
+    "switch_hazard_by_run_age": {
+      "1": {
+        "denominator": 39191,
+        "switch_probability": 0.5330560587890076
+      },
+      "2": {
+        "denominator": 18299,
+        "switch_probability": 0.5472430187441937
+      },
+      "3": {
+        "denominator": 8285,
+        "switch_probability": 0.5593240796620398
+      },
+      "4": {
+        "denominator": 3651,
+        "switch_probability": 0.5442344563133388
+      },
+      "5": {
+        "denominator": 1664,
+        "switch_probability": 0.5564903846153846
+      },
+      "6": {
+        "denominator": 738,
+        "switch_probability": 0.5460704607046071
+      },
+      "7": {
+        "denominator": 335,
+        "switch_probability": 0.582089552238806
+      },
+      "8": {
+        "denominator": 140,
+        "switch_probability": 0.5142857142857142
+      }
+    },
+    "mean_gap": 27.61804673258576,
+    "mean_gap_over_log_address": 0.9995304052348173
+  },
+  {
+    "low": 100000000000000,
+    "high_exclusive": 100000002000000,
+    "width": 2000000,
+    "address_midpoint": 100000001000000.0,
+    "log_address": 32.23619131191664,
+    "prime_count": 61781,
+    "state_share": {
+      "1": 0.5000242793091727,
+      "5": 0.4999757206908273
+    },
+    "transition_counts": {
+      "1->1": 14247,
+      "1->5": 16645,
+      "5->1": 16645,
+      "5->5": 14243
+    },
+    "transition_shares": {
+      "1->1": 0.23060861120103593,
+      "1->5": 0.2694237617351894,
+      "5->1": 0.2694237617351894,
+      "5->5": 0.2305438653285853
+    },
+    "transition_matrix_conditional": {
+      "1->1": 0.46118736242392855,
+      "1->5": 0.5388126375760715,
+      "5->1": 0.5388824138824139,
+      "5->5": 0.46111758611758613
+    },
+    "switch_probability": 0.5388475234703788,
+    "stay_probability": 0.4611524765296212,
+    "gap_by_transition": {
+      "1->1": {
+        "count": 14247,
+        "mean_gap": 33.870288481785636,
+        "median_gap": 24,
+        "mean_gap_over_log_address": 1.0506913845391197,
+        "median_gap_over_log_address": 0.7445048258889071
+      },
+      "1->5": {
+        "count": 16645,
+        "mean_gap": 31.92514268549114,
+        "median_gap": 22,
+        "mean_gap_over_log_address": 0.9903509498558374,
+        "median_gap_over_log_address": 0.6824627570648315
+      },
+      "5->1": {
+        "count": 16645,
+        "mean_gap": 29.91216581556023,
+        "median_gap": 20,
+        "mean_gap_over_log_address": 0.9279063251030745,
+        "median_gap_over_log_address": 0.6204206882407559
+      },
+      "5->5": {
+        "count": 14243,
+        "mean_gap": 34.27157200028084,
+        "median_gap": 24,
+        "mean_gap_over_log_address": 1.063139614375343,
+        "median_gap_over_log_address": 0.7445048258889071
+      }
+    },
+    "gap_leading_to_switch": {
+      "count": 33290,
+      "mean_gap_over_log_address": 0.959128637479456,
+      "median_gap_over_log_address": 0.6824627570648315
+    },
+    "gap_leading_to_stay": {
+      "count": 28490,
+      "mean_gap_over_log_address": 1.056914625590623,
+      "median_gap_over_log_address": 0.7445048258889071
+    },
+    "dwell_by_state": {
+      "1": {
+        "complete_runs": 16645,
+        "mean_run_primes": 1.8559327125262841,
+        "median_run_primes": 1,
+        "max_run_primes": 11,
+        "prob_run_at_least_2": 0.4701111444878342,
+        "prob_run_at_least_3": 0.2128567137278462,
+        "prob_run_at_least_5": 0.044457795133673775,
+        "mean_residence_time": 60.91583057975368,
+        "median_residence_time": 40,
+        "mean_residence_over_log_address": 1.8896720766524033
+      },
+      "5": {
+        "complete_runs": 16644,
+        "mean_run_primes": 1.8555635664503725,
+        "median_run_primes": 1.0,
+        "max_run_primes": 13,
+        "prob_run_at_least_2": 0.4671953857245854,
+        "prob_run_at_least_3": 0.2145517904349916,
+        "prob_run_at_least_5": 0.04307858687815429,
+        "mean_residence_time": 59.23359769286229,
+        "median_residence_time": 44.0,
+        "mean_residence_over_log_address": 1.8374874723790837
+      }
+    },
+    "switch_hazard_by_run_age": {
+      "1": {
+        "denominator": 33291,
+        "switch_probability": 0.5313147697575922
+      },
+      "2": {
+        "denominator": 15602,
+        "switch_probability": 0.5439687219587233
+      },
+      "3": {
+        "denominator": 7115,
+        "switch_probability": 0.5471539002108222
+      },
+      "4": {
+        "denominator": 3222,
+        "switch_probability": 0.547796399751707
+      },
+      "5": {
+        "denominator": 1457,
+        "switch_probability": 0.5778997940974605
+      },
+      "6": {
+        "denominator": 615,
+        "switch_probability": 0.5479674796747968
+      },
+      "7": {
+        "denominator": 278,
+        "switch_probability": 0.564748201438849
+      },
+      "8": {
+        "denominator": 121,
+        "switch_probability": 0.5867768595041323
+      }
+    },
+    "mean_gap": 32.37232113952736,
+    "mean_gap_over_log_address": 1.0042228880668167
+  }
+]
