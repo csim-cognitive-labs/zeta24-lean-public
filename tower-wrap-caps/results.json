@@ -1,0 +1,14 @@
+{
+ "identified_rms": 0.21494417879998517,
+ "measured_rms": 0.21079927085245392,
+ "gap": 0.004144907947531251,
+ "first_var_share": 0.2164017589975602,
+ "first_rms": 0.09998988782595107,
+ "others_rms": 0.1902709182522482,
+ "others_over_first_rms": 1.9029016072449865,
+ "measured_over_identified": 0.9807163517026983,
+ "measured_over_others": 1.1078901220889186,
+ "sum_amplitudes_others200_over_first": 3.2078230252337687,
+ "max_other_amplitude_over_first": 0.45239991929160356,
+ "guaranteed_horizon_tower2_x": 2.2091838920500897
+}
