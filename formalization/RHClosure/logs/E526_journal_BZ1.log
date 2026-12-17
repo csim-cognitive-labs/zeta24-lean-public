@@ -1,0 +1,5 @@
+2026-12-09T04:49:34+00:00 lecture début
+2026-12-09T04:50:29+00:00 lu E,L,N,BX1,BX2,D,AQ,BW2(80-240), ArithmeticReading; plan: Z1 par exposant 1 sur (1,p]; Z3 collision uniforme en m; Z3 fenetre pour infiniment de m
+2026-12-09T04:52:28+00:00 BZ1 écrit (Z1-Z4), premier essai de compilation
+2026-12-09T05:00:03+00:00 corrections: rpow_le_rpow_of_nonpos, q475 retire de assert_avoids (non importe); premier essai: tout compile sauf ces 2 points, sorryAx venait de l'erreur rpow
+2026-12-09T05:04:08+00:00 compilation finale EXIT=0, 8 assert_avoids OK, axiomes standard

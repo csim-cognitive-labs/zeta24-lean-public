@@ -1,0 +1,7 @@
+2026-12-08T14:19:56+00:00 BW2 démarrage, lecture du brief et du préenregistrement faits
+2026-12-08T14:21:55+00:00 prepare BoundaryContactReading; lake build du module (dépendance de la liaison terme-contact)
+2026-12-08T14:23:40+00:00 compilé : définitions, junction_contradiction, conditional_chain (essai rapide sans erreur)
+2026-12-08T14:24:43+00:00 compilé : B1 (Tchebychev, S(p) <= c p), B2 (PNT porté : S(M) = o(M)), B3, B4 forces_small_prime, mirror_exponent_lt_one
+2026-12-08T14:25:35+00:00 compilé : C1 (norme terme a terme), C1b (||O(x)|| <= W x, exposant 1), C2 (conjugué : même norme, majorant >= amplitude, no_norm_majorant_below_amplitude), liaison terme-contact par composition (residueTerm_re_from_lastContact). erreur rencontrée : decidabilité ite (Classical.decEq vs Subtype), réglée par convert
+2026-12-08T14:30:42+00:00 compilé : C3 (pair_value_exact, pair_at_sharedPrime_from_lastContact) + audit assert_avoids/#print axioms ; zeta_zeros_in_strip_on_line absent de la fermeture d'import, ajout import Bridge.StepA pour pouvoir l'interdire
+2026-12-08T14:39:44+00:00 E522BW2 final EXIT=0 (lake build Bridge.StepBW2, 10309 jobs) ; limite au raccord NON obtenue, premier énoncé manquant : MissingArithmeticCeilingAtJunction

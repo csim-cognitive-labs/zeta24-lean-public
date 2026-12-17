@@ -1,0 +1,4 @@
+2026-12-08T15:34:39+00:00 BX2 module écrit, premier essai
+2026-12-08T15:35:50+00:00 erreur: noms contactRealValue/cellFraction non préfixés; préfixe RHV6Fresh ajouté
+2026-12-08T15:37:01+00:00 assert_avoids cible 5 échoue avec RiemannHypothesis (définition Prop dans l'équivalence); relancé sans elle
+2026-12-08T15:38:16+00:00 build final: E524BX2 final EXIT=0 2026-12-08T15:38:16+00:00

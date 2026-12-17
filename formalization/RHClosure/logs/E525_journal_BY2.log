@@ -1,0 +1,7 @@
+2026-12-08T16:20:35+00:00 E525 BY2 debut lecture
+2026-12-08T16:21:06+00:00 lecture: StepN, BX1, BW2(1-340), OffCarrier, FrequencyCap, RemainderRegime lus; cible (c) : w*p^beta < w0*p^(1/2); beta<1 donc p^beta<p; besoin borne polynomiale p_{n+1}
+2026-12-08T16:24:57+00:00 Scratch_a : log_le_four_rpow, log_add_three_le, le_primeCounting_sq (Chebyshev Mathlib psi_ge/psi_le_primeCounting_mul_log) essais
+2026-12-08T16:28:09+00:00 Scratch b,c,d compiles : nth_prime_le_sq (m>=49), mult_le_log, weight_mul_le (poids*T^(7/4)<=B), height_ge_of_rank (u^6=n+1 -> u^4/2<=hauteur) ; reste : theoreme principal (c) + K
+2026-12-08T16:29:35+00:00 Scratch e : weight_sqrt_prime_lt compile OK (w*p^(1/2)<w0 pour n>=n0, tout zero plus haut que le canonique n). Assemblage du module final + generalisation epsilon
+2026-12-08T16:34:28+00:00 Assemblage StepBY2.lean ; corrections mirror_height_eq, import BV5, simp only
+2026-12-08T16:38:00+00:00 compilation finale : E525BY2 final EXIT=0 2026-12-08T16:38:00+00:00

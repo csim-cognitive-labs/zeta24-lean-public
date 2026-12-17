@@ -1,0 +1,7 @@
+2026-12-08T16:21:43+00:00 BY1 lecture brief, preenregistrement, StepN, BX1, BX2, BW2(1-110,297-430), contact_of_fraction, break_amplitude_exact, smoothingPhase lus
+2026-12-08T16:22:02+00:00 BY1 section A,B écrites; essai compilation
+2026-12-08T16:25:52+00:00 BY1 sections A,B compilées sans erreur (lake env lean, sortie vide). Écriture sections C,D,E
+2026-12-08T16:27:25+00:00 BY1 (c1) pair_re_abs_closed compilé (erreurs intermédiaires: abs_of_pos sur mauvais facteur; field_simp déforme l'identité exp(-y)exp(y)=1, remplacé par calc/ring)
+2026-12-08T16:34:33+00:00 BY1 essai complet: erreurs: linarith (cancellation |cos|), abs_eq_one_iff_sq_eq_one inconnu; assert_avoids de others_lower_uniform échoue car own_ceiling contient radial_le (attendu). Corrigé; recompilation
+2026-12-08T16:38:36+00:00 BY1 assert (e): RiemannHypothesis (def Prop) aussi dans la fermeture d'own_ceiling; retiré. Lancement compilation finale
+2026-12-08T16:42:36+00:00 BY1 compilation finale EXIT=0

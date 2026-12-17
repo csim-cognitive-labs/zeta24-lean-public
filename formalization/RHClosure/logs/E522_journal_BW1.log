@@ -1,0 +1,5 @@
+2026-12-08T14:19:24+00:00 BW1 start, lecture brief+preenreg
+2026-12-08T14:20:00+00:00 A COMPILE OK: JunctionLimit, JunctionLimitS, JunctionLimitO, junctionLimit_iff, junction_contradiction (axioms std; assert_avoids New.grh riemannHypothesis RiemannHypothesis OK). Bridge/StepBW1.lean (essai lean env)
+2026-12-08T14:21:47+00:00 B,C,D ecrits (essai)
+2026-12-08T14:27:12+00:00 corrections: summable_norm_others
+2026-12-08T14:30:50+00:00 essai lean OK tout le module; lancement lake build final

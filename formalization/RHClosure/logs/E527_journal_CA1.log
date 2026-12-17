@@ -1,0 +1,4 @@
+2026-12-17T05:07:56+00:00 lecture terminée; écriture lemmes A2
+2026-12-17T05:12:30+00:00 A2a/A2b compilent (sum_Icc_succ_top via simp only); écriture A1,A2,A3,A4
+2026-12-17T05:13:07+00:00 A1, A2 compilent; écriture A3, A4
+2026-12-17T05:13:25+00:00 A3, A4 compilent en essai rapide; compilation finale
